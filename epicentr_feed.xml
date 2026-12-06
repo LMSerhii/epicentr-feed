@@ -1,3223 +1,3205 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-06 13:39">
-  <shop>
-    <offers>
-    <offer id="OR|YCS3523||0059" available="0">
+<yml_catalog date="2026-12-06 14:27">
+  <offers>
+    <offer id="OR|YCS3523||0059" available="false">
       <price>3605</price>
-      <oldprice>7210</oldprice>
+      <price_old>7210</price_old>
     </offer>
-    <offer id="OR|GRBP5700||0050" available="0">
+    <offer id="OR|GRBP5700||0050" available="false">
       <price>3145</price>
-      <oldprice>6290</oldprice>
+      <price_old>6290</price_old>
     </offer>
-    <offer id="GRBP52||0052" available="0">
+    <offer id="GRBP52||0052" available="false">
       <price>2880</price>
-      <oldprice>5760</oldprice>
+      <price_old>5760</price_old>
     </offer>
-    <offer id="YCS4052||0057" available="0">
+    <offer id="YCS4052||0057" available="false">
       <price>3136</price>
-      <oldprice>6272</oldprice>
+      <price_old>6272</price_old>
     </offer>
-    <offer id="YCS3523||0059" available="0">
+    <offer id="YCS3523||0059" available="false">
       <price>3238</price>
-      <oldprice>6477</oldprice>
+      <price_old>6477</price_old>
     </offer>
-    <offer id="OR|YCS4552||0052" available="0">
+    <offer id="OR|YCS4552||0052" available="false">
       <price>3247</price>
-      <oldprice>6494</oldprice>
+      <price_old>6494</price_old>
     </offer>
-    <offer id="YCS4552||0052" available="0">
+    <offer id="YCS4552||0052" available="false">
       <price>2880</price>
-      <oldprice>5760</oldprice>
+      <price_old>5760</price_old>
     </offer>
-    <offer id="GRBP5700||0050" available="0">
+    <offer id="GRBP5700||0050" available="false">
       <price>2778</price>
-      <oldprice>5556</oldprice>
+      <price_old>5556</price_old>
     </offer>
-    <offer id="OR|GRBP52||0052" available="0">
+    <offer id="OR|GRBP52||0052" available="false">
       <price>3247</price>
-      <oldprice>6494</oldprice>
+      <price_old>6494</price_old>
     </offer>
-    <offer id="OR|ELBP6300||0059" available="0">
+    <offer id="OR|ELBP6300||0059" available="false">
       <price>3605</price>
-      <oldprice>7210</oldprice>
+      <price_old>7210</price_old>
     </offer>
-    <offer id="ELBP6300||0059" available="0">
+    <offer id="ELBP6300||0059" available="false">
       <price>3238</price>
-      <oldprice>6477</oldprice>
+      <price_old>6477</price_old>
     </offer>
-    <offer id="OR|ELAKB20/4||0013" available="0">
+    <offer id="OR|ELAKB20/4||0013" available="false">
       <price>887</price>
-      <oldprice>1774</oldprice>
+      <price_old>1774</price_old>
     </offer>
-    <offer id="GRAKB20/3||0010" available="0">
+    <offer id="GRAKB20/3||0010" available="false">
       <price>623</price>
-      <oldprice>1246</oldprice>
+      <price_old>1246</price_old>
     </offer>
-    <offer id="GRZU4N||0012" available="1">
+    <offer id="GRZU4N||0012" available="true">
       <price>725</price>
-      <oldprice>1450</oldprice>
+      <price_old>1450</price_old>
     </offer>
-    <offer id="OR|GRZU4N||0012" available="1">
+    <offer id="OR|GRZU4N||0012" available="true">
       <price>836</price>
-      <oldprice>1672</oldprice>
+      <price_old>1672</price_old>
     </offer>
-    <offer id="GRZU20/4||0015" available="0">
+    <offer id="GRZU20/4||0015" available="false">
       <price>878</price>
-      <oldprice>1756</oldprice>
+      <price_old>1756</price_old>
     </offer>
-    <offer id="ELZU20/2||003" available="1">
+    <offer id="ELZU20/2||003" available="true">
       <price>265</price>
-      <oldprice>530</oldprice>
+      <price_old>530</price_old>
     </offer>
-    <offer id="OR|ELZU20/2||003" available="1">
+    <offer id="OR|ELZU20/2||003" available="true">
       <price>376</price>
-      <oldprice>752</oldprice>
+      <price_old>752</price_old>
     </offer>
-    <offer id="ELAKB20/4||0013" available="0">
+    <offer id="ELAKB20/4||0013" available="false">
       <price>776</price>
-      <oldprice>1552</oldprice>
+      <price_old>1552</price_old>
     </offer>
-    <offer id="ELAKBН20/4||0014" available="1">
+    <offer id="ELAKBН20/4||0014" available="true">
       <price>827</price>
-      <oldprice>1654</oldprice>
+      <price_old>1654</price_old>
     </offer>
-    <offer id="OR|GRAKB20/3||0010" available="0">
+    <offer id="OR|GRAKB20/3||0010" available="false">
       <price>734</price>
-      <oldprice>1468</oldprice>
+      <price_old>1468</price_old>
     </offer>
-    <offer id="OR|GRZU20/4||0015" available="0">
+    <offer id="OR|GRZU20/4||0015" available="false">
       <price>989</price>
-      <oldprice>1978</oldprice>
+      <price_old>1978</price_old>
     </offer>
-    <offer id="OR|ELAKBН20/4||0014" available="1">
+    <offer id="OR|ELAKBН20/4||0014" available="true">
       <price>938</price>
-      <oldprice>1877</oldprice>
+      <price_old>1877</price_old>
     </offer>
-    <offer id="GRAPD20BL-0||0057" available="1">
+    <offer id="GRAPD20BL-0||0057" available="true">
       <price>3321</price>
-      <oldprice>6642</oldprice>
+      <price_old>6642</price_old>
     </offer>
-    <offer id="GRPD2200||0036" available="0">
+    <offer id="GRPD2200||0036" available="false">
       <price>2184</price>
-      <oldprice>4368</oldprice>
+      <price_old>4368</price_old>
     </offer>
-    <offer id="OR|GRPD2200||0036" available="0">
+    <offer id="OR|GRPD2200||0036" available="false">
       <price>2572</price>
-      <oldprice>5144</oldprice>
+      <price_old>5144</price_old>
     </offer>
-    <offer id="OR|GRAPD20BL-0||0057" available="1">
+    <offer id="OR|GRAPD20BL-0||0057" available="true">
       <price>3709</price>
-      <oldprice>7419</oldprice>
+      <price_old>7419</price_old>
     </offer>
-    <offer id="OR|GRMSU20BL/LH||0063" available="1">
+    <offer id="OR|GRMSU20BL/LH||0063" available="true">
       <price>4033</price>
-      <oldprice>8066</oldprice>
+      <price_old>8066</price_old>
     </offer>
-    <offer id="OR|GRMSU20BL/HS-1||0063" available="1">
+    <offer id="OR|GRMSU20BL/HS-1||0063" available="true">
       <price>4033</price>
-      <oldprice>8066</oldprice>
+      <price_old>8066</price_old>
     </offer>
-    <offer id="OR|GRMSU20BL/SE||0055" available="1">
+    <offer id="OR|GRMSU20BL/SE||0055" available="true">
       <price>3600</price>
-      <oldprice>7200</oldprice>
+      <price_old>7200</price_old>
     </offer>
-    <offer id="ELMSU1150SE||0022" available="1">
+    <offer id="ELMSU1150SE||0022" available="true">
       <price>1426</price>
-      <oldprice>2852</oldprice>
+      <price_old>2852</price_old>
     </offer>
-    <offer id="OR|GRMSU2500||0050" available="1">
+    <offer id="OR|GRMSU2500||0050" available="true">
       <price>3330</price>
-      <oldprice>6660</oldprice>
+      <price_old>6660</price_old>
     </offer>
-    <offer id="GRMSU20BL/HS||0085" available="1">
+    <offer id="GRMSU20BL/HS||0085" available="true">
       <price>4836</price>
-      <oldprice>9672</oldprice>
+      <price_old>9672</price_old>
     </offer>
-    <offer id="GRMSU1450SE+GRNP30||00037" available="0">
+    <offer id="GRMSU1450SE+GRNP30||00037" available="false">
       <price>1491</price>
-      <oldprice>2226</oldprice>
+      <price_old>2226</price_old>
     </offer>
-    <offer id="OR|GRMSU125/20-1 QF||0040" available="1">
+    <offer id="OR|GRMSU125/20-1 QF||0040" available="true">
       <price>2789</price>
-      <oldprice>5578</oldprice>
+      <price_old>5578</price_old>
     </offer>
-    <offer id="ELMSU125/20-1||0037" available="1">
+    <offer id="ELMSU125/20-1||0037" available="true">
       <price>2238</price>
-      <oldprice>4476</oldprice>
+      <price_old>4476</price_old>
     </offer>
-    <offer id="OR|GRMSU20BL/HS||0085" available="1">
+    <offer id="OR|GRMSU20BL/HS||0085" available="true">
       <price>5224</price>
-      <oldprice>10448</oldprice>
+      <price_old>10448</price_old>
     </offer>
-    <offer id="OR|GRMSU1950||0037" available="1">
+    <offer id="OR|GRMSU1950||0037" available="true">
       <price>2626</price>
-      <oldprice>5252</oldprice>
+      <price_old>5252</price_old>
     </offer>
-    <offer id="OR|GRMSU1300EGRNP30||0035" available="0">
+    <offer id="OR|GRMSU1300EGRNP30||0035" available="false">
       <price>1676</price>
-      <oldprice>2502</oldprice>
+      <price_old>2502</price_old>
     </offer>
-    <offer id="GRMSU125/20-1 QF||0040" available="1">
+    <offer id="GRMSU125/20-1 QF||0040" available="true">
       <price>2400</price>
-      <oldprice>4800</oldprice>
+      <price_old>4800</price_old>
     </offer>
-    <offer id="OR|GRMSU20BL-0||0033" available="0">
+    <offer id="OR|GRMSU20BL-0||0033" available="false">
       <price>2410</price>
-      <oldprice>4820</oldprice>
+      <price_old>4820</price_old>
     </offer>
-    <offer id="GRMSU20BL/HS-1||0063" available="1">
+    <offer id="GRMSU20BL/HS-1||0063" available="true">
       <price>3645</price>
-      <oldprice>7291</oldprice>
+      <price_old>7291</price_old>
     </offer>
-    <offer id="OR|GRMSU1450+GRNP30||0037" available="0">
+    <offer id="OR|GRMSU1450+GRNP30||0037" available="false">
       <price>1747</price>
-      <oldprice>2608</oldprice>
+      <price_old>2608</price_old>
     </offer>
-    <offer id="GRMSU125/20||0063" available="1">
+    <offer id="GRMSU125/20||0063" available="true">
       <price>3645</price>
-      <oldprice>7291</oldprice>
+      <price_old>7291</price_old>
     </offer>
-    <offer id="GRMSU20BL/SE||0055" available="1">
+    <offer id="GRMSU20BL/SE||0055" available="true">
       <price>3212</price>
-      <oldprice>6424</oldprice>
+      <price_old>6424</price_old>
     </offer>
-    <offer id="OR|GRMSU1200М||0018" available="1">
+    <offer id="OR|GRMSU1200М||0018" available="true">
       <price>1210</price>
-      <oldprice>2420</oldprice>
+      <price_old>2420</price_old>
     </offer>
-    <offer id="GRMSU20BL-0||0033" available="0">
+    <offer id="GRMSU20BL-0||0033" available="false">
       <price>2022</price>
-      <oldprice>4044</oldprice>
+      <price_old>4044</price_old>
     </offer>
-    <offer id="GRMSU20BL-1||0045" available="0">
+    <offer id="GRMSU20BL-1||0045" available="false">
       <price>2671</price>
-      <oldprice>5342</oldprice>
+      <price_old>5342</price_old>
     </offer>
-    <offer id="GRMSU2500||0050" available="1">
+    <offer id="GRMSU2500||0050" available="true">
       <price>2942</price>
-      <oldprice>5884</oldprice>
+      <price_old>5884</price_old>
     </offer>
-    <offer id="GRMSU1300+GRNP30||0035" available="0">
+    <offer id="GRMSU1300+GRNP30||0035" available="false">
       <price>1419</price>
-      <oldprice>2118</oldprice>
+      <price_old>2118</price_old>
     </offer>
-    <offer id="GRMSU1200М||0018" available="1">
+    <offer id="GRMSU1200М||0018" available="true">
       <price>1092</price>
-      <oldprice>2184</oldprice>
+      <price_old>2184</price_old>
     </offer>
-    <offer id="OR|GRMSU20BL-1||0045" available="0">
+    <offer id="OR|GRMSU20BL-1||0045" available="false">
       <price>3059</price>
-      <oldprice>6118</oldprice>
+      <price_old>6118</price_old>
     </offer>
-    <offer id="OR|ELMSU125/20-1||0037" available="1">
+    <offer id="OR|ELMSU125/20-1||0037" available="true">
       <price>2626</price>
-      <oldprice>5252</oldprice>
+      <price_old>5252</price_old>
     </offer>
-    <offer id="OR|GRMSU125/20||0063" available="1">
+    <offer id="OR|GRMSU125/20||0063" available="true">
       <price>4033</price>
-      <oldprice>8066</oldprice>
+      <price_old>8066</price_old>
     </offer>
-    <offer id="OR|GRMSU125/20-1||0038" available="0">
+    <offer id="OR|GRMSU125/20-1||0038" available="false">
       <price>2680</price>
-      <oldprice>5360</oldprice>
+      <price_old>5360</price_old>
     </offer>
-    <offer id="GRMSU20BL/LH||0063" available="1">
+    <offer id="GRMSU20BL/LH||0063" available="true">
       <price>3645</price>
-      <oldprice>7291</oldprice>
+      <price_old>7291</price_old>
     </offer>
-    <offer id="ELPA2026BLD||0057" available="1">
+    <offer id="ELPA2026BLD||0057" available="true">
       <price>3321</price>
-      <oldprice>6642</oldprice>
+      <price_old>6642</price_old>
     </offer>
-    <offer id="OR|GRCHD-262/HS||0098" available="1">
+    <offer id="OR|GRCHD-262/HS||0098" available="true">
       <price>5928</price>
-      <oldprice>11856</oldprice>
+      <price_old>11856</price_old>
     </offer>
-    <offer id="OR|ELPA2026BLD||0057" available="1">
+    <offer id="OR|ELPA2026BLD||0057" available="true">
       <price>3709</price>
-      <oldprice>7419</oldprice>
+      <price_old>7419</price_old>
     </offer>
-    <offer id="OR|GRPA20/26BL||0088" available="1">
+    <offer id="OR|GRPA20/26BL||0088" available="true">
       <price>5386</price>
-      <oldprice>10772</oldprice>
+      <price_old>10772</price_old>
     </offer>
-    <offer id="GRPA20/26BL-1||0069" available="0">
+    <offer id="GRPA20/26BL-1||0069" available="false">
       <price>3970</price>
-      <oldprice>7941</oldprice>
+      <price_old>7941</price_old>
     </offer>
-    <offer id="GRPA20/26BL/HS||0097" available="0">
+    <offer id="GRPA20/26BL/HS||0097" available="false">
       <price>5485</price>
-      <oldprice>10970</oldprice>
+      <price_old>10970</price_old>
     </offer>
-    <offer id="OR|GRPA20/26BL/HS||0097" available="0">
+    <offer id="OR|GRPA20/26BL/HS||0097" available="false">
       <price>5873</price>
-      <oldprice>11746</oldprice>
+      <price_old>11746</price_old>
     </offer>
-    <offer id="OR|GRPA20/26BL/HS-1||0077" available="0">
+    <offer id="OR|GRPA20/26BL/HS-1||0077" available="false">
       <price>4791</price>
-      <oldprice>9582</oldprice>
+      <price_old>9582</price_old>
     </offer>
-    <offer id="GRPA20/26BL/HS-1||0077" available="0">
+    <offer id="GRPA20/26BL/HS-1||0077" available="false">
       <price>4403</price>
-      <oldprice>8806</oldprice>
+      <price_old>8806</price_old>
     </offer>
-    <offer id="OR|GRPA20/26BL-1||0069" available="0">
+    <offer id="OR|GRPA20/26BL-1||0069" available="false">
       <price>4358</price>
-      <oldprice>8716</oldprice>
+      <price_old>8716</price_old>
     </offer>
-    <offer id="GRCHD-262/HS||0098" available="1">
+    <offer id="GRCHD-262/HS||0098" available="true">
       <price>5539</price>
-      <oldprice>11078</oldprice>
+      <price_old>11078</price_old>
     </offer>
-    <offer id="OR|GRPA20/26BL-0||0039" available="0">
+    <offer id="OR|GRPA20/26BL-0||0039" available="false">
       <price>2735</price>
-      <oldprice>5470</oldprice>
+      <price_old>5470</price_old>
     </offer>
-    <offer id="GRPA20/26BL-0||0039" available="0">
+    <offer id="GRPA20/26BL-0||0039" available="false">
       <price>2346</price>
-      <oldprice>4692</oldprice>
+      <price_old>4692</price_old>
     </offer>
-    <offer id="GRPA20/26BL||0088" available="1">
+    <offer id="GRPA20/26BL||0088" available="true">
       <price>4998</price>
-      <oldprice>9996</oldprice>
+      <price_old>9996</price_old>
     </offer>
-    <offer id="GRAG1500UBL-0||0062" available="1">
+    <offer id="GRAG1500UBL-0||0062" available="true">
       <price>3591</price>
-      <oldprice>7182</oldprice>
+      <price_old>7182</price_old>
     </offer>
-    <offer id="OR|GRAG1500UBL||00125" available="0">
+    <offer id="OR|GRAG1500UBL||00125" available="false">
       <price>7589</price>
-      <oldprice>15178</oldprice>
+      <price_old>15178</price_old>
     </offer>
-    <offer id="ELAG600BL||0043" available="1">
+    <offer id="ELAG600BL||0043" available="true">
       <price>2563</price>
-      <oldprice>5126</oldprice>
+      <price_old>5126</price_old>
     </offer>
-    <offer id="GRAG2000UBL||00198" available="0">
+    <offer id="GRAG2000UBL||00198" available="false">
       <price>11128</price>
-      <oldprice>22256</oldprice>
+      <price_old>22256</price_old>
     </offer>
-    <offer id="OR|GRAG1100UBL-1||0075" available="0">
+    <offer id="OR|GRAG1100UBL-1||0075" available="false">
       <price>4683</price>
-      <oldprice>9366</oldprice>
+      <price_old>9366</price_old>
     </offer>
-    <offer id="OR|GRAG1500UBL-0||0062" available="1">
+    <offer id="OR|GRAG1500UBL-0||0062" available="true">
       <price>3979</price>
-      <oldprice>7958</oldprice>
+      <price_old>7958</price_old>
     </offer>
-    <offer id="ELAG800BL||0054" available="1">
+    <offer id="ELAG800BL||0054" available="true">
       <price>3158</price>
-      <oldprice>6316</oldprice>
+      <price_old>6316</price_old>
     </offer>
-    <offer id="OR|ELAG800BL||0054" available="1">
+    <offer id="OR|ELAG800BL||0054" available="true">
       <price>3546</price>
-      <oldprice>7092</oldprice>
+      <price_old>7092</price_old>
     </offer>
-    <offer id="OR|GRAG1100UBL||0094" available="0">
+    <offer id="OR|GRAG1100UBL||0094" available="false">
       <price>5711</price>
-      <oldprice>11422</oldprice>
+      <price_old>11422</price_old>
     </offer>
-    <offer id="OR|ELAG600BL||0043" available="1">
+    <offer id="OR|ELAG600BL||0043" available="true">
       <price>2951</price>
-      <oldprice>5902</oldprice>
+      <price_old>5902</price_old>
     </offer>
-    <offer id="GRAG1500UBL||00125" available="0">
+    <offer id="GRAG1500UBL||00125" available="false">
       <price>7177</price>
-      <oldprice>14354</oldprice>
+      <price_old>14354</price_old>
     </offer>
-    <offer id="GRAG700BL HSbase||0038" available="1">
+    <offer id="GRAG700BL HSbase||0038" available="true">
       <price>1104</price>
-      <oldprice>1648</oldprice>
+      <price_old>1648</price_old>
     </offer>
-    <offer id="GRAG1100UBL/8||0090" available="1">
+    <offer id="GRAG1100UBL/8||0090" available="true">
       <price>5106</price>
-      <oldprice>10212</oldprice>
+      <price_old>10212</price_old>
     </offer>
-    <offer id="GRAG800UBL||0085" available="0">
+    <offer id="GRAG800UBL||0085" available="false">
       <price>4836</price>
-      <oldprice>9672</oldprice>
+      <price_old>9672</price_old>
     </offer>
-    <offer id="GRAG700BL HS-1||0060" available="1">
+    <offer id="GRAG700BL HS-1||0060" available="true">
       <price>3483</price>
-      <oldprice>6966</oldprice>
+      <price_old>6966</price_old>
     </offer>
-    <offer id="GRAG800UBL-0||0040" available="0">
+    <offer id="GRAG800UBL-0||0040" available="false">
       <price>2400</price>
-      <oldprice>4800</oldprice>
+      <price_old>4800</price_old>
     </offer>
-    <offer id="OR|GRAG800UBL-1||0063" available="0">
+    <offer id="OR|GRAG800UBL-1||0063" available="false">
       <price>4033</price>
-      <oldprice>8066</oldprice>
+      <price_old>8066</price_old>
     </offer>
-    <offer id="OR|GRAG700BL HS-1||0060" available="1">
+    <offer id="OR|GRAG700BL HS-1||0060" available="true">
       <price>3871</price>
-      <oldprice>7742</oldprice>
+      <price_old>7742</price_old>
     </offer>
-    <offer id="OR|GRAG700BL HS||0084" available="1">
+    <offer id="OR|GRAG700BL HS||0084" available="true">
       <price>5170</price>
-      <oldprice>10340</oldprice>
+      <price_old>10340</price_old>
     </offer>
-    <offer id="OR|GRAG1100UBL/8||0090" available="1">
+    <offer id="OR|GRAG1100UBL/8||0090" available="true">
       <price>5495</price>
-      <oldprice>10990</oldprice>
+      <price_old>10990</price_old>
     </offer>
-    <offer id="OR|GRAG700BL HSbase||0038" available="1">
+    <offer id="OR|GRAG700BL HSbase||0038" available="true">
       <price>1104</price>
-      <oldprice>1648</oldprice>
+      <price_old>1648</price_old>
     </offer>
-    <offer id="GRAG700BL HS||0084" available="1">
+    <offer id="GRAG700BL HS||0084" available="true">
       <price>4782</price>
-      <oldprice>9564</oldprice>
+      <price_old>9564</price_old>
     </offer>
-    <offer id="OR|GRAG2100UBL||00190" available="1">
+    <offer id="OR|GRAG2100UBL||00190" available="true">
       <price>11106</price>
-      <oldprice>22212</oldprice>
+      <price_old>22212</price_old>
     </offer>
-    <offer id="GRDE720||0018.5" available="1">
+    <offer id="GRDE720||0018.5" available="true">
       <price>1094</price>
-      <oldprice>2188</oldprice>
+      <price_old>2188</price_old>
     </offer>
-    <offer id="GRDEU900||0017" available="1">
+    <offer id="GRDEU900||0017" available="true">
       <price>1014</price>
-      <oldprice>2028</oldprice>
+      <price_old>2028</price_old>
     </offer>
-    <offer id="OR|GRDE1350||0020" available="1">
+    <offer id="OR|GRDE1350||0020" available="true">
       <price>1288</price>
-      <oldprice>2576</oldprice>
+      <price_old>2576</price_old>
     </offer>
-    <offer id="OR|GRDEU1250||0025" available="0">
+    <offer id="OR|GRDEU1250||0025" available="false">
       <price>1932</price>
-      <oldprice>3864</oldprice>
+      <price_old>3864</price_old>
     </offer>
-    <offer id="OR|GRDE720||0018.5" available="1">
+    <offer id="OR|GRDE720||0018.5" available="true">
       <price>1209</price>
-      <oldprice>2418</oldprice>
+      <price_old>2418</price_old>
     </offer>
-    <offer id="OR|GRDEU1200||0020" available="1">
+    <offer id="OR|GRDEU1200||0020" available="true">
       <price>1288</price>
-      <oldprice>2576</oldprice>
+      <price_old>2576</price_old>
     </offer>
-    <offer id="OR|GRDEU900||0017" available="1">
+    <offer id="OR|GRDEU900||0017" available="true">
       <price>1129</price>
-      <oldprice>2258</oldprice>
+      <price_old>2258</price_old>
     </offer>
-    <offer id="GRDE1350||0020" available="1">
+    <offer id="GRDE1350||0020" available="true">
       <price>1173</price>
-      <oldprice>2346</oldprice>
+      <price_old>2346</price_old>
     </offer>
-    <offer id="GRDEU1200||0020" available="1">
+    <offer id="GRDEU1200||0020" available="true">
       <price>1173</price>
-      <oldprice>2346</oldprice>
+      <price_old>2346</price_old>
     </offer>
-    <offer id="GRDEU1250||0025" available="0">
+    <offer id="GRDEU1250||0025" available="false">
       <price>1552</price>
-      <oldprice>3104</oldprice>
+      <price_old>3104</price_old>
     </offer>
-    <offer id="3301259637" available="1">
+    <offer id="3301259637" available="true">
       <price>1630</price>
-      <oldprice>2038</oldprice>
+      <price_old>2038</price_old>
     </offer>
-    <offer id="3301192529" available="1">
+    <offer id="3301192529" available="true">
       <price>1863</price>
-      <oldprice>2329</oldprice>
+      <price_old>2329</price_old>
     </offer>
-    <offer id="МР9402030|040" available="1">
+    <offer id="МР9402030|040" available="true">
       <price>108</price>
-      <oldprice>132</oldprice>
+      <price_old>132</price_old>
     </offer>
-    <offer id="ДРШ6101230-6Ч|039" available="1">
+    <offer id="ДРШ6101230-6Ч|039" available="true">
       <price>540</price>
-      <oldprice>620</oldprice>
+      <price_old>620</price_old>
     </offer>
-    <offer id="ДР5901020-12|038" available="1">
+    <offer id="ДР5901020-12|038" available="true">
       <price>398</price>
-      <oldprice>450</oldprice>
+      <price_old>450</price_old>
     </offer>
-    <offer id="ДРШ7401230-12|037" available="1">
+    <offer id="ДРШ7401230-12|037" available="true">
       <price>934</price>
-      <oldprice>1000</oldprice>
+      <price_old>1000</price_old>
     </offer>
-    <offer id="МР6901530|036" available="1">
+    <offer id="МР6901530|036" available="true">
       <price>60</price>
-      <oldprice>74</oldprice>
+      <price_old>74</price_old>
     </offer>
-    <offer id="NV-01|035" available="1">
+    <offer id="NV-01|035" available="true">
       <price>117</price>
-      <oldprice>143</oldprice>
+      <price_old>143</price_old>
     </offer>
-    <offer id="МР6901030|034" available="1">
+    <offer id="МР6901030|034" available="true">
       <price>43</price>
-      <oldprice>53</oldprice>
+      <price_old>53</price_old>
     </offer>
-    <offer id="МР9401530|033" available="1">
+    <offer id="МР9401530|033" available="true">
       <price>105</price>
-      <oldprice>129</oldprice>
+      <price_old>129</price_old>
     </offer>
-    <offer id="МР5701230-12|032" available="1">
+    <offer id="МР5701230-12|032" available="true">
       <price>488</price>
-      <oldprice>596</oldprice>
+      <price_old>596</price_old>
     </offer>
-    <offer id="МР5701030|031" available="1">
+    <offer id="МР5701030|031" available="true">
       <price>36</price>
-      <oldprice>44</oldprice>
+      <price_old>44</price_old>
     </offer>
-    <offer id="МР6902030|030" available="1">
+    <offer id="МР6902030|030" available="true">
       <price>86</price>
-      <oldprice>94</oldprice>
+      <price_old>94</price_old>
     </offer>
-    <offer id="ДРШ7401230-6Ч-Н|029" available="1">
+    <offer id="ДРШ7401230-6Ч-Н|029" available="true">
       <price>747</price>
-      <oldprice>800</oldprice>
+      <price_old>800</price_old>
     </offer>
-    <offer id="NV-R-01|028" available="1">
+    <offer id="NV-R-01|028" available="true">
       <price>138</price>
-      <oldprice>150</oldprice>
+      <price_old>150</price_old>
     </offer>
-    <offer id="ДРШ7401230-12Ч|027" available="1">
+    <offer id="ДРШ7401230-12Ч|027" available="true">
       <price>1080</price>
-      <oldprice>1150</oldprice>
+      <price_old>1150</price_old>
     </offer>
-    <offer id="ДРШ6101230-12Ч|026" available="1">
+    <offer id="ДРШ6101230-12Ч|026" available="true">
       <price>976</price>
-      <oldprice>1000</oldprice>
+      <price_old>1000</price_old>
     </offer>
-    <offer id="МР5701030-12|025" available="1">
+    <offer id="МР5701030-12|025" available="true">
       <price>422</price>
-      <oldprice>515</oldprice>
+      <price_old>515</price_old>
     </offer>
-    <offer id="ДРШ6101230-6|024" available="1">
+    <offer id="ДРШ6101230-6|024" available="true">
       <price>415</price>
-      <oldprice>490</oldprice>
+      <price_old>490</price_old>
     </offer>
-    <offer id="ДРШ7401230-12Ч-Н|023" available="1">
+    <offer id="ДРШ7401230-12Ч-Н|023" available="true">
       <price>1213</price>
-      <oldprice>1300</oldprice>
+      <price_old>1300</price_old>
     </offer>
-    <offer id="ДРШ7401230|022" available="1">
+    <offer id="ДРШ7401230|022" available="true">
       <price>78</price>
-      <oldprice>85</oldprice>
+      <price_old>85</price_old>
     </offer>
-    <offer id="МР5701020-12|021" available="1">
+    <offer id="МР5701020-12|021" available="true">
       <price>250</price>
-      <oldprice>305</oldprice>
+      <price_old>305</price_old>
     </offer>
-    <offer id="ДРШ7401230-6Ч|020" available="1">
+    <offer id="ДРШ7401230-6Ч|020" available="true">
       <price>614</price>
-      <oldprice>680</oldprice>
+      <price_old>680</price_old>
     </offer>
-    <offer id="ДРШ6101230|019" available="1">
+    <offer id="ДРШ6101230|019" available="true">
       <price>70</price>
-      <oldprice>77</oldprice>
+      <price_old>77</price_old>
     </offer>
-    <offer id="ДРШ6101230-12|018" available="1">
+    <offer id="ДРШ6101230-12|018" available="true">
       <price>830</price>
-      <oldprice>900</oldprice>
+      <price_old>900</price_old>
     </offer>
-    <offer id="ДР5901030-12|017" available="1">
+    <offer id="ДР5901030-12|017" available="true">
       <price>514</price>
-      <oldprice>590</oldprice>
+      <price_old>590</price_old>
     </offer>
-    <offer id="МР5701230|016" available="1">
+    <offer id="МР5701230|016" available="true">
       <price>41</price>
-      <oldprice>50</oldprice>
+      <price_old>50</price_old>
     </offer>
-    <offer id="ДРШ7401230-6|015" available="1">
+    <offer id="ДРШ7401230-6|015" available="true">
       <price>467</price>
-      <oldprice>500</oldprice>
+      <price_old>500</price_old>
     </offer>
-    <offer id="SHP-650-D|014" available="0">
+    <offer id="SHP-650-D|014" available="false">
       <price>122</price>
-      <oldprice>149</oldprice>
+      <price_old>149</price_old>
     </offer>
-    <offer id="МР6901330|013" available="1">
+    <offer id="МР6901330|013" available="true">
       <price>50</price>
-      <oldprice>61</oldprice>
+      <price_old>61</price_old>
     </offer>
-    <offer id="МР5701215|012" available="1">
+    <offer id="МР5701215|012" available="true">
       <price>20</price>
-      <oldprice>25</oldprice>
+      <price_old>25</price_old>
     </offer>
-    <offer id="ДР5901030-6|011" available="1">
+    <offer id="ДР5901030-6|011" available="true">
       <price>262</price>
-      <oldprice>300</oldprice>
+      <price_old>300</price_old>
     </offer>
-    <offer id="МР5701230-6|010" available="1">
+    <offer id="МР5701230-6|010" available="true">
       <price>438</price>
-      <oldprice>600</oldprice>
+      <price_old>600</price_old>
     </offer>
-    <offer id="МР5701020-6|009" available="1">
+    <offer id="МР5701020-6|009" available="true">
       <price>125</price>
-      <oldprice>153</oldprice>
+      <price_old>153</price_old>
     </offer>
-    <offer id="МР5701030-6|008" available="1">
+    <offer id="МР5701030-6|008" available="true">
       <price>211</price>
-      <oldprice>258</oldprice>
+      <price_old>258</price_old>
     </offer>
-    <offer id="ДР5901020-6|007" available="1">
+    <offer id="ДР5901020-6|007" available="true">
       <price>200</price>
-      <oldprice>240</oldprice>
+      <price_old>240</price_old>
     </offer>
-    <offer id="МР4701015|006" available="1">
+    <offer id="МР4701015|006" available="true">
       <price>16</price>
-      <oldprice>19</oldprice>
+      <price_old>19</price_old>
     </offer>
-    <offer id="МР5701220|005" available="1">
+    <offer id="МР5701220|005" available="true">
       <price>25</price>
-      <oldprice>31</oldprice>
+      <price_old>31</price_old>
     </offer>
-    <offer id="ДР5901215|004" available="1">
+    <offer id="ДР5901215|004" available="true">
       <price>22</price>
-      <oldprice>27</oldprice>
+      <price_old>27</price_old>
     </offer>
-    <offer id="МР5701020|003" available="1">
+    <offer id="МР5701020|003" available="true">
       <price>21</price>
-      <oldprice>26</oldprice>
+      <price_old>26</price_old>
     </offer>
-    <offer id="ДР5901030|002" available="1">
+    <offer id="ДР5901030|002" available="true">
       <price>44</price>
-      <oldprice>50</oldprice>
+      <price_old>50</price_old>
     </offer>
-    <offer id="ДР5901020|001" available="1">
+    <offer id="ДР5901020|001" available="true">
       <price>35</price>
-      <oldprice>40</oldprice>
+      <price_old>40</price_old>
     </offer>
-    <offer id="К0012T|000655" available="0">
+    <offer id="К0012T|000655" available="false">
       <price>1065</price>
-      <oldprice>1303</oldprice>
+      <price_old>1303</price_old>
     </offer>
-    <offer id="К0010T000609" available="1">
+    <offer id="К0010T000609" available="true">
       <price>923</price>
-      <oldprice>1231</oldprice>
+      <price_old>1231</price_old>
     </offer>
-    <offer id="К008T000583" available="1">
+    <offer id="К008T000583" available="true">
       <price>944</price>
-      <oldprice>1190</oldprice>
+      <price_old>1190</price_old>
     </offer>
-    <offer id="243846221" available="0">
+    <offer id="243846221" available="false">
       <price>2316</price>
-      <oldprice>3088</oldprice>
+      <price_old>3088</price_old>
     </offer>
-    <offer id="221149195" available="0">
+    <offer id="221149195" available="false">
       <price>764</price>
-      <oldprice>1018</oldprice>
+      <price_old>1018</price_old>
     </offer>
-    <offer id="646421622" available="0">
+    <offer id="646421622" available="false">
       <price>2259</price>
-      <oldprice>3012</oldprice>
+      <price_old>3012</price_old>
     </offer>
-    <offer id="2964999627" available="0">
+    <offer id="2964999627" available="false">
       <price>2684</price>
-      <oldprice>3578</oldprice>
+      <price_old>3578</price_old>
     </offer>
-    <offer id="1177974189" available="0">
+    <offer id="1177974189" available="false">
       <price>2895</price>
-      <oldprice>3860</oldprice>
+      <price_old>3860</price_old>
     </offer>
-    <offer id="2965018945" available="0">
+    <offer id="2965018945" available="false">
       <price>3671</price>
-      <oldprice>4895</oldprice>
+      <price_old>4895</price_old>
     </offer>
-    <offer id="221144241" available="0">
+    <offer id="221144241" available="false">
       <price>749</price>
-      <oldprice>999</oldprice>
+      <price_old>999</price_old>
     </offer>
-    <offer id="2965027326" available="0">
+    <offer id="2965027326" available="false">
       <price>1740</price>
-      <oldprice>2320</oldprice>
+      <price_old>2320</price_old>
     </offer>
-    <offer id="2964979579" available="0">
+    <offer id="2964979579" available="false">
       <price>2824</price>
-      <oldprice>3766</oldprice>
+      <price_old>3766</price_old>
     </offer>
-    <offer id="221156037" available="0">
+    <offer id="221156037" available="false">
       <price>975</price>
-      <oldprice>1300</oldprice>
+      <price_old>1300</price_old>
     </offer>
-    <offer id="2965000712" available="0">
+    <offer id="2965000712" available="false">
       <price>2612</price>
-      <oldprice>3483</oldprice>
+      <price_old>3483</price_old>
     </offer>
-    <offer id="1348739845" available="0">
+    <offer id="1348739845" available="false">
       <price>2146</price>
-      <oldprice>2862</oldprice>
+      <price_old>2862</price_old>
     </offer>
-    <offer id="2965022599" available="0">
+    <offer id="2965022599" available="false">
       <price>5056</price>
-      <oldprice>6741</oldprice>
+      <price_old>6741</price_old>
     </offer>
-    <offer id="1348739790" available="0">
+    <offer id="1348739790" available="false">
       <price>2090</price>
-      <oldprice>2787</oldprice>
+      <price_old>2787</price_old>
     </offer>
-    <offer id="2965024939" available="0">
+    <offer id="2965024939" available="false">
       <price>4998</price>
-      <oldprice>6664</oldprice>
+      <price_old>6664</price_old>
     </offer>
-    <offer id="2965004639" available="0">
+    <offer id="2965004639" available="false">
       <price>1004</price>
-      <oldprice>1338</oldprice>
+      <price_old>1338</price_old>
     </offer>
-    <offer id="221132292" available="0">
+    <offer id="221132292" available="false">
       <price>290</price>
-      <oldprice>387</oldprice>
+      <price_old>387</price_old>
     </offer>
-    <offer id="221152824" available="0">
+    <offer id="221152824" available="false">
       <price>777</price>
-      <oldprice>1036</oldprice>
+      <price_old>1036</price_old>
     </offer>
-    <offer id="2830901275" available="1">
+    <offer id="2830901275" available="true">
       <price>6622</price>
     </offer>
-    <offer id="2830919298" available="1">
+    <offer id="2830919298" available="true">
       <price>4934</price>
     </offer>
-    <offer id="2831516296" available="1">
+    <offer id="2831516296" available="true">
       <price>11295</price>
     </offer>
-    <offer id="2825361007" available="1">
+    <offer id="2825361007" available="true">
       <price>4542</price>
     </offer>
-    <offer id="2825343755" available="1">
+    <offer id="2825343755" available="true">
       <price>6600</price>
-      <oldprice>11000</oldprice>
+      <price_old>11000</price_old>
     </offer>
-    <offer id="2830925903" available="1">
+    <offer id="2830925903" available="true">
       <price>5572</price>
     </offer>
-    <offer id="2825360932" available="1">
+    <offer id="2825360932" available="true">
       <price>3909</price>
     </offer>
-    <offer id="2825370875" available="1">
+    <offer id="2825370875" available="true">
       <price>5419</price>
     </offer>
-    <offer id="2830892489" available="1">
+    <offer id="2830892489" available="true">
       <price>2973</price>
-      <oldprice>4955</oldprice>
+      <price_old>4955</price_old>
     </offer>
-    <offer id="2825373690" available="0">
+    <offer id="2825373690" available="false">
       <price>7845</price>
     </offer>
-    <offer id="2831506791" available="1">
+    <offer id="2831506791" available="true">
       <price>11295</price>
     </offer>
-    <offer id="2825366820" available="1">
+    <offer id="2825366820" available="true">
       <price>5419</price>
     </offer>
-    <offer id="2825402874" available="1">
+    <offer id="2825402874" available="true">
       <price>3270</price>
-      <oldprice>5450</oldprice>
+      <price_old>5450</price_old>
     </offer>
-    <offer id="2830912188" available="1">
+    <offer id="2830912188" available="true">
       <price>8342</price>
     </offer>
-    <offer id="2825412968" available="1">
+    <offer id="2825412968" available="true">
       <price>3870</price>
-      <oldprice>6450</oldprice>
+      <price_old>6450</price_old>
     </offer>
-    <offer id="2825410558" available="0">
+    <offer id="2825410558" available="false">
       <price>6795</price>
     </offer>
-    <offer id="2825366824" available="1">
+    <offer id="2825366824" available="true">
       <price>6029</price>
     </offer>
-    <offer id="2825417898" available="1">
+    <offer id="2825417898" available="true">
       <price>6966</price>
-      <oldprice>11610</oldprice>
+      <price_old>11610</price_old>
     </offer>
-    <offer id="2830888588" available="1">
+    <offer id="2830888588" available="true">
       <price>3139</price>
     </offer>
-    <offer id="2825417905" available="1">
+    <offer id="2825417905" available="true">
       <price>11872</price>
     </offer>
-    <offer id="2825410556" available="0">
+    <offer id="2825410556" available="false">
       <price>6020</price>
     </offer>
-    <offer id="2825373981" available="0">
+    <offer id="2825373981" available="false">
       <price>7310</price>
     </offer>
-    <offer id="2830903362" available="1">
+    <offer id="2830903362" available="true">
       <price>7234</price>
     </offer>
-    <offer id="2825349720" available="1">
+    <offer id="2825349720" available="true">
       <price>3964</price>
     </offer>
-    <offer id="2824894770" available="1">
+    <offer id="2824894770" available="true">
       <price>10352</price>
     </offer>
-    <offer id="2825370881" available="1">
+    <offer id="2825370881" available="true">
       <price>6029</price>
     </offer>
-    <offer id="2830908734" available="1">
+    <offer id="2830908734" available="true">
       <price>8897</price>
     </offer>
-    <offer id="2825401316" available="1">
+    <offer id="2825401316" available="true">
       <price>4817</price>
     </offer>
-    <offer id="2825412985" available="1">
+    <offer id="2825412985" available="true">
       <price>4311</price>
-      <oldprice>7185</oldprice>
+      <price_old>7185</price_old>
     </offer>
-    <offer id="2825412260" available="1">
+    <offer id="2825412260" available="true">
       <price>5389</price>
     </offer>
-    <offer id="2830892491" available="1">
+    <offer id="2830892491" available="true">
       <price>4322</price>
     </offer>
-    <offer id="2825412262" available="1">
+    <offer id="2825412262" available="true">
       <price>3702</price>
-      <oldprice>6170</oldprice>
+      <price_old>6170</price_old>
     </offer>
-    <offer id="2830888569" available="1">
+    <offer id="2830888569" available="true">
       <price>1503</price>
-      <oldprice>2505</oldprice>
+      <price_old>2505</price_old>
     </offer>
-    <offer id="GRMSU125/20-1||00038" available="0">
+    <offer id="GRMSU125/20-1||00038" available="false">
       <price>2292</price>
-      <oldprice>4584</oldprice>
+      <price_old>4584</price_old>
     </offer>
-    <offer id="GRNAI2G||00065" available="0">
+    <offer id="GRNAI2G||00065" available="false">
       <price>6000</price>
-      <oldprice>8000</oldprice>
+      <price_old>8000</price_old>
     </offer>
-    <offer id="OR|GRAKB20/4||0018.0" available="0">
+    <offer id="OR|GRAKB20/4||0018.0" available="false">
       <price>938</price>
-      <oldprice>1877</oldprice>
+      <price_old>1877</price_old>
     </offer>
-    <offer id="GRAKB20/4||0018.0" available="0">
+    <offer id="GRAKB20/4||0018.0" available="false">
       <price>827</price>
-      <oldprice>1654</oldprice>
+      <price_old>1654</price_old>
     </offer>
-    <offer id="OR|GRAKB20/2||009.0" available="1">
+    <offer id="OR|GRAKB20/2||009.0" available="true">
       <price>683</price>
-      <oldprice>1366</oldprice>
+      <price_old>1366</price_old>
     </offer>
-    <offer id="GRAKB20/2||009.0" available="1">
+    <offer id="GRAKB20/2||009.0" available="true">
       <price>572</price>
-      <oldprice>1144</oldprice>
+      <price_old>1144</price_old>
     </offer>
-    <offer id="OR|GRAKB20/8||0037" available="1">
+    <offer id="OR|GRAKB20/8||0037" available="true">
       <price>2480</price>
-      <oldprice>4960</oldprice>
+      <price_old>4960</price_old>
     </offer>
-    <offer id="GRAKB20/8||0037" available="1">
+    <offer id="GRAKB20/8||0037" available="true">
       <price>2114</price>
-      <oldprice>4228</oldprice>
+      <price_old>4228</price_old>
     </offer>
-    <offer id="OR|GRAKB20/6||0027" available="0">
+    <offer id="OR|GRAKB20/6||0027" available="false">
       <price>1969</price>
-      <oldprice>3939</oldprice>
+      <price_old>3939</price_old>
     </offer>
-    <offer id="GRAKB20/6||0027" available="0">
+    <offer id="GRAKB20/6||0027" available="false">
       <price>1603</price>
-      <oldprice>3206</oldprice>
+      <price_old>3206</price_old>
     </offer>
-    <offer id="OR|GRAKB20/4 Ind||0020" available="0">
+    <offer id="OR|GRAKB20/4 Ind||0020" available="false">
       <price>1245</price>
-      <oldprice>2490</oldprice>
+      <price_old>2490</price_old>
     </offer>
-    <offer id="GRAKB20/4 Ind||0020" available="0">
+    <offer id="GRAKB20/4 Ind||0020" available="false">
       <price>1134</price>
-      <oldprice>2268</oldprice>
+      <price_old>2268</price_old>
     </offer>
-    <offer id="GRAPCM40А/16-8||000150" available="1">
+    <offer id="GRAPCM40А/16-8||000150" available="true">
       <price>7800</price>
-      <oldprice>15600</oldprice>
+      <price_old>15600</price_old>
     </offer>
-    <offer id="GRAPCM40А/16-4||000110" available="1">
+    <offer id="GRAPCM40А/16-4||000110" available="true">
       <price>6165</price>
-      <oldprice>12330</oldprice>
+      <price_old>12330</price_old>
     </offer>
-    <offer id="GRAPC20/12-4 HS||00083" available="0">
+    <offer id="GRAPC20/12-4 HS||00083" available="false">
       <price>4465</price>
-      <oldprice>8930</oldprice>
+      <price_old>8930</price_old>
     </offer>
-    <offer id="GRAPC20А/12-4||00065" available="0">
+    <offer id="GRAPC20А/12-4||00065" available="false">
       <price>3545</price>
-      <oldprice>7091</oldprice>
+      <price_old>7091</price_old>
     </offer>
-    <offer id="GRTSP3М||00025" available="1">
+    <offer id="GRTSP3М||00025" available="true">
       <price>1500</price>
-      <oldprice>3000</oldprice>
+      <price_old>3000</price_old>
     </offer>
-    <offer id="GRTSP2500||00025" available="0">
+    <offer id="GRTSP2500||00025" available="false">
       <price>1500</price>
-      <oldprice>3000</oldprice>
+      <price_old>3000</price_old>
     </offer>
-    <offer id="GRTSP2М||00020" available="0">
+    <offer id="GRTSP2М||00020" available="false">
       <price>1134</price>
-      <oldprice>2268</oldprice>
+      <price_old>2268</price_old>
     </offer>
-    <offer id="GRAPC8HS/4-2||00059" available="0">
+    <offer id="GRAPC8HS/4-2||00059" available="false">
       <price>3340</price>
-      <oldprice>6680</oldprice>
+      <price_old>6680</price_old>
     </offer>
-    <offer id="GRAPC8HS/4-1||00044" available="1">
+    <offer id="GRAPC8HS/4-1||00044" available="true">
       <price>2625</price>
-      <oldprice>5250</oldprice>
+      <price_old>5250</price_old>
     </offer>
-    <offer id="GRAPC6М/2-2||00034" available="0">
+    <offer id="GRAPC6М/2-2||00034" available="false">
       <price>1756</price>
-      <oldprice>3512</oldprice>
+      <price_old>3512</price_old>
     </offer>
-    <offer id="GRAPC6М/2-1||00025" available="0">
+    <offer id="GRAPC6М/2-1||00025" available="false">
       <price>1347</price>
-      <oldprice>2694</oldprice>
+      <price_old>2694</price_old>
     </offer>
-    <offer id="GRAPC20/8-0|0028.0" available="0">
+    <offer id="GRAPC20/8-0|0028.0" available="false">
       <price>132</price>
-      <oldprice>264</oldprice>
+      <price_old>264</price_old>
     </offer>
-    <offer id="GRAPC8М/3-2||00047" available="0">
+    <offer id="GRAPC8М/3-2||00047" available="false">
       <price>2369</price>
-      <oldprice>4738</oldprice>
+      <price_old>4738</price_old>
     </offer>
-    <offer id="GRAPC8М/3-1||00035" available="0">
+    <offer id="GRAPC8М/3-1||00035" available="false">
       <price>1756</price>
-      <oldprice>3512</oldprice>
+      <price_old>3512</price_old>
     </offer>
-    <offer id="GRAPC6/2-2||00034" available="0">
+    <offer id="GRAPC6/2-2||00034" available="false">
       <price>1756</price>
-      <oldprice>3512</oldprice>
+      <price_old>3512</price_old>
     </offer>
-    <offer id="GRAPC6/2-1||00025" available="0">
+    <offer id="GRAPC6/2-1||00025" available="false">
       <price>1347</price>
-      <oldprice>2694</oldprice>
+      <price_old>2694</price_old>
     </offer>
-    <offer id="GRAPC20/6-2BL|0030.0" available="0">
+    <offer id="GRAPC20/6-2BL|0030.0" available="false">
       <price>145</price>
-      <oldprice>290</oldprice>
+      <price_old>290</price_old>
     </offer>
-    <offer id="GRAPC20/6-1BL|0023.0" available="0">
+    <offer id="GRAPC20/6-1BL|0023.0" available="false">
       <price>137</price>
-      <oldprice>274</oldprice>
+      <price_old>274</price_old>
     </offer>
-    <offer id="GRCA40F/20BL-1||00053" available="0">
+    <offer id="GRCA40F/20BL-1||00053" available="false">
       <price>3104</price>
-      <oldprice>6208</oldprice>
+      <price_old>6208</price_old>
     </offer>
-    <offer id="GRCA40F/20BL-base||00042" available="0">
+    <offer id="GRCA40F/20BL-base||00042" available="false">
       <price>2509</price>
-      <oldprice>5018</oldprice>
+      <price_old>5018</price_old>
     </offer>
-    <offer id="GRCA30F/20BL-2||00045" available="0">
+    <offer id="GRCA30F/20BL-2||00045" available="false">
       <price>2671</price>
-      <oldprice>5342</oldprice>
+      <price_old>5342</price_old>
     </offer>
-    <offer id="GRCA30F/20BL-1||00035" available="0">
+    <offer id="GRCA30F/20BL-1||00035" available="false">
       <price>2130</price>
-      <oldprice>4260</oldprice>
+      <price_old>4260</price_old>
     </offer>
-    <offer id="GRCA30F/20BL-base||00024" available="0">
+    <offer id="GRCA30F/20BL-base||00024" available="false">
       <price>1535</price>
-      <oldprice>3070</oldprice>
+      <price_old>3070</price_old>
     </offer>
-    <offer id="GRCA20BL-base||00025" available="0">
+    <offer id="GRCA20BL-base||00025" available="false">
       <price>1589</price>
-      <oldprice>3178</oldprice>
+      <price_old>3178</price_old>
     </offer>
-    <offer id="GRDA2013UBL HS-1||00088" available="1">
+    <offer id="GRDA2013UBL HS-1||00088" available="true">
       <price>3753</price>
-      <oldprice>7506</oldprice>
+      <price_old>7506</price_old>
     </offer>
-    <offer id="GRDA2013UBL HS||00088" available="1">
+    <offer id="GRDA2013UBL HS||00088" available="true">
       <price>4998</price>
-      <oldprice>9996</oldprice>
+      <price_old>9996</price_old>
     </offer>
-    <offer id="GRDA2013UBL-0||0029.0" available="0">
+    <offer id="GRDA2013UBL-0||0029.0" available="false">
       <price>1805</price>
-      <oldprice>3610</oldprice>
+      <price_old>3610</price_old>
     </offer>
-    <offer id="GRDA20/2UBL||0041.0" available="0">
+    <offer id="GRDA20/2UBL||0041.0" available="false">
       <price>2184</price>
-      <oldprice>4368</oldprice>
+      <price_old>4368</price_old>
     </offer>
-    <offer id="GRAG2100UBL||000190" available="1">
+    <offer id="GRAG2100UBL||000190" available="true">
       <price>10695</price>
-      <oldprice>21390</oldprice>
+      <price_old>21390</price_old>
     </offer>
-    <offer id="GRAG1100UBL||00094" available="0">
+    <offer id="GRAG1100UBL||00094" available="false">
       <price>5323</price>
-      <oldprice>10646</oldprice>
+      <price_old>10646</price_old>
     </offer>
-    <offer id="GRAG1100UBL-1||00075" available="0">
+    <offer id="GRAG1100UBL-1||00075" available="false">
       <price>4295</price>
-      <oldprice>8590</oldprice>
+      <price_old>8590</price_old>
     </offer>
-    <offer id="GRAG800UBL-1||00063.0" available="0">
+    <offer id="GRAG800UBL-1||00063.0" available="false">
       <price>3645</price>
-      <oldprice>7291</oldprice>
+      <price_old>7291</price_old>
     </offer>
-    <offer id="СФП45Ч|2258317319" available="1">
+    <offer id="СФП45Ч|2258317319" available="true">
       <price>6283</price>
-      <oldprice>9076</oldprice>
+      <price_old>9076</price_old>
     </offer>
-    <offer id="2258303694" available="1">
+    <offer id="2258303694" available="true">
       <price>6874</price>
     </offer>
-    <offer id="2258288388" available="0">
+    <offer id="2258288388" available="false">
       <price>10348</price>
     </offer>
-    <offer id="2258249358" available="1">
+    <offer id="2258249358" available="true">
       <price>5475</price>
     </offer>
-    <offer id="2258203022" available="1">
+    <offer id="2258203022" available="true">
       <price>5790</price>
     </offer>
-    <offer id="978772097" available="1">
+    <offer id="978772097" available="true">
       <price>6747</price>
     </offer>
-    <offer id="978770881" available="1">
+    <offer id="978770881" available="true">
       <price>6238</price>
     </offer>
-    <offer id="734773096" available="0">
+    <offer id="734773096" available="false">
       <price>3200</price>
     </offer>
-    <offer id="КАФ30|003300" available="0">
+    <offer id="КАФ30|003300" available="false">
       <price>4300</price>
-      <oldprice>5300</oldprice>
+      <price_old>5300</price_old>
     </offer>
-    <offer id="КАФ20|002880" available="0">
+    <offer id="КАФ20|002880" available="false">
       <price>3900</price>
-      <oldprice>4900</oldprice>
+      <price_old>4900</price_old>
     </offer>
-    <offer id="КАФ15|002620" available="0">
+    <offer id="КАФ15|002620" available="false">
       <price>3650</price>
-      <oldprice>4650</oldprice>
+      <price_old>4650</price_old>
     </offer>
-    <offer id="КАФ12|002500" available="0">
+    <offer id="КАФ12|002500" available="false">
       <price>3500</price>
-      <oldprice>4500</oldprice>
+      <price_old>4500</price_old>
     </offer>
-    <offer id="КАФ10|002380" available="1">
+    <offer id="КАФ10|002380" available="true">
       <price>3300</price>
-      <oldprice>4300</oldprice>
+      <price_old>4300</price_old>
     </offer>
-    <offer id="КАФ8|002300" available="1">
+    <offer id="КАФ8|002300" available="true">
       <price>3300</price>
-      <oldprice>4300</oldprice>
+      <price_old>4300</price_old>
     </offer>
-    <offer id="КУЧ16002400" available="1">
+    <offer id="КУЧ16002400" available="true">
       <price>2900</price>
-      <oldprice>3400</oldprice>
+      <price_old>3400</price_old>
     </offer>
-    <offer id="КУЧ12001700" available="1">
+    <offer id="КУЧ12001700" available="true">
       <price>2200</price>
-      <oldprice>2700</oldprice>
+      <price_old>2700</price_old>
     </offer>
-    <offer id="КУЧ10001500" available="1">
+    <offer id="КУЧ10001500" available="true">
       <price>2000</price>
-      <oldprice>2500</oldprice>
+      <price_old>2500</price_old>
     </offer>
-    <offer id="КАЛЬМАР-2|00930" available="1">
+    <offer id="КАЛЬМАР-2|00930" available="true">
       <price>1650</price>
-      <oldprice>1870</oldprice>
+      <price_old>1870</price_old>
     </offer>
-    <offer id="Grand ПГ-1" available="0">
+    <offer id="Grand ПГ-1" available="false">
       <price>400</price>
-      <oldprice>450</oldprice>
+      <price_old>450</price_old>
     </offer>
-    <offer id="Grand ПГ-2М" available="0">
+    <offer id="Grand ПГ-2М" available="false">
       <price>450</price>
-      <oldprice>500</oldprice>
+      <price_old>500</price_old>
     </offer>
-    <offer id="СФП45Ч|0004400.0" available="1">
+    <offer id="СФП45Ч|0004400.0" available="true">
       <price>6353</price>
-      <oldprice>9076</oldprice>
+      <price_old>9076</price_old>
     </offer>
-    <offer id="СФП45|0004400.0" available="0">
+    <offer id="СФП45|0004400.0" available="false">
       <price>6353</price>
-      <oldprice>9076</oldprice>
+      <price_old>9076</price_old>
     </offer>
-    <offer id="СФП20|0003330.0" available="1">
+    <offer id="СФП20|0003330.0" available="true">
       <price>4824</price>
-      <oldprice>6892</oldprice>
+      <price_old>6892</price_old>
     </offer>
-    <offer id="СФП35Н|0006700.0" available="0">
+    <offer id="СФП35Н|0006700.0" available="false">
       <price>10059</price>
-      <oldprice>14370</oldprice>
+      <price_old>14370</price_old>
     </offer>
-    <offer id="СФП35Ч|0003650.0" available="0">
+    <offer id="СФП35Ч|0003650.0" available="false">
       <price>5412</price>
-      <oldprice>7732</oldprice>
+      <price_old>7732</price_old>
     </offer>
-    <offer id="СФП35|0003650.0" available="0">
+    <offer id="СФП35|0003650.0" available="false">
       <price>5412</price>
-      <oldprice>7732</oldprice>
+      <price_old>7732</price_old>
     </offer>
-    <offer id="YEGT2850||00062.0" available="0">
+    <offer id="YEGT2850||00062.0" available="false">
       <price>2880</price>
-      <oldprice>5760</oldprice>
+      <price_old>5760</price_old>
     </offer>
-    <offer id="OR|YEGT2850||00062.0" available="0">
+    <offer id="OR|YEGT2850||00062.0" available="false">
       <price>3247</price>
-      <oldprice>6494</oldprice>
+      <price_old>6494</price_old>
     </offer>
-    <offer id="OR|ELKG2700||00059.0" available="0">
+    <offer id="OR|ELKG2700||00059.0" available="false">
       <price>3094</price>
-      <oldprice>6188</oldprice>
+      <price_old>6188</price_old>
     </offer>
-    <offer id="ELKG2700||00059.0" available="0">
+    <offer id="ELKG2700||00059.0" available="false">
       <price>2727</price>
-      <oldprice>5454</oldprice>
+      <price_old>5454</price_old>
     </offer>
-    <offer id="OR|GRTE150||00025.0" available="0">
+    <offer id="OR|GRTE150||00025.0" available="false">
       <price>1867</price>
-      <oldprice>3735</oldprice>
+      <price_old>3735</price_old>
     </offer>
-    <offer id="GRTE150||00025.0" available="0">
+    <offer id="GRTE150||00025.0" available="false">
       <price>1500</price>
-      <oldprice>3000</oldprice>
+      <price_old>3000</price_old>
     </offer>
-    <offer id="OR|GRPD2350SE||00046.0" available="0">
+    <offer id="OR|GRPD2350SE||00046.0" available="false">
       <price>3113</price>
-      <oldprice>6226</oldprice>
+      <price_old>6226</price_old>
     </offer>
-    <offer id="GRPD2350SE||00046.0" available="0">
+    <offer id="GRPD2350SE||00046.0" available="false">
       <price>2725</price>
-      <oldprice>5450</oldprice>
+      <price_old>5450</price_old>
     </offer>
-    <offer id="OR|GRMP1850||00042.0" available="1">
+    <offer id="OR|GRMP1850||00042.0" available="true">
       <price>2897</price>
-      <oldprice>5794</oldprice>
+      <price_old>5794</price_old>
     </offer>
-    <offer id="GRMP1850||00042.0" available="1">
+    <offer id="GRMP1850||00042.0" available="true">
       <price>2509</price>
-      <oldprice>5018</oldprice>
+      <price_old>5018</price_old>
     </offer>
-    <offer id="OR|GRME2300/2||00065.0" available="0">
+    <offer id="OR|GRME2300/2||00065.0" available="false">
       <price>4142</price>
-      <oldprice>8284</oldprice>
+      <price_old>8284</price_old>
     </offer>
-    <offer id="GRME2300/2||00065.0" available="0">
+    <offer id="GRME2300/2||00065.0" available="false">
       <price>3753</price>
-      <oldprice>7506</oldprice>
+      <price_old>7506</price_old>
     </offer>
-    <offer id="OR|GRMSS185||00060.0" available="0">
+    <offer id="OR|GRMSS185||00060.0" available="false">
       <price>3871</price>
-      <oldprice>7742</oldprice>
+      <price_old>7742</price_old>
     </offer>
-    <offer id="GRMSS185||00060.0" available="0">
+    <offer id="GRMSS185||00060.0" available="false">
       <price>3483</price>
-      <oldprice>6966</oldprice>
+      <price_old>6966</price_old>
     </offer>
-    <offer id="OR|GRDA16BLD||00040" available="1">
+    <offer id="OR|GRDA16BLD||00040" available="true">
       <price>2356</price>
-      <oldprice>4712</oldprice>
+      <price_old>4712</price_old>
     </offer>
-    <offer id="GRDA16BLD||00040" available="1">
+    <offer id="GRDA16BLD||00040" available="true">
       <price>1968</price>
-      <oldprice>3936</oldprice>
+      <price_old>3936</price_old>
     </offer>
-    <offer id="OR|GRDA16BL||00038" available="1">
+    <offer id="OR|GRDA16BL||00038" available="true">
       <price>2248</price>
-      <oldprice>4496</oldprice>
+      <price_old>4496</price_old>
     </offer>
-    <offer id="GRDA16BL||00038" available="1">
+    <offer id="GRDA16BL||00038" available="true">
       <price>1859</price>
-      <oldprice>3718</oldprice>
+      <price_old>3718</price_old>
     </offer>
-    <offer id="OR|GRAPCM40/16||00140" available="0">
+    <offer id="OR|GRAPCM40/16||00140" available="false">
       <price>6912</price>
-      <oldprice>13824</oldprice>
+      <price_old>13824</price_old>
     </offer>
-    <offer id="GRAPCM40/16||00140" available="0">
+    <offer id="GRAPCM40/16||00140" available="false">
       <price>6523</price>
-      <oldprice>13046</oldprice>
+      <price_old>13046</price_old>
     </offer>
-    <offer id="OR|GRAPC20/M8-4||00074" available="0">
+    <offer id="OR|GRAPC20/M8-4||00074" available="false">
       <price>3834</price>
-      <oldprice>4793</oldprice>
+      <price_old>4793</price_old>
     </offer>
-    <offer id="OR|GRAPC20/M8-2||000120" available="0">
+    <offer id="OR|GRAPC20/M8-2||000120" available="false">
       <price>6912</price>
-      <oldprice>13824</oldprice>
+      <price_old>13824</price_old>
     </offer>
-    <offer id="GRAPC20/M8-4||00074" available="0">
+    <offer id="GRAPC20/M8-4||00074" available="false">
       <price>3667</price>
-      <oldprice>4584</oldprice>
+      <price_old>4584</price_old>
     </offer>
-    <offer id="GRAPC20/M8-1||000100" available="0">
+    <offer id="GRAPC20/M8-1||000100" available="false">
       <price>5334</price>
-      <oldprice>10668</oldprice>
+      <price_old>10668</price_old>
     </offer>
-    <offer id="OR|GRAPC20/M8-1||000100" available="0">
+    <offer id="OR|GRAPC20/M8-1||000100" available="false">
       <price>5700</price>
-      <oldprice>11400</oldprice>
+      <price_old>11400</price_old>
     </offer>
-    <offer id="GRAPC20/M8-2||000120" available="0">
+    <offer id="GRAPC20/M8-2||000120" available="false">
       <price>6523</price>
-      <oldprice>13046</oldprice>
+      <price_old>13046</price_old>
     </offer>
-    <offer id="К01-50T|000240" available="0">
+    <offer id="К01-50T|000240" available="false">
       <price>370</price>
-      <oldprice>463</oldprice>
+      <price_old>463</price_old>
     </offer>
-    <offer id="К040T|000350" available="0">
+    <offer id="К040T|000350" available="false">
       <price>639</price>
-      <oldprice>723</oldprice>
+      <price_old>723</price_old>
     </offer>
-    <offer id="К030T|000300" available="0">
+    <offer id="К030T|000300" available="false">
       <price>495</price>
-      <oldprice>567</oldprice>
+      <price_old>567</price_old>
     </offer>
-    <offer id="К0150T|000535" available="0">
+    <offer id="К0150T|000535" available="false">
       <price>810</price>
-      <oldprice>998</oldprice>
+      <price_old>998</price_old>
     </offer>
-    <offer id="Т72ЛА|0002350.0" available="0">
+    <offer id="Т72ЛА|0002350.0" available="false">
       <price>2942</price>
-      <oldprice>3678</oldprice>
+      <price_old>3678</price_old>
     </offer>
-    <offer id="РА70ТР|0001050.0" available="1">
+    <offer id="РА70ТР|0001050.0" available="true">
       <price>1636</price>
-      <oldprice>2045</oldprice>
+      <price_old>2045</price_old>
     </offer>
-    <offer id="РА70А-S|0001050.0" available="0">
+    <offer id="РА70А-S|0001050.0" available="false">
       <price>1177</price>
-      <oldprice>1472</oldprice>
+      <price_old>1472</price_old>
     </offer>
-    <offer id="РА150А-S|000960" available="0">
+    <offer id="РА150А-S|000960" available="false">
       <price>1365</price>
-      <oldprice>1707</oldprice>
+      <price_old>1707</price_old>
     </offer>
-    <offer id="РА70ТМ|0001050.0" available="1">
+    <offer id="РА70ТМ|0001050.0" available="true">
       <price>1706</price>
-      <oldprice>2133</oldprice>
+      <price_old>2133</price_old>
     </offer>
-    <offer id="К0120T|00500" available="0">
+    <offer id="К0120T|00500" available="false">
       <price>855</price>
-      <oldprice>972</oldprice>
+      <price_old>972</price_old>
     </offer>
-    <offer id="К0100T|00460" available="0">
+    <offer id="К0100T|00460" available="false">
       <price>783</price>
-      <oldprice>903</oldprice>
+      <price_old>903</price_old>
     </offer>
-    <offer id="К080T|00435" available="0">
+    <offer id="К080T|00435" available="false">
       <price>747</price>
-      <oldprice>864</oldprice>
+      <price_old>864</price_old>
     </offer>
-    <offer id="К070T|00420" available="0">
+    <offer id="К070T|00420" available="false">
       <price>706</price>
-      <oldprice>837</oldprice>
+      <price_old>837</price_old>
     </offer>
-    <offer id="К060T|00390" available="0">
+    <offer id="К060T|00390" available="false">
       <price>693</price>
-      <oldprice>795</oldprice>
+      <price_old>795</price_old>
     </offer>
-    <offer id="К050T|00370" available="0">
+    <offer id="К050T|00370" available="false">
       <price>684</price>
-      <oldprice>764</oldprice>
+      <price_old>764</price_old>
     </offer>
-    <offer id="OR|GRBP6300||00063.0" available="0">
+    <offer id="OR|GRBP6300||00063.0" available="false">
       <price>3656</price>
-      <oldprice>7312</oldprice>
+      <price_old>7312</price_old>
     </offer>
-    <offer id="GRBP6300||00063.0" available="0">
+    <offer id="GRBP6300||00063.0" available="false">
       <price>3289</price>
-      <oldprice>6578</oldprice>
+      <price_old>6578</price_old>
     </offer>
-    <offer id="OR|GRBP4500||00055.0" available="0">
+    <offer id="OR|GRBP4500||00055.0" available="false">
       <price>3247</price>
-      <oldprice>6494</oldprice>
+      <price_old>6494</price_old>
     </offer>
-    <offer id="GRBP4500||00055.0" available="0">
+    <offer id="GRBP4500||00055.0" available="false">
       <price>2880</price>
-      <oldprice>5760</oldprice>
+      <price_old>5760</price_old>
     </offer>
-    <offer id="OR|GRNVB305||00015.0" available="0">
+    <offer id="OR|GRNVB305||00015.0" available="false">
       <price>1048</price>
-      <oldprice>2096</oldprice>
+      <price_old>2096</price_old>
     </offer>
-    <offer id="GRNVB305||00015.0" available="0">
+    <offer id="GRNVB305||00015.0" available="false">
       <price>930</price>
-      <oldprice>1861</oldprice>
+      <price_old>1861</price_old>
     </offer>
-    <offer id="OR|GRNVB250||00015.0" available="0">
+    <offer id="OR|GRNVB250||00015.0" available="false">
       <price>1048</price>
-      <oldprice>2096</oldprice>
+      <price_old>2096</price_old>
     </offer>
-    <offer id="GRNVB250||00015.0" available="0">
+    <offer id="GRNVB250||00015.0" available="false">
       <price>930</price>
-      <oldprice>1861</oldprice>
+      <price_old>1861</price_old>
     </offer>
-    <offer id="OR|GRNP300U||00011.5" available="0">
+    <offer id="OR|GRNP300U||00011.5" available="false">
       <price>642</price>
-      <oldprice>1284</oldprice>
+      <price_old>1284</price_old>
     </offer>
-    <offer id="GRNP300U||00011.5" available="0">
+    <offer id="GRNP300U||00011.5" available="false">
       <price>524</price>
-      <oldprice>1048</oldprice>
+      <price_old>1048</price_old>
     </offer>
-    <offer id="OR|GRMSU20BL||00033.0" available="0">
+    <offer id="OR|GRMSU20BL||00033.0" available="false">
       <price>4033</price>
-      <oldprice>8066</oldprice>
+      <price_old>8066</price_old>
     </offer>
-    <offer id="GRMSU20BL||00033.0" available="0">
+    <offer id="GRMSU20BL||00033.0" available="false">
       <price>3645</price>
-      <oldprice>7291</oldprice>
+      <price_old>7291</price_old>
     </offer>
-    <offer id="OR|GRZU20/2,4||0008" available="0">
+    <offer id="OR|GRZU20/2,4||0008" available="false">
       <price>529</price>
-      <oldprice>1058</oldprice>
+      <price_old>1058</price_old>
     </offer>
-    <offer id="OR|GRAKB20/2||00015" available="1">
+    <offer id="OR|GRAKB20/2||00015" available="true">
       <price>683</price>
-      <oldprice>1366</oldprice>
+      <price_old>1366</price_old>
     </offer>
-    <offer id="OR|GRAKB20/4||00027" available="0">
+    <offer id="OR|GRAKB20/4||00027" available="false">
       <price>938</price>
-      <oldprice>1877</oldprice>
+      <price_old>1877</price_old>
     </offer>
-    <offer id="GRZU20/2,4||0008" available="0">
+    <offer id="GRZU20/2,4||0008" available="false">
       <price>418</price>
-      <oldprice>836</oldprice>
+      <price_old>836</price_old>
     </offer>
-    <offer id="GRAKB20/2||00015" available="1">
+    <offer id="GRAKB20/2||00015" available="true">
       <price>572</price>
-      <oldprice>1144</oldprice>
+      <price_old>1144</price_old>
     </offer>
-    <offer id="GRAKB20/4||00027" available="0">
+    <offer id="GRAKB20/4||00027" available="false">
       <price>827</price>
-      <oldprice>1654</oldprice>
+      <price_old>1654</price_old>
     </offer>
-    <offer id="OR|GRAPC21BL||000115.0" available="0">
+    <offer id="OR|GRAPC21BL||000115.0" available="false">
       <price>6656</price>
-      <oldprice>13312</oldprice>
+      <price_old>13312</price_old>
     </offer>
-    <offer id="GRAPC21BL||000115.0" available="0">
+    <offer id="GRAPC21BL||000115.0" available="false">
       <price>6267</price>
-      <oldprice>12534</oldprice>
+      <price_old>12534</price_old>
     </offer>
-    <offer id="OR|GRAPC40BL||000145.0" available="0">
+    <offer id="OR|GRAPC40BL||000145.0" available="false">
       <price>7934</price>
-      <oldprice>15868</oldprice>
+      <price_old>15868</price_old>
     </offer>
-    <offer id="GRAPC40BL||000145.0" available="0">
+    <offer id="GRAPC40BL||000145.0" available="false">
       <price>7545</price>
-      <oldprice>15090</oldprice>
+      <price_old>15090</price_old>
     </offer>
-    <offer id="OR|GRAPC20/6-2||00058.0" available="0">
+    <offer id="OR|GRAPC20/6-2||00058.0" available="false">
       <price>15034</price>
-      <oldprice>17688</oldprice>
+      <price_old>17688</price_old>
     </offer>
-    <offer id="GRAPC20/6-2||00058.0" available="0">
+    <offer id="GRAPC20/6-2||00058.0" available="false">
       <price>14667</price>
-      <oldprice>17256</oldprice>
+      <price_old>17256</price_old>
     </offer>
-    <offer id="12083934" available="0">
+    <offer id="12083934" available="false">
       <price>4321</price>
-      <oldprice>5540</oldprice>
+      <price_old>5540</price_old>
     </offer>
-    <offer id="12083923" available="0">
+    <offer id="12083923" available="false">
       <price>3933</price>
-      <oldprice>5043</oldprice>
+      <price_old>5043</price_old>
     </offer>
-    <offer id="OR|ELPCE2800||00058" available="0">
+    <offer id="OR|ELPCE2800||00058" available="false">
       <price>3554</price>
-      <oldprice>7108</oldprice>
+      <price_old>7108</price_old>
     </offer>
-    <offer id="OR|ELPC2650М||00048" available="0">
+    <offer id="OR|ELPC2650М||00048" available="false">
       <price>3043</price>
-      <oldprice>6086</oldprice>
+      <price_old>6086</price_old>
     </offer>
-    <offer id="OR|ELPC2600||00037" available="0">
+    <offer id="OR|ELPC2600||00037" available="false">
       <price>2480</price>
-      <oldprice>4960</oldprice>
+      <price_old>4960</price_old>
     </offer>
-    <offer id="ELPCE2800||00058" available="0">
+    <offer id="ELPCE2800||00058" available="false">
       <price>3187</price>
-      <oldprice>6374</oldprice>
+      <price_old>6374</price_old>
     </offer>
-    <offer id="ELPC2650М||00048" available="0">
+    <offer id="ELPC2650М||00048" available="false">
       <price>2676</price>
-      <oldprice>5352</oldprice>
+      <price_old>5352</price_old>
     </offer>
-    <offer id="ELPC2600||00037" available="0">
+    <offer id="ELPC2600||00037" available="false">
       <price>2114</price>
-      <oldprice>4228</oldprice>
+      <price_old>4228</price_old>
     </offer>
-    <offer id="OR|ELMZS350||00025" available="0">
+    <offer id="OR|ELMZS350||00025" available="false">
       <price>1816</price>
-      <oldprice>3632</oldprice>
+      <price_old>3632</price_old>
     </offer>
-    <offer id="ELMZS350||00025" available="0">
+    <offer id="ELMZS350||00025" available="false">
       <price>1449</price>
-      <oldprice>2898</oldprice>
+      <price_old>2898</price_old>
     </offer>
-    <offer id="ELLSM1250||00044" available="1">
+    <offer id="ELLSM1250||00044" available="true">
       <price>2617</price>
-      <oldprice>5234</oldprice>
+      <price_old>5234</price_old>
     </offer>
-    <offer id="OR|ELLSM1010||00039" available="1">
+    <offer id="OR|ELLSM1010||00039" available="true">
       <price>2735</price>
-      <oldprice>5470</oldprice>
+      <price_old>5470</price_old>
     </offer>
-    <offer id="OR|ELLSM1250||00044" available="1">
+    <offer id="OR|ELLSM1250||00044" available="true">
       <price>3005</price>
-      <oldprice>6010</oldprice>
+      <price_old>6010</price_old>
     </offer>
-    <offer id="ELLSM1010||00039" available="1">
+    <offer id="ELLSM1010||00039" available="true">
       <price>2346</price>
-      <oldprice>4692</oldprice>
+      <price_old>4692</price_old>
     </offer>
-    <offer id="OR|ELPD2350||00055" available="0">
+    <offer id="OR|ELPD2350||00055" available="false">
       <price>3600</price>
-      <oldprice>7200</oldprice>
+      <price_old>7200</price_old>
     </offer>
-    <offer id="ELPD2350||00055" available="0">
+    <offer id="ELPD2350||00055" available="false">
       <price>3212</price>
-      <oldprice>6424</oldprice>
+      <price_old>6424</price_old>
     </offer>
-    <offer id="OR|GRNSS1650||00085.00" available="0">
+    <offer id="OR|GRNSS1650||00085.00" available="false">
       <price>5224</price>
-      <oldprice>10448</oldprice>
+      <price_old>10448</price_old>
     </offer>
-    <offer id="GRNSS2100||000195.00" available="0">
+    <offer id="GRNSS2100||000195.00" available="false">
       <price>10965</price>
-      <oldprice>21930</oldprice>
+      <price_old>21930</price_old>
     </offer>
-    <offer id="OR|GRNSS2100||000195.00" available="0">
+    <offer id="OR|GRNSS2100||000195.00" available="false">
       <price>11377</price>
-      <oldprice>22754</oldprice>
+      <price_old>22754</price_old>
     </offer>
-    <offer id="ELNSS1600||00083" available="0">
+    <offer id="ELNSS1600||00083" available="false">
       <price>4728</price>
-      <oldprice>9456</oldprice>
+      <price_old>9456</price_old>
     </offer>
-    <offer id="GRNSS1650||00085.00" available="0">
+    <offer id="GRNSS1650||00085.00" available="false">
       <price>4836</price>
-      <oldprice>9672</oldprice>
+      <price_old>9672</price_old>
     </offer>
-    <offer id="OR|ELNSS1600||00083" available="0">
+    <offer id="OR|ELNSS1600||00083" available="false">
       <price>5116</price>
-      <oldprice>10232</oldprice>
+      <price_old>10232</price_old>
     </offer>
-    <offer id="ELNSS1500||00080" available="0">
+    <offer id="ELNSS1500||00080" available="false">
       <price>4565</price>
-      <oldprice>9130</oldprice>
+      <price_old>9130</price_old>
     </offer>
-    <offer id="OR|ELNSS1500||00080" available="0">
+    <offer id="OR|ELNSS1500||00080" available="false">
       <price>4953</price>
-      <oldprice>9906</oldprice>
+      <price_old>9906</price_old>
     </offer>
-    <offer id="OR|ELLE100||00029" available="1">
+    <offer id="OR|ELLE100||00029" available="true">
       <price>2193</price>
-      <oldprice>4386</oldprice>
+      <price_old>4386</price_old>
     </offer>
-    <offer id="ELLE100||00029" available="1">
+    <offer id="ELLE100||00029" available="true">
       <price>1805</price>
-      <oldprice>3610</oldprice>
+      <price_old>3610</price_old>
     </offer>
-    <offer id="OR|ELMSU1250||00022.5" available="1">
+    <offer id="OR|ELMSU1250||00022.5" available="true">
       <price>1372</price>
-      <oldprice>2744</oldprice>
+      <price_old>2744</price_old>
     </offer>
-    <offer id="ELMSU1150||00020.5" available="0">
+    <offer id="ELMSU1150||00020.5" available="false">
       <price>1146</price>
-      <oldprice>2292</oldprice>
+      <price_old>2292</price_old>
     </offer>
-    <offer id="ELMSU1250||00022.5" available="1">
+    <offer id="ELMSU1250||00022.5" available="true">
       <price>1255</price>
-      <oldprice>2510</oldprice>
+      <price_old>2510</price_old>
     </offer>
-    <offer id="ELMSU2650||00047" available="0">
+    <offer id="ELMSU2650||00047" available="false">
       <price>2725</price>
-      <oldprice>5450</oldprice>
+      <price_old>5450</price_old>
     </offer>
-    <offer id="OR|ELMSU2650||00047" available="0">
+    <offer id="OR|ELMSU2650||00047" available="false">
       <price>3113</price>
-      <oldprice>6226</oldprice>
+      <price_old>6226</price_old>
     </offer>
-    <offer id="OR|ELMSU1150||00020.5" available="0">
+    <offer id="OR|ELMSU1150||00020.5" available="false">
       <price>1264</price>
-      <oldprice>2528</oldprice>
+      <price_old>2528</price_old>
     </offer>
-    <offer id="OR|ELMSU1250E||00023.5" available="0">
+    <offer id="OR|ELMSU1250E||00023.5" available="false">
       <price>1842</price>
-      <oldprice>3685</oldprice>
+      <price_old>3685</price_old>
     </offer>
-    <offer id="ELMSU1250E||00023.5" available="0">
+    <offer id="ELMSU1250E||00023.5" available="false">
       <price>1453</price>
-      <oldprice>2906</oldprice>
+      <price_old>2906</price_old>
     </offer>
-    <offer id="OR|GRPC2800||00058" available="0">
+    <offer id="OR|GRPC2800||00058" available="false">
       <price>3554</price>
-      <oldprice>7108</oldprice>
+      <price_old>7108</price_old>
     </offer>
-    <offer id="OR|GRPC2750||00057" available="0">
+    <offer id="OR|GRPC2750||00057" available="false">
       <price>3503</price>
-      <oldprice>7006</oldprice>
+      <price_old>7006</price_old>
     </offer>
-    <offer id="OR|GRPC2700М||00048" available="1">
+    <offer id="OR|GRPC2700М||00048" available="true">
       <price>3247</price>
-      <oldprice>6494</oldprice>
+      <price_old>6494</price_old>
     </offer>
-    <offer id="GRPC2800||00058" available="0">
+    <offer id="GRPC2800||00058" available="false">
       <price>3187</price>
-      <oldprice>6374</oldprice>
+      <price_old>6374</price_old>
     </offer>
-    <offer id="GRPC2750||00057" available="0">
+    <offer id="GRPC2750||00057" available="false">
       <price>3136</price>
-      <oldprice>6272</oldprice>
+      <price_old>6272</price_old>
     </offer>
-    <offer id="GRPC2700М||00048" available="1">
+    <offer id="GRPC2700М||00048" available="true">
       <price>2880</price>
-      <oldprice>5760</oldprice>
+      <price_old>5760</price_old>
     </offer>
-    <offer id="OR|ММС|003300" available="0">
+    <offer id="OR|ММС|003300" available="false">
       <price>2800</price>
-      <oldprice>4000</oldprice>
+      <price_old>4000</price_old>
     </offer>
-    <offer id="ММС|003300" available="0">
+    <offer id="ММС|003300" available="false">
       <price>2236</price>
-      <oldprice>3195</oldprice>
+      <price_old>3195</price_old>
     </offer>
-    <offer id="OR|СЛЗ15|0006200" available="0">
+    <offer id="OR|СЛЗ15|0006200" available="false">
       <price>8330</price>
-      <oldprice>11900</oldprice>
+      <price_old>11900</price_old>
     </offer>
-    <offer id="OR|СЛЗ19|0004200" available="0">
+    <offer id="OR|СЛЗ19|0004200" available="false">
       <price>5742</price>
-      <oldprice>8203</oldprice>
+      <price_old>8203</price_old>
     </offer>
-    <offer id="OR|СЛЗ18|006700" available="1">
+    <offer id="OR|СЛЗ18|006700" available="true">
       <price>9036</price>
-      <oldprice>12909</oldprice>
+      <price_old>12909</price_old>
     </offer>
-    <offer id="СЛЗ15|006200" available="0">
+    <offer id="СЛЗ15|006200" available="false">
       <price>7765</price>
-      <oldprice>11093</oldprice>
+      <price_old>11093</price_old>
     </offer>
-    <offer id="СЛЗ19|004200" available="0">
+    <offer id="СЛЗ19|004200" available="false">
       <price>5177</price>
-      <oldprice>7396</oldprice>
+      <price_old>7396</price_old>
     </offer>
-    <offer id="СЛЗ18|006700" available="1">
+    <offer id="СЛЗ18|006700" available="true">
       <price>8471</price>
-      <oldprice>12102</oldprice>
+      <price_old>12102</price_old>
     </offer>
-    <offer id="OR|ПОФ6|003250" available="0">
+    <offer id="OR|ПОФ6|003250" available="false">
       <price>5445</price>
-      <oldprice>6150</oldprice>
+      <price_old>6150</price_old>
     </offer>
-    <offer id="OR|КБН|003390" available="0">
+    <offer id="OR|КБН|003390" available="false">
       <price>4578</price>
-      <oldprice>5723</oldprice>
+      <price_old>5723</price_old>
     </offer>
-    <offer id="OR|КБ|003090" available="0">
+    <offer id="OR|КБ|003090" available="false">
       <price>4390</price>
-      <oldprice>5223</oldprice>
+      <price_old>5223</price_old>
     </offer>
-    <offer id="OR|КДЭ|003470" available="0">
+    <offer id="OR|КДЭ|003470" available="false">
       <price>4523</price>
-      <oldprice>5654</oldprice>
+      <price_old>5654</price_old>
     </offer>
-    <offer id="OR|ПОФ4|002990" available="0">
+    <offer id="OR|ПОФ4|002990" available="false">
       <price>5121</price>
-      <oldprice>5500</oldprice>
+      <price_old>5500</price_old>
     </offer>
-    <offer id="OR|ПОФ3|003090" available="0">
+    <offer id="OR|ПОФ3|003090" available="false">
       <price>5650</price>
-      <oldprice>6200</oldprice>
+      <price_old>6200</price_old>
     </offer>
-    <offer id="КБН|003390" available="0">
+    <offer id="КБН|003390" available="false">
       <price>4412</price>
-      <oldprice>5515</oldprice>
+      <price_old>5515</price_old>
     </offer>
-    <offer id="КБ|003090" available="0">
+    <offer id="КБ|003090" available="false">
       <price>4012</price>
-      <oldprice>5015</oldprice>
+      <price_old>5015</price_old>
     </offer>
-    <offer id="КДР|001570" available="0">
+    <offer id="КДР|001570" available="false">
       <price>2045</price>
-      <oldprice>2557</oldprice>
+      <price_old>2557</price_old>
     </offer>
-    <offer id="КДЭ|003470" available="0">
+    <offer id="КДЭ|003470" available="false">
       <price>4356</price>
-      <oldprice>5445</oldprice>
+      <price_old>5445</price_old>
     </offer>
-    <offer id="ДБ|001520" available="0">
+    <offer id="ДБ|001520" available="false">
       <price>2263</price>
-      <oldprice>2400</oldprice>
+      <price_old>2400</price_old>
     </offer>
-    <offer id="ДБН|001700" available="0">
+    <offer id="ДБН|001700" available="false">
       <price>2534</price>
-      <oldprice>2800</oldprice>
+      <price_old>2800</price_old>
     </offer>
-    <offer id="ПОФ6|003250" available="0">
+    <offer id="ПОФ6|003250" available="false">
       <price>5445</price>
-      <oldprice>5900</oldprice>
+      <price_old>5900</price_old>
     </offer>
-    <offer id="ПОФ5|001650" available="0">
+    <offer id="ПОФ5|001650" available="false">
       <price>2814</price>
-      <oldprice>3598</oldprice>
+      <price_old>3598</price_old>
     </offer>
-    <offer id="ККМН|000820" available="0">
+    <offer id="ККМН|000820" available="false">
       <price>1134</price>
-      <oldprice>1418</oldprice>
+      <price_old>1418</price_old>
     </offer>
-    <offer id="ПОФ4|002990" available="0">
+    <offer id="ПОФ4|002990" available="false">
       <price>5121</price>
-      <oldprice>5800</oldprice>
+      <price_old>5800</price_old>
     </offer>
-    <offer id="ПОФ3|003090" available="0">
+    <offer id="ПОФ3|003090" available="false">
       <price>5290</price>
-      <oldprice>6129</oldprice>
+      <price_old>6129</price_old>
     </offer>
-    <offer id="ПОФ2|001400" available="0">
+    <offer id="ПОФ2|001400" available="false">
       <price>2464</price>
-      <oldprice>2800</oldprice>
+      <price_old>2800</price_old>
     </offer>
-    <offer id="КМКК|000780" available="0">
+    <offer id="КМКК|000780" available="false">
       <price>978</price>
-      <oldprice>1505</oldprice>
+      <price_old>1505</price_old>
     </offer>
-    <offer id="ПОФ1|001500" available="0">
+    <offer id="ПОФ1|001500" available="false">
       <price>2632</price>
-      <oldprice>2900</oldprice>
+      <price_old>2900</price_old>
     </offer>
-    <offer id="BZD|00450" available="0">
+    <offer id="BZD|00450" available="false">
       <price>623</price>
-      <oldprice>959</oldprice>
+      <price_old>959</price_old>
     </offer>
-    <offer id="OR|КR|00290" available="0">
+    <offer id="OR|КR|00290" available="false">
       <price>816</price>
-      <oldprice>1256</oldprice>
+      <price_old>1256</price_old>
     </offer>
-    <offer id="GBSVVR5|00800" available="0">
+    <offer id="GBSVVR5|00800" available="false">
       <price>1060</price>
-      <oldprice>1570</oldprice>
+      <price_old>1570</price_old>
     </offer>
-    <offer id="КR|00290" available="0">
+    <offer id="КR|00290" available="false">
       <price>442</price>
-      <oldprice>680</oldprice>
+      <price_old>680</price_old>
     </offer>
-    <offer id="OR|GBSVVR15|01200" available="0">
+    <offer id="OR|GBSVVR15|01200" available="false">
       <price>1846</price>
-      <oldprice>2840</oldprice>
+      <price_old>2840</price_old>
     </offer>
-    <offer id="GBSVVR12|01100" available="0">
+    <offer id="GBSVVR12|01100" available="false">
       <price>1360</price>
-      <oldprice>2093</oldprice>
+      <price_old>2093</price_old>
     </offer>
-    <offer id="GBSVVR8|000850" available="0">
+    <offer id="GBSVVR8|000850" available="false">
       <price>1410</price>
-      <oldprice>1656</oldprice>
+      <price_old>1656</price_old>
     </offer>
-    <offer id="nurik8 | 002900" available="0">
+    <offer id="nurik8 | 002900" available="false">
       <price>3398</price>
-      <oldprice>5228</oldprice>
+      <price_old>5228</price_old>
     </offer>
-    <offer id="OR|GBSVVR12|01100" available="0">
+    <offer id="OR|GBSVVR12|01100" available="false">
       <price>1733</price>
-      <oldprice>2667</oldprice>
+      <price_old>2667</price_old>
     </offer>
-    <offer id="nurik12 | 03200" available="0">
+    <offer id="nurik12 | 03200" available="false">
       <price>3738</price>
-      <oldprice>5751</oldprice>
+      <price_old>5751</price_old>
     </offer>
-    <offer id="OR|GBSVVR8|000850" available="0">
+    <offer id="OR|GBSVVR8|000850" available="false">
       <price>1780</price>
-      <oldprice>2231</oldprice>
+      <price_old>2231</price_old>
     </offer>
-    <offer id="OR|TR|00150" available="0">
+    <offer id="OR|TR|00150" available="false">
       <price>657</price>
-      <oldprice>1011</oldprice>
+      <price_old>1011</price_old>
     </offer>
-    <offer id="GBSVHK10|004200" available="0">
+    <offer id="GBSVHK10|004200" available="false">
       <price>4870</price>
-      <oldprice>7493</oldprice>
+      <price_old>7493</price_old>
     </offer>
-    <offer id="GBSV8|00730" available="0">
+    <offer id="GBSV8|00730" available="false">
       <price>145</price>
-      <oldprice>182</oldprice>
+      <price_old>182</price_old>
     </offer>
-    <offer id="OR|GBSV5|00680" available="0">
+    <offer id="OR|GBSV5|00680" available="false">
       <price>374</price>
-      <oldprice>468</oldprice>
+      <price_old>468</price_old>
     </offer>
-    <offer id="OR|GBSV8|00730" available="0">
+    <offer id="OR|GBSV8|00730" available="false">
       <price>381</price>
-      <oldprice>477</oldprice>
+      <price_old>477</price_old>
     </offer>
-    <offer id="TR|00150" available="0">
+    <offer id="TR|00150" available="false">
       <price>284</price>
-      <oldprice>437</oldprice>
+      <price_old>437</price_old>
     </offer>
-    <offer id="OR|GBSVVR5|00800" available="0">
+    <offer id="OR|GBSVVR5|00800" available="false">
       <price>1400</price>
-      <oldprice>2144</oldprice>
+      <price_old>2144</price_old>
     </offer>
-    <offer id="GBSVVR15|01200" available="0">
+    <offer id="GBSVVR15|01200" available="false">
       <price>1473</price>
-      <oldprice>2267</oldprice>
+      <price_old>2267</price_old>
     </offer>
-    <offer id="GBSVHK5|002700" available="0">
+    <offer id="GBSVHK5|002700" available="false">
       <price>3172</price>
-      <oldprice>4880</oldprice>
+      <price_old>4880</price_old>
     </offer>
-    <offer id="OR|GBSVHK10|004200" available="0">
+    <offer id="OR|GBSVHK10|004200" available="false">
       <price>5244</price>
-      <oldprice>8068</oldprice>
+      <price_old>8068</price_old>
     </offer>
-    <offer id="OR|GBSVHK5|002700" available="0">
+    <offer id="OR|GBSVHK5|002700" available="false">
       <price>3545</price>
-      <oldprice>5454</oldprice>
+      <price_old>5454</price_old>
     </offer>
-    <offer id="GBSV5" available="0">
+    <offer id="GBSV5" available="false">
       <price>1100</price>
-      <oldprice>1360</oldprice>
+      <price_old>1360</price_old>
     </offer>
-    <offer id="ПВНН15" available="0">
+    <offer id="ПВНН15" available="false">
       <price>2462</price>
-      <oldprice>3065</oldprice>
+      <price_old>3065</price_old>
     </offer>
-    <offer id="ПВНН10" available="0">
+    <offer id="ПВНН10" available="false">
       <price>2168</price>
-      <oldprice>2698</oldprice>
+      <price_old>2698</price_old>
     </offer>
-    <offer id="ПДД25" available="0">
+    <offer id="ПДД25" available="false">
       <price>4953</price>
-      <oldprice>6350</oldprice>
+      <price_old>6350</price_old>
     </offer>
-    <offer id="ПДН25" available="0">
+    <offer id="ПДН25" available="false">
       <price>4130</price>
-      <oldprice>5295</oldprice>
+      <price_old>5295</price_old>
     </offer>
-    <offer id="ПДН20" available="0">
+    <offer id="ПДН20" available="false">
       <price>3671</price>
-      <oldprice>4707</oldprice>
+      <price_old>4707</price_old>
     </offer>
-    <offer id="ПДД20" available="0">
+    <offer id="ПДД20" available="false">
       <price>4565</price>
-      <oldprice>5853</oldprice>
+      <price_old>5853</price_old>
     </offer>
-    <offer id="ПДН15" available="0">
+    <offer id="ПДН15" available="false">
       <price>3483</price>
-      <oldprice>4466</oldprice>
+      <price_old>4466</price_old>
     </offer>
-    <offer id="ПДН10" available="0">
+    <offer id="ПДН10" available="false">
       <price>3165</price>
-      <oldprice>4058</oldprice>
+      <price_old>4058</price_old>
     </offer>
-    <offer id="ПЛН25" available="0">
+    <offer id="ПЛН25" available="false">
       <price>4165</price>
-      <oldprice>5340</oldprice>
+      <price_old>5340</price_old>
     </offer>
-    <offer id="ПЛН20" available="0">
+    <offer id="ПЛН20" available="false">
       <price>3918</price>
-      <oldprice>5024</oldprice>
+      <price_old>5024</price_old>
     </offer>
-    <offer id="ПЛН15" available="0">
+    <offer id="ПЛН15" available="false">
       <price>3671</price>
-      <oldprice>4707</oldprice>
+      <price_old>4707</price_old>
     </offer>
-    <offer id="ПЛН10" available="0">
+    <offer id="ПЛН10" available="false">
       <price>3424</price>
-      <oldprice>4390</oldprice>
+      <price_old>4390</price_old>
     </offer>
-    <offer id="ПВЛД25" available="0">
+    <offer id="ПВЛД25" available="false">
       <price>4883</price>
-      <oldprice>6261</oldprice>
+      <price_old>6261</price_old>
     </offer>
-    <offer id="ПВЛН25" available="0">
+    <offer id="ПВЛН25" available="false">
       <price>4059</price>
-      <oldprice>5204</oldprice>
+      <price_old>5204</price_old>
     </offer>
-    <offer id="ПВЛН20" available="0">
+    <offer id="ПВЛН20" available="false">
       <price>3612</price>
-      <oldprice>4631</oldprice>
+      <price_old>4631</price_old>
     </offer>
-    <offer id="ПВЛД20" available="0">
+    <offer id="ПВЛД20" available="false">
       <price>4506</price>
-      <oldprice>5777</oldprice>
+      <price_old>5777</price_old>
     </offer>
-    <offer id="ПВЛН15" available="0">
+    <offer id="ПВЛН15" available="false">
       <price>3412</price>
-      <oldprice>4375</oldprice>
+      <price_old>4375</price_old>
     </offer>
-    <offer id="ПВЛН10" available="0">
+    <offer id="ПВЛН10" available="false">
       <price>3083</price>
-      <oldprice>3953</oldprice>
+      <price_old>3953</price_old>
     </offer>
-    <offer id="OR|GRMАG21BL||00082" available="0">
+    <offer id="OR|GRMАG21BL||00082" available="false">
       <price>4185</price>
-      <oldprice>5366</oldprice>
+      <price_old>5366</price_old>
     </offer>
-    <offer id="OR|GRNSS1750||000110.00" available="0">
+    <offer id="OR|GRNSS1750||000110.00" available="false">
       <price>6777</price>
-      <oldprice>13554</oldprice>
+      <price_old>13554</price_old>
     </offer>
-    <offer id="OR|GRCUT50||000190.00" available="0">
+    <offer id="OR|GRCUT50||000190.00" available="false">
       <price>11106</price>
-      <oldprice>22212</oldprice>
+      <price_old>22212</price_old>
     </offer>
-    <offer id="OR|GRCUT60||000255.00" available="0">
+    <offer id="OR|GRCUT60||000255.00" available="false">
       <price>14624</price>
-      <oldprice>29248</oldprice>
+      <price_old>29248</price_old>
     </offer>
-    <offer id="OR|GRTVE180||00021.00" available="0">
+    <offer id="OR|GRTVE180||00021.00" available="false">
       <price>1194</price>
-      <oldprice>2388</oldprice>
+      <price_old>2388</price_old>
     </offer>
-    <offer id="OR|GRTVE200||00023.00" available="0">
+    <offer id="OR|GRTVE200||00023.00" available="false">
       <price>1296</price>
-      <oldprice>2592</oldprice>
+      <price_old>2592</price_old>
     </offer>
-    <offer id="OR|GRTVE280||00032.00" available="0">
+    <offer id="OR|GRTVE280||00032.00" available="false">
       <price>1993</price>
-      <oldprice>2848</oldprice>
+      <price_old>2848</price_old>
     </offer>
-    <offer id="OR|GRMIG360||000150.00" available="0">
+    <offer id="OR|GRMIG360||000150.00" available="false">
       <price>8925</price>
-      <oldprice>17850</oldprice>
+      <price_old>17850</price_old>
     </offer>
-    <offer id="OR|GRMMA360K||00060.00" available="1">
+    <offer id="OR|GRMMA360K||00060.00" available="true">
       <price>3106</price>
-      <oldprice>3883</oldprice>
+      <price_old>3883</price_old>
     </offer>
-    <offer id="OR|GRMMA360||00055.00" available="0">
+    <offer id="OR|GRMMA360||00055.00" available="false">
       <price>3423</price>
-      <oldprice>6846</oldprice>
+      <price_old>6846</price_old>
     </offer>
-    <offer id="OR|GRMMA350||00088.00" available="1">
+    <offer id="OR|GRMMA350||00088.00" available="true">
       <price>4860</price>
-      <oldprice>9720</oldprice>
+      <price_old>9720</price_old>
     </offer>
-    <offer id="OR|GRMMA340К||00055.00" available="1">
+    <offer id="OR|GRMMA340К||00055.00" available="true">
       <price>3365</price>
-      <oldprice>6730</oldprice>
+      <price_old>6730</price_old>
     </offer>
-    <offer id="OR|GRMMA340||00050.00" available="0">
+    <offer id="OR|GRMMA340||00050.00" available="false">
       <price>3135</price>
-      <oldprice>6270</oldprice>
+      <price_old>6270</price_old>
     </offer>
-    <offer id="OR|GRMMA330||00079.00" available="1">
+    <offer id="OR|GRMMA330||00079.00" available="true">
       <price>4343</price>
-      <oldprice>8686</oldprice>
+      <price_old>8686</price_old>
     </offer>
-    <offer id="OR|GRMMA300||00038.00" available="0">
+    <offer id="OR|GRMMA300||00038.00" available="false">
       <price>2503</price>
-      <oldprice>5006</oldprice>
+      <price_old>5006</price_old>
     </offer>
-    <offer id="OR|GRKE900||00035.0" available="0">
+    <offer id="OR|GRKE900||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="OR|GRPD1950||00040.00" available="1">
+    <offer id="OR|GRPD1950||00040.00" available="true">
       <price>2626</price>
-      <oldprice>5252</oldprice>
+      <price_old>5252</price_old>
     </offer>
-    <offer id="OR|GRPD2400||00056.00" available="1">
+    <offer id="OR|GRPD2400||00056.00" available="true">
       <price>3655</price>
-      <oldprice>7310</oldprice>
+      <price_old>7310</price_old>
     </offer>
-    <offer id="OR|GRPD2150||00043.00" available="1">
+    <offer id="OR|GRPD2150||00043.00" available="true">
       <price>2789</price>
-      <oldprice>5578</oldprice>
+      <price_old>5578</price_old>
     </offer>
-    <offer id="OR|Grand AO-16||00035.0" available="0">
+    <offer id="OR|Grand AO-16||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="10995208" available="0">
+    <offer id="10995208" available="false">
       <price>5733</price>
-      <oldprice>7167</oldprice>
+      <price_old>7167</price_old>
     </offer>
-    <offer id="OR|GRBP5800||00088.00" available="1">
+    <offer id="OR|GRBP5800||00088.00" available="true">
       <price>5087</price>
-      <oldprice>10174</oldprice>
+      <price_old>10174</price_old>
     </offer>
-    <offer id="OR|GRBP4700||00095.00" available="1">
+    <offer id="OR|GRBP4700||00095.00" available="true">
       <price>4423</price>
-      <oldprice>8846</oldprice>
+      <price_old>8846</price_old>
     </offer>
-    <offer id="OR|GRBP3700||00090.00" available="0">
+    <offer id="OR|GRBP3700||00090.00" available="false">
       <price>5189</price>
-      <oldprice>10378</oldprice>
+      <price_old>10378</price_old>
     </offer>
-    <offer id="OR|GRBP3500||00068.00" available="1">
+    <offer id="OR|GRBP3500||00068.00" available="true">
       <price>3656</price>
-      <oldprice>7312</oldprice>
+      <price_old>7312</price_old>
     </offer>
-    <offer id="OR|GRPC2600||00043" available="1">
+    <offer id="OR|GRPC2600||00043" available="true">
       <price>2685</price>
-      <oldprice>5370</oldprice>
+      <price_old>5370</price_old>
     </offer>
-    <offer id="OR|GRAPC20/12-4||00035.0" available="0">
+    <offer id="OR|GRAPC20/12-4||00035.0" available="false">
       <price>4372</price>
-      <oldprice>8744</oldprice>
+      <price_old>8744</price_old>
     </offer>
-    <offer id="OR|GRAPC20V/8-4||00095.0" available="0">
+    <offer id="OR|GRAPC20V/8-4||00095.0" available="false">
       <price>4629</price>
-      <oldprice>5446</oldprice>
+      <price_old>5446</price_old>
     </offer>
-    <offer id="OR|GRAPC20/4_old||00053.0" available="0">
+    <offer id="OR|GRAPC20/4_old||00053.0" available="false">
       <price>2940</price>
-      <oldprice>5880</oldprice>
+      <price_old>5880</price_old>
     </offer>
-    <offer id="OR|GRAPC21||00035.0" available="0">
+    <offer id="OR|GRAPC21||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="OR|GRAPC20/64||00035.0" available="0">
+    <offer id="OR|GRAPC20/64||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="OR|GRAPC20/62||00035.0" available="0">
+    <offer id="OR|GRAPC20/62||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="OR|GRIZU15||00035.0" available="0">
+    <offer id="OR|GRIZU15||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="OR|GRIZU10||00035.0" available="0">
+    <offer id="OR|GRIZU10||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="OR|GRPIZU720||00035.0" available="0">
+    <offer id="OR|GRPIZU720||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="OR|GRMG970M||00051.00" available="0">
+    <offer id="OR|GRMG970M||00051.00" available="false">
       <price>3384</price>
-      <oldprice>6769</oldprice>
+      <price_old>6769</price_old>
     </offer>
-    <offer id="OR|GRMG37Li||00015.00" available="0">
+    <offer id="OR|GRMG37Li||00015.00" available="false">
       <price>885</price>
-      <oldprice>1770</oldprice>
+      <price_old>1770</price_old>
     </offer>
-    <offer id="OR|GRMG650/40||00012.00" available="0">
+    <offer id="OR|GRMG650/40||00012.00" available="false">
       <price>885</price>
-      <oldprice>1770</oldprice>
+      <price_old>1770</price_old>
     </offer>
-    <offer id="OR|GRMG650/211||00027.00" available="0">
+    <offer id="OR|GRMG650/211||00027.00" available="false">
       <price>2085</price>
-      <oldprice>4170</oldprice>
+      <price_old>4170</price_old>
     </offer>
-    <offer id="OR|GRMG570/12||00047.00" available="0">
+    <offer id="OR|GRMG570/12||00047.00" available="false">
       <price>3168</price>
-      <oldprice>6336</oldprice>
+      <price_old>6336</price_old>
     </offer>
-    <offer id="OR|GRMG570/211||00026.00" available="0">
+    <offer id="OR|GRMG570/211||00026.00" available="false">
       <price>2031</price>
-      <oldprice>4062</oldprice>
+      <price_old>4062</price_old>
     </offer>
-    <offer id="OR|GRMG570/40||00011.00" available="0">
+    <offer id="OR|GRMG570/40||00011.00" available="false">
       <price>831</price>
-      <oldprice>1662</oldprice>
+      <price_old>1662</price_old>
     </offer>
-    <offer id="OR|GRDG570||00018.00" available="1">
+    <offer id="OR|GRDG570||00018.00" available="true">
       <price>1210</price>
-      <oldprice>2420</oldprice>
+      <price_old>2420</price_old>
     </offer>
-    <offer id="OR|GRNP300QF||00012.00" available="0">
+    <offer id="OR|GRNP300QF||00012.00" available="false">
       <price>669</price>
-      <oldprice>1338</oldprice>
+      <price_old>1338</price_old>
     </offer>
-    <offer id="OR|GRNP300M||00011.00" available="0">
+    <offer id="OR|GRNP300M||00011.00" available="false">
       <price>615</price>
-      <oldprice>1230</oldprice>
+      <price_old>1230</price_old>
     </offer>
-    <offer id="OR|GRMSU2750||00065.00" available="0">
+    <offer id="OR|GRMSU2750||00065.00" available="false">
       <price>4142</price>
-      <oldprice>8284</oldprice>
+      <price_old>8284</price_old>
     </offer>
-    <offer id="OR|GRMSU2300SE||00040.00" available="1">
+    <offer id="OR|GRMSU2300SE||00040.00" available="true">
       <price>2789</price>
-      <oldprice>5578</oldprice>
+      <price_old>5578</price_old>
     </offer>
-    <offer id="OR|GRMSU2300||00038.00" available="1">
+    <offer id="OR|GRMSU2300||00038.00" available="true">
       <price>2680</price>
-      <oldprice>5360</oldprice>
+      <price_old>5360</price_old>
     </offer>
-    <offer id="OR|GRMSU1550SE||00025.00" available="1">
+    <offer id="OR|GRMSU1550SE||00025.00" available="true">
       <price>1977</price>
-      <oldprice>3954</oldprice>
+      <price_old>3954</price_old>
     </offer>
-    <offer id="OR|GRMSU1550Е||00023.00" available="0">
+    <offer id="OR|GRMSU1550Е||00023.00" available="false">
       <price>1869</price>
-      <oldprice>3739</oldprice>
+      <price_old>3739</price_old>
     </offer>
-    <offer id="OR|GRMSU1550||00022.00" available="1">
+    <offer id="OR|GRMSU1550||00022.00" available="true">
       <price>1815</price>
-      <oldprice>3630</oldprice>
+      <price_old>3630</price_old>
     </offer>
-    <offer id="OR|GRMSU1450SE||00024.00" available="0">
+    <offer id="OR|GRMSU1450SE||00024.00" available="false">
       <price>1923</price>
-      <oldprice>3846</oldprice>
+      <price_old>3846</price_old>
     </offer>
-    <offer id="OR|GRMSU1300E||00023.00" available="0">
+    <offer id="OR|GRMSU1300E||00023.00" available="false">
       <price>1869</price>
-      <oldprice>3739</oldprice>
+      <price_old>3739</price_old>
     </offer>
-    <offer id="OR|GRMSU1300||00022.00" available="0">
+    <offer id="OR|GRMSU1300||00022.00" available="false">
       <price>1815</price>
-      <oldprice>3630</oldprice>
+      <price_old>3630</price_old>
     </offer>
-    <offer id="OR|GRMSU1250SE||00024.00" available="1">
+    <offer id="OR|GRMSU1250SE||00024.00" available="true">
       <price>1869</price>
-      <oldprice>3739</oldprice>
+      <price_old>3739</price_old>
     </offer>
-    <offer id="OR|GRMSU1250||00020.00" available="1">
+    <offer id="OR|GRMSU1250||00020.00" available="true">
       <price>1318</price>
-      <oldprice>2636</oldprice>
+      <price_old>2636</price_old>
     </offer>
-    <offer id="OR|GRMSU75mini||00019.00" available="0">
+    <offer id="OR|GRMSU75mini||00019.00" available="false">
       <price>1264</price>
-      <oldprice>2528</oldprice>
+      <price_old>2528</price_old>
     </offer>
-    <offer id="OR|GRMSU21BL||00088.00" available="1">
+    <offer id="OR|GRMSU21BL||00088.00" available="true">
       <price>4148</price>
-      <oldprice>4880</oldprice>
+      <price_old>4880</price_old>
     </offer>
-    <offer id="OR|GRPSM620||00024.00" available="0">
+    <offer id="OR|GRPSM620||00024.00" available="false">
       <price>1923</price>
-      <oldprice>3846</oldprice>
+      <price_old>3846</price_old>
     </offer>
-    <offer id="OR|GRLSM1250||00045.00" available="0">
+    <offer id="OR|GRLSM1250||00045.00" available="false">
       <price>3059</price>
-      <oldprice>6118</oldprice>
+      <price_old>6118</price_old>
     </offer>
-    <offer id="OR|GRPSM650||00022.00" available="0">
+    <offer id="OR|GRPSM650||00022.00" available="false">
       <price>1210</price>
-      <oldprice>2420</oldprice>
+      <price_old>2420</price_old>
     </offer>
-    <offer id="OR|GROSM650||00021.00" available="1">
+    <offer id="OR|GROSM650||00021.00" available="true">
       <price>1815</price>
-      <oldprice>3630</oldprice>
+      <price_old>3630</price_old>
     </offer>
-    <offer id="OR|GRLSM1050||00040.00" available="0">
+    <offer id="OR|GRLSM1050||00040.00" available="false">
       <price>2789</price>
-      <oldprice>5578</oldprice>
+      <price_old>5578</price_old>
     </offer>
-    <offer id="OR|GRPSM550||00021.00" available="0">
+    <offer id="OR|GRPSM550||00021.00" available="false">
       <price>1156</price>
-      <oldprice>2312</oldprice>
+      <price_old>2312</price_old>
     </offer>
-    <offer id="OR|GRМ600||00011.00" available="0">
+    <offer id="OR|GRМ600||00011.00" available="false">
       <price>831</price>
-      <oldprice>1662</oldprice>
+      <price_old>1662</price_old>
     </offer>
-    <offer id="OR|GRМ900||00013.00" available="0">
+    <offer id="OR|GRМ900||00013.00" available="false">
       <price>939</price>
-      <oldprice>1878</oldprice>
+      <price_old>1878</price_old>
     </offer>
-    <offer id="OR|GRMZS350||00028.00" available="1">
+    <offer id="OR|GRMZS350||00028.00" available="true">
       <price>1918</price>
-      <oldprice>3836</oldprice>
+      <price_old>3836</price_old>
     </offer>
-    <offer id="OR|GRMZS420||00020.00" available="0">
+    <offer id="OR|GRMZS420||00020.00" available="false">
       <price>1245</price>
-      <oldprice>2490</oldprice>
+      <price_old>2490</price_old>
     </offer>
-    <offer id="OR|GRMZ560||00031.00" available="1">
+    <offer id="OR|GRMZ560||00031.00" available="true">
       <price>2123</price>
-      <oldprice>4246</oldprice>
+      <price_old>4246</price_old>
     </offer>
-    <offer id="OR|GRPE1700||00046.00" available="1">
+    <offer id="OR|GRPE1700||00046.00" available="true">
       <price>3113</price>
-      <oldprice>6226</oldprice>
+      <price_old>6226</price_old>
     </offer>
-    <offer id="OR|GRPE1300D||00050.00" available="1">
+    <offer id="OR|GRPE1300D||00050.00" available="true">
       <price>3330</price>
-      <oldprice>6660</oldprice>
+      <price_old>6660</price_old>
     </offer>
-    <offer id="OR|GRPE1500D||00052.00" available="1">
+    <offer id="OR|GRPE1500D||00052.00" available="true">
       <price>3438</price>
-      <oldprice>6877</oldprice>
+      <price_old>6877</price_old>
     </offer>
-    <offer id="OR|GRPE2500Е||00063.00" available="1">
+    <offer id="OR|GRPE2500Е||00063.00" available="true">
       <price>4142</price>
-      <oldprice>8284</oldprice>
+      <price_old>8284</price_old>
     </offer>
-    <offer id="OR|GRPE2400Е||00060.00" available="1">
+    <offer id="OR|GRPE2400Е||00060.00" available="true">
       <price>3871</price>
-      <oldprice>7742</oldprice>
+      <price_old>7742</price_old>
     </offer>
-    <offer id="OR|GRPE1500||00049.00" available="1">
+    <offer id="OR|GRPE1500||00049.00" available="true">
       <price>3276</price>
-      <oldprice>6552</oldprice>
+      <price_old>6552</price_old>
     </offer>
-    <offer id="OR|GRPE1300||00047.00" available="1">
+    <offer id="OR|GRPE1300||00047.00" available="true">
       <price>3168</price>
-      <oldprice>6336</oldprice>
+      <price_old>6336</price_old>
     </offer>
-    <offer id="OR|GRPE2700||000110.00" available="1">
+    <offer id="OR|GRPE2700||000110.00" available="true">
       <price>6777</price>
-      <oldprice>13554</oldprice>
+      <price_old>13554</price_old>
     </offer>
-    <offer id="OR|GRPE1900||00049.00" available="0">
+    <offer id="OR|GRPE1900||00049.00" available="false">
       <price>3276</price>
-      <oldprice>6552</oldprice>
+      <price_old>6552</price_old>
     </offer>
-    <offer id="OR|GRPS21LI||00058" available="0">
+    <offer id="OR|GRPS21LI||00058" available="false">
       <price>3763</price>
-      <oldprice>7527</oldprice>
+      <price_old>7527</price_old>
     </offer>
-    <offer id="OR|GRPS12LI||00050" available="0">
+    <offer id="OR|GRPS12LI||00050" available="false">
       <price>1977</price>
-      <oldprice>3954</oldprice>
+      <price_old>3954</price_old>
     </offer>
-    <offer id="OR|GRLE65||00018.00" available="0">
+    <offer id="OR|GRLE65||00018.00" available="false">
       <price>1210</price>
-      <oldprice>2420</oldprice>
+      <price_old>2420</price_old>
     </offer>
-    <offer id="OR|GRLE80M||00024.00" available="0">
+    <offer id="OR|GRLE80M||00024.00" available="false">
       <price>1923</price>
-      <oldprice>3846</oldprice>
+      <price_old>3846</price_old>
     </offer>
-    <offer id="OR|GRLE100||00031.00" available="1">
+    <offer id="OR|GRLE100||00031.00" available="true">
       <price>2410</price>
-      <oldprice>4820</oldprice>
+      <price_old>4820</price_old>
     </offer>
-    <offer id="OR|GRRE1450||00037.00" available="1">
+    <offer id="OR|GRRE1450||00037.00" available="true">
       <price>2626</price>
-      <oldprice>5252</oldprice>
+      <price_old>5252</price_old>
     </offer>
-    <offer id="OR|GRRE1050||00041.00" available="0">
+    <offer id="OR|GRRE1050||00041.00" available="false">
       <price>2843</price>
-      <oldprice>5686</oldprice>
+      <price_old>5686</price_old>
     </offer>
-    <offer id="OR|GRRE1700||00060.00" available="1">
+    <offer id="OR|GRRE1700||00060.00" available="true">
       <price>3871</price>
-      <oldprice>7742</oldprice>
+      <price_old>7742</price_old>
     </offer>
-    <offer id="OR|GRFP2500||00015.00" available="1">
+    <offer id="OR|GRFP2500||00015.00" available="true">
       <price>1048</price>
-      <oldprice>2096</oldprice>
+      <price_old>2096</price_old>
     </offer>
-    <offer id="OR|GRFP2200||00013.00" available="1">
+    <offer id="OR|GRFP2200||00013.00" available="true">
       <price>885</price>
-      <oldprice>1770</oldprice>
+      <price_old>1770</price_old>
     </offer>
-    <offer id="OR|GRMF2200||00054.00" available="1">
+    <offer id="OR|GRMF2200||00054.00" available="true">
       <price>3546</price>
-      <oldprice>7092</oldprice>
+      <price_old>7092</price_old>
     </offer>
-    <offer id="OR|GRMF1900||00049.00" available="1">
+    <offer id="OR|GRMF1900||00049.00" available="true">
       <price>3276</price>
-      <oldprice>6552</oldprice>
+      <price_old>6552</price_old>
     </offer>
-    <offer id="GRMАG21BL||00082" available="0">
+    <offer id="GRMАG21BL||00082" available="false">
       <price>3799</price>
-      <oldprice>4868</oldprice>
+      <price_old>4868</price_old>
     </offer>
-    <offer id="GRNSS1750||000110.00" available="0">
+    <offer id="GRNSS1750||000110.00" available="false">
       <price>6365</price>
-      <oldprice>12730</oldprice>
+      <price_old>12730</price_old>
     </offer>
-    <offer id="GRCUT50||000190.00" available="0">
+    <offer id="GRCUT50||000190.00" available="false">
       <price>10695</price>
-      <oldprice>21390</oldprice>
+      <price_old>21390</price_old>
     </offer>
-    <offer id="GRCUT60||000255.00" available="0">
+    <offer id="GRCUT60||000255.00" available="false">
       <price>14212</price>
-      <oldprice>28424</oldprice>
+      <price_old>28424</price_old>
     </offer>
-    <offer id="GRTVE180||00021.00" available="0">
+    <offer id="GRTVE180||00021.00" available="false">
       <price>1083</price>
-      <oldprice>2166</oldprice>
+      <price_old>2166</price_old>
     </offer>
-    <offer id="GRTVE200||00023.00" available="0">
+    <offer id="GRTVE200||00023.00" available="false">
       <price>1185</price>
-      <oldprice>2370</oldprice>
+      <price_old>2370</price_old>
     </offer>
-    <offer id="GRTVE280||00032.00" available="0">
+    <offer id="GRTVE280||00032.00" available="false">
       <price>1627</price>
-      <oldprice>2325</oldprice>
+      <price_old>2325</price_old>
     </offer>
-    <offer id="GRMIG360||000150.00" available="0">
+    <offer id="GRMIG360||000150.00" available="false">
       <price>8488</price>
-      <oldprice>16976</oldprice>
+      <price_old>16976</price_old>
     </offer>
-    <offer id="GRMMA360K||00060.00" available="1">
+    <offer id="GRMMA360K||00060.00" available="true">
       <price>2871</price>
-      <oldprice>3589</oldprice>
+      <price_old>3589</price_old>
     </offer>
-    <offer id="GRMMA360||00055.00" available="0">
+    <offer id="GRMMA360||00055.00" available="false">
       <price>3010</price>
-      <oldprice>6020</oldprice>
+      <price_old>6020</price_old>
     </offer>
-    <offer id="GRMMA350||00088.00" available="1">
+    <offer id="GRMMA350||00088.00" available="true">
       <price>4448</price>
-      <oldprice>8896</oldprice>
+      <price_old>8896</price_old>
     </offer>
-    <offer id="GRMMA340К||00055.00" available="1">
+    <offer id="GRMMA340К||00055.00" available="true">
       <price>2953</price>
-      <oldprice>5906</oldprice>
+      <price_old>5906</price_old>
     </offer>
-    <offer id="GRMMA340||00050.00" available="0">
+    <offer id="GRMMA340||00050.00" available="false">
       <price>2723</price>
-      <oldprice>5446</oldprice>
+      <price_old>5446</price_old>
     </offer>
-    <offer id="GRMMA330||00079.00" available="1">
+    <offer id="GRMMA330||00079.00" available="true">
       <price>3930</price>
-      <oldprice>7860</oldprice>
+      <price_old>7860</price_old>
     </offer>
-    <offer id="GRMMA300||00038.00" available="0">
+    <offer id="GRMMA300||00038.00" available="false">
       <price>2090</price>
-      <oldprice>4180</oldprice>
+      <price_old>4180</price_old>
     </offer>
-    <offer id="GRKE900||00035.0" available="0">
+    <offer id="GRKE900||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="GRPD1950||00040.00" available="1">
+    <offer id="GRPD1950||00040.00" available="true">
       <price>2238</price>
-      <oldprice>4476</oldprice>
+      <price_old>4476</price_old>
     </offer>
-    <offer id="GRPD2400||00056.00" available="1">
+    <offer id="GRPD2400||00056.00" available="true">
       <price>3266</price>
-      <oldprice>6532</oldprice>
+      <price_old>6532</price_old>
     </offer>
-    <offer id="GRPD2150||00043.00" available="1">
+    <offer id="GRPD2150||00043.00" available="true">
       <price>2400</price>
-      <oldprice>4800</oldprice>
+      <price_old>4800</price_old>
     </offer>
-    <offer id="Grand AO-16||00035.0" available="0">
+    <offer id="Grand AO-16||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="10888690" available="0">
+    <offer id="10888690" available="false">
       <price>5462</price>
-      <oldprice>6828</oldprice>
+      <price_old>6828</price_old>
     </offer>
-    <offer id="GRBP5800||00088.00" available="1">
+    <offer id="GRBP5800||00088.00" available="true">
       <price>4720</price>
-      <oldprice>9440</oldprice>
+      <price_old>9440</price_old>
     </offer>
-    <offer id="GRBP4700||00095.00" available="1">
+    <offer id="GRBP4700||00095.00" available="true">
       <price>4056</price>
-      <oldprice>8112</oldprice>
+      <price_old>8112</price_old>
     </offer>
-    <offer id="GRBP3700||00090.00" available="0">
+    <offer id="GRBP3700||00090.00" available="false">
       <price>4823</price>
-      <oldprice>9646</oldprice>
+      <price_old>9646</price_old>
     </offer>
-    <offer id="GRBP3500||00068.00" available="1">
+    <offer id="GRBP3500||00068.00" available="true">
       <price>3289</price>
-      <oldprice>6578</oldprice>
+      <price_old>6578</price_old>
     </offer>
-    <offer id="GRPC2600||00043" available="1">
+    <offer id="GRPC2600||00043" available="true">
       <price>2318</price>
-      <oldprice>4636</oldprice>
+      <price_old>4636</price_old>
     </offer>
-    <offer id="GRAPC20/12-4||00035.0" available="0">
+    <offer id="GRAPC20/12-4||00035.0" available="false">
       <price>4005</price>
-      <oldprice>8010</oldprice>
+      <price_old>8010</price_old>
     </offer>
-    <offer id="GRAPC20V/8-4||00095.0" available="0">
+    <offer id="GRAPC20V/8-4||00095.0" available="false">
       <price>4242</price>
-      <oldprice>4990</oldprice>
+      <price_old>4990</price_old>
     </offer>
-    <offer id="GRAPC20/4_old||00053.0" available="0">
+    <offer id="GRAPC20/4_old||00053.0" available="false">
       <price>2574</price>
-      <oldprice>5148</oldprice>
+      <price_old>5148</price_old>
     </offer>
-    <offer id="GRIZU15||00035.0" available="0">
+    <offer id="GRIZU15||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="GRIZU10||00035.0" available="0">
+    <offer id="GRIZU10||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="GRPIZU720||00035.0" available="0">
+    <offer id="GRPIZU720||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="GRMG970M||00051.00" available="0">
+    <offer id="GRMG970M||00051.00" available="false">
       <price>2996</price>
-      <oldprice>5992</oldprice>
+      <price_old>5992</price_old>
     </offer>
-    <offer id="GRMG37Li||00015.00" available="0">
+    <offer id="GRMG37Li||00015.00" available="false">
       <price>768</price>
-      <oldprice>1536</oldprice>
+      <price_old>1536</price_old>
     </offer>
-    <offer id="GRMG650/40||00012.00" available="0">
+    <offer id="GRMG650/40||00012.00" available="false">
       <price>768</price>
-      <oldprice>1536</oldprice>
+      <price_old>1536</price_old>
     </offer>
-    <offer id="GRMG650/211||00027.00" available="0">
+    <offer id="GRMG650/211||00027.00" available="false">
       <price>1697</price>
-      <oldprice>3394</oldprice>
+      <price_old>3394</price_old>
     </offer>
-    <offer id="GRMG570/12||00047.00" available="0">
+    <offer id="GRMG570/12||00047.00" available="false">
       <price>2779</price>
-      <oldprice>5558</oldprice>
+      <price_old>5558</price_old>
     </offer>
-    <offer id="GRMG570/211||00026.00" available="0">
+    <offer id="GRMG570/211||00026.00" available="false">
       <price>1643</price>
-      <oldprice>3286</oldprice>
+      <price_old>3286</price_old>
     </offer>
-    <offer id="GRMG570/40||00011.00" available="0">
+    <offer id="GRMG570/40||00011.00" available="false">
       <price>713</price>
-      <oldprice>1426</oldprice>
+      <price_old>1426</price_old>
     </offer>
-    <offer id="GRDG570||00018.00" available="1">
+    <offer id="GRDG570||00018.00" available="true">
       <price>1092</price>
-      <oldprice>2184</oldprice>
+      <price_old>2184</price_old>
     </offer>
-    <offer id="GRNP300QF||00012.00" available="0">
+    <offer id="GRNP300QF||00012.00" available="false">
       <price>551</price>
-      <oldprice>1102</oldprice>
+      <price_old>1102</price_old>
     </offer>
-    <offer id="GRNP300M||00011.00" available="0">
+    <offer id="GRNP300M||00011.00" available="false">
       <price>497</price>
-      <oldprice>994</oldprice>
+      <price_old>994</price_old>
     </offer>
-    <offer id="GRMSU2750||00065.00" available="0">
+    <offer id="GRMSU2750||00065.00" available="false">
       <price>3753</price>
-      <oldprice>7506</oldprice>
+      <price_old>7506</price_old>
     </offer>
-    <offer id="GRMSU2300SE||00040.00" available="1">
+    <offer id="GRMSU2300SE||00040.00" available="true">
       <price>2400</price>
-      <oldprice>4800</oldprice>
+      <price_old>4800</price_old>
     </offer>
-    <offer id="GRMSU2300||00038.00" available="1">
+    <offer id="GRMSU2300||00038.00" available="true">
       <price>2292</price>
-      <oldprice>4584</oldprice>
+      <price_old>4584</price_old>
     </offer>
-    <offer id="GRMSU1950||00035.0" available="1">
+    <offer id="GRMSU1950||00035.0" available="true">
       <price>2238</price>
-      <oldprice>4476</oldprice>
+      <price_old>4476</price_old>
     </offer>
-    <offer id="GRMSU1550SE||00025.00" available="1">
+    <offer id="GRMSU1550SE||00025.00" available="true">
       <price>1589</price>
-      <oldprice>3178</oldprice>
+      <price_old>3178</price_old>
     </offer>
-    <offer id="GRMSU1550Е||00023.00" available="0">
+    <offer id="GRMSU1550Е||00023.00" available="false">
       <price>1480</price>
-      <oldprice>2960</oldprice>
+      <price_old>2960</price_old>
     </offer>
-    <offer id="GRMSU1550||00022.00" available="1">
+    <offer id="GRMSU1550||00022.00" available="true">
       <price>1426</price>
-      <oldprice>2852</oldprice>
+      <price_old>2852</price_old>
     </offer>
-    <offer id="GRMSU1450SE||00024.00" available="0">
+    <offer id="GRMSU1450SE||00024.00" available="false">
       <price>1535</price>
-      <oldprice>3070</oldprice>
+      <price_old>3070</price_old>
     </offer>
-    <offer id="GRMSU1300E||00023.00" available="0">
+    <offer id="GRMSU1300E||00023.00" available="false">
       <price>1480</price>
-      <oldprice>2960</oldprice>
+      <price_old>2960</price_old>
     </offer>
-    <offer id="GRMSU1300||00022.00" available="0">
+    <offer id="GRMSU1300||00022.00" available="false">
       <price>1426</price>
-      <oldprice>2852</oldprice>
+      <price_old>2852</price_old>
     </offer>
-    <offer id="GRMSU1250SE||00024.00" available="1">
+    <offer id="GRMSU1250SE||00024.00" available="true">
       <price>1480</price>
-      <oldprice>2960</oldprice>
+      <price_old>2960</price_old>
     </offer>
-    <offer id="GRMSU1250||00020.00" available="1">
+    <offer id="GRMSU1250||00020.00" available="true">
       <price>1200</price>
-      <oldprice>2400</oldprice>
+      <price_old>2400</price_old>
     </offer>
-    <offer id="GRMSU75mini||00019.00" available="0">
+    <offer id="GRMSU75mini||00019.00" available="false">
       <price>1146</price>
-      <oldprice>2292</oldprice>
+      <price_old>2292</price_old>
     </offer>
-    <offer id="GRMSU21BL||00088.00" available="1">
+    <offer id="GRMSU21BL||00088.00" available="true">
       <price>3759</price>
-      <oldprice>4423</oldprice>
+      <price_old>4423</price_old>
     </offer>
-    <offer id="GROSM650||00021.00" available="1">
+    <offer id="GROSM650||00021.00" available="true">
       <price>1426</price>
-      <oldprice>2852</oldprice>
+      <price_old>2852</price_old>
     </offer>
-    <offer id="GRPSM650||00022.00" available="0">
+    <offer id="GRPSM650||00022.00" available="false">
       <price>1092</price>
-      <oldprice>2184</oldprice>
+      <price_old>2184</price_old>
     </offer>
-    <offer id="GRPSM620||00024.00" available="0">
+    <offer id="GRPSM620||00024.00" available="false">
       <price>1535</price>
-      <oldprice>3070</oldprice>
+      <price_old>3070</price_old>
     </offer>
-    <offer id="GRPSM550||00021.00" available="0">
+    <offer id="GRPSM550||00021.00" available="false">
       <price>1038</price>
-      <oldprice>2076</oldprice>
+      <price_old>2076</price_old>
     </offer>
-    <offer id="GRLSM1250||00045.00" available="0">
+    <offer id="GRLSM1250||00045.00" available="false">
       <price>2671</price>
-      <oldprice>5342</oldprice>
+      <price_old>5342</price_old>
     </offer>
-    <offer id="GRLSM1050||00040.00" available="0">
+    <offer id="GRLSM1050||00040.00" available="false">
       <price>2400</price>
-      <oldprice>4800</oldprice>
+      <price_old>4800</price_old>
     </offer>
-    <offer id="GRМ900||00013.00" available="0">
+    <offer id="GRМ900||00013.00" available="false">
       <price>822</price>
-      <oldprice>1645</oldprice>
+      <price_old>1645</price_old>
     </offer>
-    <offer id="GRМ600||00011.00" available="0">
+    <offer id="GRМ600||00011.00" available="false">
       <price>713</price>
-      <oldprice>1426</oldprice>
+      <price_old>1426</price_old>
     </offer>
-    <offer id="GRMZS350||00028.00" available="1">
+    <offer id="GRMZS350||00028.00" available="true">
       <price>1552</price>
-      <oldprice>3104</oldprice>
+      <price_old>3104</price_old>
     </offer>
-    <offer id="GRMZS420||00020.00" available="0">
+    <offer id="GRMZS420||00020.00" available="false">
       <price>1134</price>
-      <oldprice>2268</oldprice>
+      <price_old>2268</price_old>
     </offer>
-    <offer id="GRMZ560||00031.00" available="1">
+    <offer id="GRMZ560||00031.00" available="true">
       <price>1756</price>
-      <oldprice>3512</oldprice>
+      <price_old>3512</price_old>
     </offer>
-    <offer id="GRPE2700||000110.00" available="1">
+    <offer id="GRPE2700||000110.00" available="true">
       <price>6365</price>
-      <oldprice>12730</oldprice>
+      <price_old>12730</price_old>
     </offer>
-    <offer id="GRPE2500Е||00063.00" available="1">
+    <offer id="GRPE2500Е||00063.00" available="true">
       <price>3753</price>
-      <oldprice>7506</oldprice>
+      <price_old>7506</price_old>
     </offer>
-    <offer id="GRPE2400Е||00060.00" available="1">
+    <offer id="GRPE2400Е||00060.00" available="true">
       <price>3483</price>
-      <oldprice>6966</oldprice>
+      <price_old>6966</price_old>
     </offer>
-    <offer id="GRPE1900||00049.00" available="0">
+    <offer id="GRPE1900||00049.00" available="false">
       <price>2888</price>
-      <oldprice>5776</oldprice>
+      <price_old>5776</price_old>
     </offer>
-    <offer id="GRPE1700||00046.00" available="1">
+    <offer id="GRPE1700||00046.00" available="true">
       <price>2725</price>
-      <oldprice>5450</oldprice>
+      <price_old>5450</price_old>
     </offer>
-    <offer id="GRPE1500D||00052.00" available="1">
+    <offer id="GRPE1500D||00052.00" available="true">
       <price>3050</price>
-      <oldprice>6100</oldprice>
+      <price_old>6100</price_old>
     </offer>
-    <offer id="GRPE1500||00049.00" available="1">
+    <offer id="GRPE1500||00049.00" available="true">
       <price>2888</price>
-      <oldprice>5776</oldprice>
+      <price_old>5776</price_old>
     </offer>
-    <offer id="GRPE1300D||00050.00" available="1">
+    <offer id="GRPE1300D||00050.00" available="true">
       <price>2942</price>
-      <oldprice>5884</oldprice>
+      <price_old>5884</price_old>
     </offer>
-    <offer id="GRPE1300||00047.00" available="1">
+    <offer id="GRPE1300||00047.00" available="true">
       <price>2779</price>
-      <oldprice>5558</oldprice>
+      <price_old>5558</price_old>
     </offer>
-    <offer id="GRPS12LI||00050" available="0">
+    <offer id="GRPS12LI||00050" available="false">
       <price>1589</price>
-      <oldprice>3178</oldprice>
+      <price_old>3178</price_old>
     </offer>
-    <offer id="GRPS21LI||00058" available="0">
+    <offer id="GRPS21LI||00058" available="false">
       <price>3375</price>
-      <oldprice>6750</oldprice>
+      <price_old>6750</price_old>
     </offer>
-    <offer id="GRLE65||00018.00" available="0">
+    <offer id="GRLE65||00018.00" available="false">
       <price>1092</price>
-      <oldprice>2184</oldprice>
+      <price_old>2184</price_old>
     </offer>
-    <offer id="GRLE80M||00024.00" available="0">
+    <offer id="GRLE80M||00024.00" available="false">
       <price>1535</price>
-      <oldprice>3070</oldprice>
+      <price_old>3070</price_old>
     </offer>
-    <offer id="GRLE100||00031.00" available="1">
+    <offer id="GRLE100||00031.00" available="true">
       <price>2022</price>
-      <oldprice>4044</oldprice>
+      <price_old>4044</price_old>
     </offer>
-    <offer id="GRRE1450||00037.0" available="1">
+    <offer id="GRRE1450||00037.0" available="true">
       <price>2238</price>
-      <oldprice>4476</oldprice>
+      <price_old>4476</price_old>
     </offer>
-    <offer id="GRRE1050||00041.0" available="0">
+    <offer id="GRRE1050||00041.0" available="false">
       <price>2455</price>
-      <oldprice>4910</oldprice>
+      <price_old>4910</price_old>
     </offer>
-    <offer id="GRRE1700||00060.0" available="1">
+    <offer id="GRRE1700||00060.0" available="true">
       <price>3483</price>
-      <oldprice>6966</oldprice>
+      <price_old>6966</price_old>
     </offer>
-    <offer id="GRFP2500||00015.00" available="1">
+    <offer id="GRFP2500||00015.00" available="true">
       <price>930</price>
-      <oldprice>1861</oldprice>
+      <price_old>1861</price_old>
     </offer>
-    <offer id="GRFP2200||00013.00" available="1">
+    <offer id="GRFP2200||00013.00" available="true">
       <price>768</price>
-      <oldprice>1536</oldprice>
+      <price_old>1536</price_old>
     </offer>
-    <offer id="GRMF2200||00054.00" available="1">
+    <offer id="GRMF2200||00054.00" available="true">
       <price>3158</price>
-      <oldprice>6316</oldprice>
+      <price_old>6316</price_old>
     </offer>
-    <offer id="GRMF1900||00049.00" available="1">
+    <offer id="GRMF1900||00049.00" available="true">
       <price>2888</price>
-      <oldprice>5776</oldprice>
+      <price_old>5776</price_old>
     </offer>
-    <offer id="OR|МВЧ12/3|00787" available="1">
+    <offer id="OR|МВЧ12/3|00787" available="true">
       <price>1325</price>
-      <oldprice>1788</oldprice>
+      <price_old>1788</price_old>
     </offer>
-    <offer id="OR|МВЧ10/3|00695" available="1">
+    <offer id="OR|МВЧ10/3|00695" available="true">
       <price>1345</price>
-      <oldprice>1620</oldprice>
+      <price_old>1620</price_old>
     </offer>
-    <offer id="OR|МВЧ6/3|00572" available="1">
+    <offer id="OR|МВЧ6/3|00572" available="true">
       <price>1150</price>
-      <oldprice>1399</oldprice>
+      <price_old>1399</price_old>
     </offer>
-    <offer id="OR|МЧ12/2|00617" available="1">
+    <offer id="OR|МЧ12/2|00617" available="true">
       <price>1194</price>
-      <oldprice>1480</oldprice>
+      <price_old>1480</price_old>
     </offer>
-    <offer id="МЧДХ10/2" available="1">
+    <offer id="МЧДХ10/2" available="true">
       <price>1140</price>
-      <oldprice>1368</oldprice>
+      <price_old>1368</price_old>
     </offer>
-    <offer id="МЧХ8/2" available="1">
+    <offer id="МЧХ8/2" available="true">
       <price>1060</price>
-      <oldprice>1257</oldprice>
+      <price_old>1257</price_old>
     </offer>
-    <offer id="МЧХ6/2" available="1">
+    <offer id="МЧХ6/2" available="true">
       <price>995</price>
-      <oldprice>1145</oldprice>
+      <price_old>1145</price_old>
     </offer>
-    <offer id="МВЧ12/3|00787" available="1">
+    <offer id="МВЧ12/3|00787" available="true">
       <price>1280</price>
-      <oldprice>1607</oldprice>
+      <price_old>1607</price_old>
     </offer>
-    <offer id="МВЧ10/3|00695" available="1">
+    <offer id="МВЧ10/3|00695" available="true">
       <price>1155</price>
-      <oldprice>1440</oldprice>
+      <price_old>1440</price_old>
     </offer>
-    <offer id="OR|МВЧ8/3| 00624" available="1">
+    <offer id="OR|МВЧ8/3| 00624" available="true">
       <price>1215</price>
-      <oldprice>1311</oldprice>
+      <price_old>1311</price_old>
     </offer>
-    <offer id="МВЧ6/3|00572" available="1">
+    <offer id="МВЧ6/3|00572" available="true">
       <price>965</price>
-      <oldprice>1217</oldprice>
+      <price_old>1217</price_old>
     </offer>
-    <offer id="МЧ12/2|00617" available="1">
+    <offer id="МЧ12/2|00617" available="true">
       <price>985</price>
-      <oldprice>1299</oldprice>
+      <price_old>1299</price_old>
     </offer>
-    <offer id="МЧ10/2" available="1">
+    <offer id="МЧ10/2" available="true">
       <price>920</price>
-      <oldprice>1187</oldprice>
+      <price_old>1187</price_old>
     </offer>
-    <offer id="МЧ8/2" available="1">
+    <offer id="МЧ8/2" available="true">
       <price>855</price>
-      <oldprice>1076</oldprice>
+      <price_old>1076</price_old>
     </offer>
-    <offer id="МЧ6/2" available="1">
+    <offer id="МЧ6/2" available="true">
       <price>790</price>
-      <oldprice>964</oldprice>
+      <price_old>964</price_old>
     </offer>
-    <offer id="OR|М10/3|00575" available="0">
+    <offer id="OR|М10/3|00575" available="false">
       <price>1078</price>
-      <oldprice>1404</oldprice>
+      <price_old>1404</price_old>
     </offer>
-    <offer id="OR|М8/3|00535" available="0">
+    <offer id="OR|М8/3|00535" available="false">
       <price>1020</price>
-      <oldprice>1331</oldprice>
+      <price_old>1331</price_old>
     </offer>
-    <offer id="OR|М6/3|00500" available="0">
+    <offer id="OR|М6/3|00500" available="false">
       <price>940</price>
-      <oldprice>1268</oldprice>
+      <price_old>1268</price_old>
     </offer>
-    <offer id="OR|КМВД12/3|001004" available="1">
+    <offer id="OR|КМВД12/3|001004" available="true">
       <price>1710</price>
-      <oldprice>2364</oldprice>
+      <price_old>2364</price_old>
     </offer>
-    <offer id="OR|КМВД10/3|00884" available="1">
+    <offer id="OR|КМВД10/3|00884" available="true">
       <price>1650</price>
-      <oldprice>2117</oldprice>
+      <price_old>2117</price_old>
     </offer>
-    <offer id="OR|КМВД8/3|00786" available="1">
+    <offer id="OR|КМВД8/3|00786" available="true">
       <price>1480</price>
-      <oldprice>1908</oldprice>
+      <price_old>1908</price_old>
     </offer>
-    <offer id="OR|КМВД6/3|00705" available="1">
+    <offer id="OR|КМВД6/3|00705" available="true">
       <price>1340</price>
-      <oldprice>1731</oldprice>
+      <price_old>1731</price_old>
     </offer>
-    <offer id="OR|КМД12/2| 00834" available="1">
+    <offer id="OR|КМД12/2| 00834" available="true">
       <price>1460</price>
-      <oldprice>1871</oldprice>
+      <price_old>1871</price_old>
     </offer>
-    <offer id="КМДХ10/2" available="1">
+    <offer id="КМДХ10/2" available="true">
       <price>1390</price>
-      <oldprice>1710</oldprice>
+      <price_old>1710</price_old>
     </offer>
-    <offer id="КМДХ8/2" available="1">
+    <offer id="КМДХ8/2" available="true">
       <price>1330</price>
-      <oldprice>1548</oldprice>
+      <price_old>1548</price_old>
     </offer>
-    <offer id="КМДХ6/2" available="1">
+    <offer id="КМДХ6/2" available="true">
       <price>1200</price>
-      <oldprice>1388</oldprice>
+      <price_old>1388</price_old>
     </offer>
-    <offer id="OR|МВ12/3|00690" available="1">
+    <offer id="OR|МВ12/3|00690" available="true">
       <price>1250</price>
-      <oldprice>1522</oldprice>
+      <price_old>1522</price_old>
     </offer>
-    <offer id="OR|МВ10/3|00610" available="1">
+    <offer id="OR|МВ10/3|00610" available="true">
       <price>1175</price>
-      <oldprice>1377</oldprice>
+      <price_old>1377</price_old>
     </offer>
-    <offer id="OR|МВ8/3|00550" available="1">
+    <offer id="OR|МВ8/3|00550" available="true">
       <price>1090</price>
-      <oldprice>1268</oldprice>
+      <price_old>1268</price_old>
     </offer>
-    <offer id="OR|МВ6/3|00510" available="1">
+    <offer id="OR|МВ6/3|00510" available="true">
       <price>1010</price>
-      <oldprice>1196</oldprice>
+      <price_old>1196</price_old>
     </offer>
-    <offer id="МХ12/2" available="1">
+    <offer id="МХ12/2" available="true">
       <price>1035</price>
-      <oldprice>1215</oldprice>
+      <price_old>1215</price_old>
     </offer>
-    <offer id="МХ10/2" available="1">
+    <offer id="МХ10/2" available="true">
       <price>942</price>
-      <oldprice>1124</oldprice>
+      <price_old>1124</price_old>
     </offer>
-    <offer id="МХ8/2" available="1">
+    <offer id="МХ8/2" available="true">
       <price>885</price>
-      <oldprice>1033</oldprice>
+      <price_old>1033</price_old>
     </offer>
-    <offer id="МХ6/2" available="1">
+    <offer id="МХ6/2" available="true">
       <price>845</price>
-      <oldprice>942</oldprice>
+      <price_old>942</price_old>
     </offer>
-    <offer id="OR|GRDE1350M||00022" available="1">
+    <offer id="OR|GRDE1350M||00022" available="true">
       <price>1341</price>
-      <oldprice>2682</oldprice>
+      <price_old>2682</price_old>
     </offer>
-    <offer id="OR|GRDEU1500||00030" available="1">
+    <offer id="OR|GRDEU1500||00030" available="true">
       <price>2196</price>
-      <oldprice>4392</oldprice>
+      <price_old>4392</price_old>
     </offer>
-    <offer id="GRDE1350M||00022" available="1">
+    <offer id="GRDE1350M||00022" available="true">
       <price>1226</price>
-      <oldprice>2452</oldprice>
+      <price_old>2452</price_old>
     </offer>
-    <offer id="OR|GRDEU1280||00024" available="1">
+    <offer id="OR|GRDEU1280||00024" available="true">
       <price>1879</price>
-      <oldprice>3758</oldprice>
+      <price_old>3758</price_old>
     </offer>
-    <offer id="GRDEU1280||00024" available="1">
+    <offer id="GRDEU1280||00024" available="true">
       <price>1499</price>
-      <oldprice>2998</oldprice>
+      <price_old>2998</price_old>
     </offer>
-    <offer id="GRDEU1500||00030" available="1">
+    <offer id="GRDEU1500||00030" available="true">
       <price>1817</price>
-      <oldprice>3635</oldprice>
+      <price_old>3635</price_old>
     </offer>
-    <offer id="GRDA21BLD||00059" available="0">
+    <offer id="GRDA21BLD||00059" available="false">
       <price>2346</price>
-      <oldprice>4692</oldprice>
+      <price_old>4692</price_old>
     </offer>
-    <offer id="OR|ELDE920/2||00019" available="1">
+    <offer id="OR|ELDE920/2||00019" available="true">
       <price>1048</price>
-      <oldprice>2096</oldprice>
+      <price_old>2096</price_old>
     </offer>
-    <offer id="ELDA12MD||00026" available="0">
+    <offer id="ELDA12MD||00026" available="false">
       <price>1589</price>
-      <oldprice>3178</oldprice>
+      <price_old>3178</price_old>
     </offer>
-    <offer id="ELDA12M||00022" available="0">
+    <offer id="ELDA12M||00022" available="false">
       <price>1426</price>
-      <oldprice>2852</oldprice>
+      <price_old>2852</price_old>
     </offer>
-    <offer id="OR|GRDE1150D||00022" available="0">
+    <offer id="OR|GRDE1150D||00022" available="false">
       <price>1815</price>
-      <oldprice>3630</oldprice>
+      <price_old>3630</price_old>
     </offer>
-    <offer id="GRDA21UBL||00060" available="0">
+    <offer id="GRDA21UBL||00060" available="false">
       <price>2400</price>
-      <oldprice>4800</oldprice>
+      <price_old>4800</price_old>
     </offer>
-    <offer id="GRDE800||00013" available="1">
+    <offer id="GRDE800||00013" available="true">
       <price>822</price>
-      <oldprice>1645</oldprice>
+      <price_old>1645</price_old>
     </offer>
-    <offer id="ELDE920/2||00019" available="1">
+    <offer id="ELDE920/2||00019" available="true">
       <price>930</price>
-      <oldprice>1861</oldprice>
+      <price_old>1861</price_old>
     </offer>
-    <offer id="GRDE950/2||00018.5" available="1">
+    <offer id="GRDE950/2||00018.5" available="true">
       <price>1119</price>
-      <oldprice>2238</oldprice>
+      <price_old>2238</price_old>
     </offer>
-    <offer id="GRDE980/2||00022" available="1">
+    <offer id="GRDE980/2||00022" available="true">
       <price>1426</price>
-      <oldprice>2852</oldprice>
+      <price_old>2852</price_old>
     </offer>
-    <offer id="OR|ELDE780||00013.5" available="0">
+    <offer id="OR|ELDE780||00013.5" available="false">
       <price>804</price>
-      <oldprice>1608</oldprice>
+      <price_old>1608</price_old>
     </offer>
-    <offer id="OR|GRDA21BLD||00059" available="0">
+    <offer id="OR|GRDA21BLD||00059" available="false">
       <price>2735</price>
-      <oldprice>5470</oldprice>
+      <price_old>5470</price_old>
     </offer>
-    <offer id="OR|GRDE950/2||00018.5" available="1">
+    <offer id="OR|GRDE950/2||00018.5" available="true">
       <price>1237</price>
-      <oldprice>2474</oldprice>
+      <price_old>2474</price_old>
     </offer>
-    <offer id="OR|GRDA21BL||00057" available="0">
+    <offer id="OR|GRDA21BL||00057" available="false">
       <price>2680</price>
-      <oldprice>5360</oldprice>
+      <price_old>5360</price_old>
     </offer>
-    <offer id="OR|GRDA12Li||00024" available="1">
+    <offer id="OR|GRDA12Li||00024" available="true">
       <price>1264</price>
-      <oldprice>2528</oldprice>
+      <price_old>2528</price_old>
     </offer>
-    <offer id="OR|ELDA12MD||00026" available="0">
+    <offer id="OR|ELDA12MD||00026" available="false">
       <price>1977</price>
-      <oldprice>3954</oldprice>
+      <price_old>3954</price_old>
     </offer>
-    <offer id="GRDE1150D||00022" available="0">
+    <offer id="GRDE1150D||00022" available="false">
       <price>1426</price>
-      <oldprice>2852</oldprice>
+      <price_old>2852</price_old>
     </offer>
-    <offer id="ELDE810||00017" available="0">
+    <offer id="ELDE810||00017" available="false">
       <price>822</price>
-      <oldprice>1645</oldprice>
+      <price_old>1645</price_old>
     </offer>
-    <offer id="OR|GRDA12LD||00027" available="1">
+    <offer id="OR|GRDA12LD||00027" available="true">
       <price>1372</price>
-      <oldprice>2744</oldprice>
+      <price_old>2744</price_old>
     </offer>
-    <offer id="OR|GRDA12UP||00030" available="0">
+    <offer id="OR|GRDA12UP||00030" available="false">
       <price>2248</price>
-      <oldprice>4496</oldprice>
+      <price_old>4496</price_old>
     </offer>
-    <offer id="OR|ELDE810||00017" available="0">
+    <offer id="OR|ELDE810||00017" available="false">
       <price>939</price>
-      <oldprice>1878</oldprice>
+      <price_old>1878</price_old>
     </offer>
-    <offer id="GRDA21BL||00057" available="0">
+    <offer id="GRDA21BL||00057" available="false">
       <price>2292</price>
-      <oldprice>4584</oldprice>
+      <price_old>4584</price_old>
     </offer>
-    <offer id="OR|GRDA12DP||00029" available="0">
+    <offer id="OR|GRDA12DP||00029" available="false">
       <price>1923</price>
-      <oldprice>3846</oldprice>
+      <price_old>3846</price_old>
     </offer>
-    <offer id="ELDE780||00013.5" available="0">
+    <offer id="ELDE780||00013.5" available="false">
       <price>686</price>
-      <oldprice>1372</oldprice>
+      <price_old>1372</price_old>
     </offer>
-    <offer id="OR|GRDA12MP||00026" available="0">
+    <offer id="OR|GRDA12MP||00026" available="false">
       <price>1815</price>
-      <oldprice>3630</oldprice>
+      <price_old>3630</price_old>
     </offer>
-    <offer id="OR|GRDE800||00013" available="1">
+    <offer id="OR|GRDE800||00013" available="true">
       <price>939</price>
-      <oldprice>1878</oldprice>
+      <price_old>1878</price_old>
     </offer>
-    <offer id="OR|GRDE980/2||00022" available="1">
+    <offer id="OR|GRDE980/2||00022" available="true">
       <price>1815</price>
-      <oldprice>3630</oldprice>
+      <price_old>3630</price_old>
     </offer>
-    <offer id="OR|ELDA12M||00022" available="0">
+    <offer id="OR|ELDA12M||00022" available="false">
       <price>1815</price>
-      <oldprice>3630</oldprice>
+      <price_old>3630</price_old>
     </offer>
-    <offer id="OR|GRDA1810Li||00036" available="0">
+    <offer id="OR|GRDA1810Li||00036" available="false">
       <price>2302</price>
-      <oldprice>4604</oldprice>
+      <price_old>4604</price_old>
     </offer>
-    <offer id="OR|GRDA21UBL||00060" available="0">
+    <offer id="OR|GRDA21UBL||00060" available="false">
       <price>2789</price>
-      <oldprice>5578</oldprice>
+      <price_old>5578</price_old>
     </offer>
-    <offer id="OR|SRM-520 Pro||00070" available="0">
+    <offer id="OR|SRM-520 Pro||00070" available="false">
       <price>4167</price>
-      <oldprice>8334</oldprice>
+      <price_old>8334</price_old>
     </offer>
-    <offer id="OR|KBG4700||00061" available="0">
+    <offer id="OR|KBG4700||00061" available="false">
       <price>3707</price>
-      <oldprice>7414</oldprice>
+      <price_old>7414</price_old>
     </offer>
-    <offer id="OR|GRBG6500||00070.00" available="0">
+    <offer id="OR|GRBG6500||00070.00" available="false">
       <price>3809</price>
-      <oldprice>7619</oldprice>
+      <price_old>7619</price_old>
     </offer>
-    <offer id="OR|KBG5500||00070" available="0">
+    <offer id="OR|KBG5500||00070" available="false">
       <price>4167</price>
-      <oldprice>8334</oldprice>
+      <price_old>8334</price_old>
     </offer>
-    <offer id="OR|GRBG6200||00070.00" available="0">
+    <offer id="OR|GRBG6200||00070.00" available="false">
       <price>4167</price>
-      <oldprice>8334</oldprice>
+      <price_old>8334</price_old>
     </offer>
-    <offer id="OR|GREKG2500||00062.00" available="0">
+    <offer id="OR|GREKG2500||00062.00" available="false">
       <price>3043</price>
-      <oldprice>6086</oldprice>
+      <price_old>6086</price_old>
     </offer>
-    <offer id="OR|GRBG4Т||000100.00" available="0">
+    <offer id="OR|GRBG4Т||000100.00" available="false">
       <price>4423</price>
-      <oldprice>8846</oldprice>
+      <price_old>8846</price_old>
     </offer>
-    <offer id="OR|KEKG2700||00072" available="0">
+    <offer id="OR|KEKG2700||00072" available="false">
       <price>3758</price>
-      <oldprice>7516</oldprice>
+      <price_old>7516</price_old>
     </offer>
-    <offer id="OR|KBG6200||0070" available="0">
+    <offer id="OR|KBG6200||0070" available="false">
       <price>4167</price>
-      <oldprice>8334</oldprice>
+      <price_old>8334</price_old>
     </offer>
-    <offer id="OR|GRBG4900||00061.00" available="0">
+    <offer id="OR|GRBG4900||00061.00" available="false">
       <price>3145</price>
-      <oldprice>6290</oldprice>
+      <price_old>6290</price_old>
     </offer>
-    <offer id="OR|GREKG2700||00065.00" available="0">
+    <offer id="OR|GREKG2700||00065.00" available="false">
       <price>3145</price>
-      <oldprice>6290</oldprice>
+      <price_old>6290</price_old>
     </offer>
-    <offer id="OR|SRM-520||00067" available="0">
+    <offer id="OR|SRM-520||00067" available="false">
       <price>3310</price>
-      <oldprice>4050</oldprice>
+      <price_old>4050</price_old>
     </offer>
-    <offer id="OR|ELBG3900||00062.0" available="0">
+    <offer id="OR|ELBG3900||00062.0" available="false">
       <price>3337</price>
-      <oldprice>3926</oldprice>
+      <price_old>3926</price_old>
     </offer>
-    <offer id="OR|GREKG2800||00068.00" available="0">
+    <offer id="OR|GREKG2800||00068.00" available="false">
       <price>3247</price>
-      <oldprice>6494</oldprice>
+      <price_old>6494</price_old>
     </offer>
-    <offer id="OR|ELBG4500||00066.0" available="0">
+    <offer id="OR|ELBG4500||00066.0" available="false">
       <price>3675</price>
-      <oldprice>4324</oldprice>
+      <price_old>4324</price_old>
     </offer>
-    <offer id="OR|KBG4900||00064" available="0">
+    <offer id="OR|KBG4900||00064" available="false">
       <price>3860</price>
-      <oldprice>7720</oldprice>
+      <price_old>7720</price_old>
     </offer>
-    <offer id="OR|GRBG5500||00070.00" available="0">
+    <offer id="OR|GRBG5500||00070.00" available="false">
       <price>3656</price>
-      <oldprice>7312</oldprice>
+      <price_old>7312</price_old>
     </offer>
-    <offer id="OR|GRATG21BL||000110.00" available="0">
+    <offer id="OR|GRATG21BL||000110.00" available="false">
       <price>6400</price>
-      <oldprice>12800</oldprice>
+      <price_old>12800</price_old>
     </offer>
-    <offer id="SRM-520 Pro||00070" available="0">
+    <offer id="SRM-520 Pro||00070" available="false">
       <price>3800</price>
-      <oldprice>7600</oldprice>
+      <price_old>7600</price_old>
     </offer>
-    <offer id="KBG4700||00061" available="0">
+    <offer id="KBG4700||00061" available="false">
       <price>3340</price>
-      <oldprice>6680</oldprice>
+      <price_old>6680</price_old>
     </offer>
-    <offer id="GRBG6500||00070.00" available="0">
+    <offer id="GRBG6500||00070.00" available="false">
       <price>3443</price>
-      <oldprice>6886</oldprice>
+      <price_old>6886</price_old>
     </offer>
-    <offer id="KBG5500||00070" available="0">
+    <offer id="KBG5500||00070" available="false">
       <price>3800</price>
-      <oldprice>7600</oldprice>
+      <price_old>7600</price_old>
     </offer>
-    <offer id="GRBG6200||00070.00" available="0">
+    <offer id="GRBG6200||00070.00" available="false">
       <price>3800</price>
-      <oldprice>7600</oldprice>
+      <price_old>7600</price_old>
     </offer>
-    <offer id="GREKG2500||00062.00" available="0">
+    <offer id="GREKG2500||00062.00" available="false">
       <price>2676</price>
-      <oldprice>5352</oldprice>
+      <price_old>5352</price_old>
     </offer>
-    <offer id="GRBG4Т||000100.00" available="0">
+    <offer id="GRBG4Т||000100.00" available="false">
       <price>4056</price>
-      <oldprice>8112</oldprice>
+      <price_old>8112</price_old>
     </offer>
-    <offer id="KEKG2700||00072" available="0">
+    <offer id="KEKG2700||00072" available="false">
       <price>3392</price>
-      <oldprice>6784</oldprice>
+      <price_old>6784</price_old>
     </offer>
-    <offer id="KBG6200||0070" available="0">
+    <offer id="KBG6200||0070" available="false">
       <price>3800</price>
-      <oldprice>7600</oldprice>
+      <price_old>7600</price_old>
     </offer>
-    <offer id="GRBG4900||00061.00" available="0">
+    <offer id="GRBG4900||00061.00" available="false">
       <price>2778</price>
-      <oldprice>5556</oldprice>
+      <price_old>5556</price_old>
     </offer>
-    <offer id="GREKG2700||00065.00" available="0">
+    <offer id="GREKG2700||00065.00" available="false">
       <price>2778</price>
-      <oldprice>5556</oldprice>
+      <price_old>5556</price_old>
     </offer>
-    <offer id="SRM-520||00067" available="0">
+    <offer id="SRM-520||00067" available="false">
       <price>2983</price>
-      <oldprice>3351</oldprice>
+      <price_old>3351</price_old>
     </offer>
-    <offer id="ELBG3900||00062.0" available="0">
+    <offer id="ELBG3900||00062.0" available="false">
       <price>2970</price>
-      <oldprice>3495</oldprice>
+      <price_old>3495</price_old>
     </offer>
-    <offer id="GREKG2800||00068.00" available="0">
+    <offer id="GREKG2800||00068.00" available="false">
       <price>2880</price>
-      <oldprice>5760</oldprice>
+      <price_old>5760</price_old>
     </offer>
-    <offer id="ELBG4500||00066.0" available="0">
+    <offer id="ELBG4500||00066.0" available="false">
       <price>3309</price>
-      <oldprice>3893</oldprice>
+      <price_old>3893</price_old>
     </offer>
-    <offer id="KBG4900||00064" available="0">
+    <offer id="KBG4900||00064" available="false">
       <price>3494</price>
-      <oldprice>6988</oldprice>
+      <price_old>6988</price_old>
     </offer>
-    <offer id="GRBG5500||00070.00" available="0">
+    <offer id="GRBG5500||00070.00" available="false">
       <price>3289</price>
-      <oldprice>6578</oldprice>
+      <price_old>6578</price_old>
     </offer>
-    <offer id="GRATG21BL||000110.00" available="0">
+    <offer id="GRATG21BL||000110.00" available="false">
       <price>6012</price>
-      <oldprice>12024</oldprice>
+      <price_old>12024</price_old>
     </offer>
-    <offer id="М10/3|00575" available="0">
+    <offer id="М10/3|00575" available="false">
       <price>940</price>
-      <oldprice>1170</oldprice>
+      <price_old>1170</price_old>
     </offer>
-    <offer id="М6/2" available="1">
+    <offer id="М6/2" available="true">
       <price>675</price>
-      <oldprice>800</oldprice>
+      <price_old>800</price_old>
     </offer>
-    <offer id="М8/3|00535" available="0">
+    <offer id="М8/3|00535" available="false">
       <price>779</price>
-      <oldprice>1096</oldprice>
+      <price_old>1096</price_old>
     </offer>
-    <offer id="М6/3|00500" available="0">
+    <offer id="М6/3|00500" available="false">
       <price>705</price>
-      <oldprice>1033</oldprice>
+      <price_old>1033</price_old>
     </offer>
-    <offer id="КМВД12/3|001004" available="1">
+    <offer id="КМВД12/3|001004" available="true">
       <price>1495</price>
-      <oldprice>2135</oldprice>
+      <price_old>2135</price_old>
     </offer>
-    <offer id="КМВД10/3|00884" available="1">
+    <offer id="КМВД10/3|00884" available="true">
       <price>1440</price>
-      <oldprice>1885</oldprice>
+      <price_old>1885</price_old>
     </offer>
-    <offer id="КМВД8/3|00786" available="0">
+    <offer id="КМВД8/3|00786" available="false">
       <price>1270</price>
-      <oldprice>1680</oldprice>
+      <price_old>1680</price_old>
     </offer>
-    <offer id="КМВД6/3|00705" available="1">
+    <offer id="КМВД6/3|00705" available="true">
       <price>1170</price>
-      <oldprice>1500</oldprice>
+      <price_old>1500</price_old>
     </offer>
-    <offer id="КМД12/2| 00834" available="1">
+    <offer id="КМД12/2| 00834" available="true">
       <price>1240</price>
-      <oldprice>1640</oldprice>
+      <price_old>1640</price_old>
     </offer>
-    <offer id="КМД10/2" available="1">
+    <offer id="КМД10/2" available="true">
       <price>1195</price>
-      <oldprice>1480</oldprice>
+      <price_old>1480</price_old>
     </offer>
-    <offer id="КМД8/2" available="1">
+    <offer id="КМД8/2" available="true">
       <price>1125</price>
-      <oldprice>1315</oldprice>
+      <price_old>1315</price_old>
     </offer>
-    <offer id="КМД6/2" available="1">
+    <offer id="КМД6/2" available="true">
       <price>1005</price>
-      <oldprice>1155</oldprice>
+      <price_old>1155</price_old>
     </offer>
-    <offer id="МВ12/3|00690" available="1">
+    <offer id="МВ12/3|00690" available="true">
       <price>1063</price>
-      <oldprice>1380</oldprice>
+      <price_old>1380</price_old>
     </offer>
-    <offer id="МВ10/3|00610" available="1">
+    <offer id="МВ10/3|00610" available="true">
       <price>995</price>
-      <oldprice>1235</oldprice>
+      <price_old>1235</price_old>
     </offer>
-    <offer id="МВ8/3|00550" available="0">
+    <offer id="МВ8/3|00550" available="false">
       <price>855</price>
-      <oldprice>1125</oldprice>
+      <price_old>1125</price_old>
     </offer>
-    <offer id="МВ6/3|00510" available="1">
+    <offer id="МВ6/3|00510" available="true">
       <price>815</price>
-      <oldprice>1051</oldprice>
+      <price_old>1051</price_old>
     </offer>
-    <offer id="М12/2" available="1">
+    <offer id="М12/2" available="true">
       <price>835</price>
-      <oldprice>1070</oldprice>
+      <price_old>1070</price_old>
     </offer>
-    <offer id="М10/2" available="1">
+    <offer id="М10/2" available="true">
       <price>765</price>
-      <oldprice>980</oldprice>
+      <price_old>980</price_old>
     </offer>
-    <offer id="М8/2" available="1">
+    <offer id="М8/2" available="true">
       <price>695</price>
-      <oldprice>888</oldprice>
+      <price_old>888</price_old>
     </offer>
-    <offer id="К1МТ|00450" available="1">
+    <offer id="К1МТ|00450" available="true">
       <price>945</price>
-      <oldprice>990</oldprice>
+      <price_old>990</price_old>
     </offer>
-    <offer id="К1М|00450" available="1">
+    <offer id="К1М|00450" available="true">
       <price>825</price>
-      <oldprice>900</oldprice>
+      <price_old>900</price_old>
     </offer>
-    <offer id="К1ВТ|00500" available="0">
+    <offer id="К1ВТ|00500" available="false">
       <price>1015</price>
-      <oldprice>1160</oldprice>
+      <price_old>1160</price_old>
     </offer>
-    <offer id="К1В|00500" available="0">
+    <offer id="К1В|00500" available="false">
       <price>785</price>
-      <oldprice>861</oldprice>
+      <price_old>861</price_old>
     </offer>
-    <offer id="OR|НВТ|0001775" available="1">
+    <offer id="OR|НВТ|0001775" available="true">
       <price>3200</price>
-      <oldprice>5900</oldprice>
+      <price_old>5900</price_old>
     </offer>
-    <offer id="НВТ|0001775" available="1">
+    <offer id="НВТ|0001775" available="true">
       <price>2630</price>
-      <oldprice>4500</oldprice>
+      <price_old>4500</price_old>
     </offer>
-    <offer id="OR|НВ|0001700" available="1">
+    <offer id="OR|НВ|0001700" available="true">
       <price>2850</price>
-      <oldprice>5700</oldprice>
+      <price_old>5700</price_old>
     </offer>
-    <offer id="НВ|0001700" available="1">
+    <offer id="НВ|0001700" available="true">
       <price>2590</price>
-      <oldprice>4000</oldprice>
+      <price_old>4000</price_old>
     </offer>
-    <offer id="OR|НСТ||0001400" available="1">
+    <offer id="OR|НСТ||0001400" available="true">
       <price>2680</price>
-      <oldprice>3069</oldprice>
+      <price_old>3069</price_old>
     </offer>
-    <offer id="OR|НС|0001400" available="1">
+    <offer id="OR|НС|0001400" available="true">
       <price>2320</price>
-      <oldprice>2942</oldprice>
+      <price_old>2942</price_old>
     </offer>
-    <offer id="НСТ|0001400" available="1">
+    <offer id="НСТ|0001400" available="true">
       <price>2100</price>
-      <oldprice>2732</oldprice>
+      <price_old>2732</price_old>
     </offer>
-    <offer id="НС|0001400" available="1">
+    <offer id="НС|0001400" available="true">
       <price>1950</price>
-      <oldprice>2606</oldprice>
+      <price_old>2606</price_old>
     </offer>
-    <offer id="НМТ|0001200" available="1">
+    <offer id="НМТ|0001200" available="true">
       <price>2070</price>
-      <oldprice>2396</oldprice>
+      <price_old>2396</price_old>
     </offer>
-    <offer id="OR|НМТ|0001200" available="1">
+    <offer id="OR|НМТ|0001200" available="true">
       <price>2670</price>
-      <oldprice>2732</oldprice>
+      <price_old>2732</price_old>
     </offer>
-    <offer id="OR|НМ|0001200" available="1">
+    <offer id="OR|НМ|0001200" available="true">
       <price>2420</price>
-      <oldprice>2606</oldprice>
+      <price_old>2606</price_old>
     </offer>
-    <offer id="НМ|0001200" available="1">
+    <offer id="НМ|0001200" available="true">
       <price>1790</price>
-      <oldprice>2270</oldprice>
+      <price_old>2270</price_old>
     </offer>
-    <offer id="OR||К2М||000665" available="1">
-      <price>1545</price>
-      <oldprice>2800</oldprice>
-    </offer>
-    <offer id="OR||К2МТ||000665" available="1">
-      <price>1720</price>
-      <oldprice>2980</oldprice>
-    </offer>
-    <offer id="OR||К2БТ||000765" available="1">
-      <price>1808</price>
-      <oldprice>3000</oldprice>
-    </offer>
-    <offer id="OR||К2Б||000765" available="1">
-      <price>1655</price>
-      <oldprice>2900</oldprice>
-    </offer>
-    <offer id="К2М||000665" available="0">
+    <offer id="К2М||000665" available="false">
       <price>1075</price>
-      <oldprice>1900</oldprice>
+      <price_old>1900</price_old>
     </offer>
-    <offer id="К2МТ||00665" available="1">
+    <offer id="К2МТ||00665" available="true">
       <price>1250</price>
-      <oldprice>2100</oldprice>
+      <price_old>2100</price_old>
     </offer>
-    <offer id="К2БТ||00765" available="0">
+    <offer id="К2БТ||00765" available="false">
       <price>1395</price>
-      <oldprice>2300</oldprice>
+      <price_old>2300</price_old>
     </offer>
-    <offer id="К2Б||00765" available="0">
+    <offer id="К2Б||00765" available="false">
       <price>1195</price>
-      <oldprice>2100</oldprice>
+      <price_old>2100</price_old>
     </offer>
-    <offer id="РА70ТА|0001550.0" available="1">
+    <offer id="РА70ТА|0001550.0" available="true">
       <price>2200</price>
-      <oldprice>2750</oldprice>
+      <price_old>2750</price_old>
     </offer>
-    <offer id="РА70ЦР-S|0001050.0" available="0">
+    <offer id="РА70ЦР-S|0001050.0" available="false">
       <price>1295</price>
-      <oldprice>1619</oldprice>
+      <price_old>1619</price_old>
     </offer>
-    <offer id="РА150ЦР-S|0001060" available="0">
+    <offer id="РА150ЦР-S|0001060" available="false">
       <price>1483</price>
-      <oldprice>1854</oldprice>
+      <price_old>1854</price_old>
     </offer>
-    <offer id="РА150ТМ|0001290.0" available="1">
+    <offer id="РА150ТМ|0001290.0" available="true">
       <price>2083</price>
-      <oldprice>2604</oldprice>
+      <price_old>2604</price_old>
     </offer>
-    <offer id="РА70ТМ-12|0001200.0" available="1">
+    <offer id="РА70ТМ-12|0001200.0" available="true">
       <price>2200</price>
-      <oldprice>2750</oldprice>
+      <price_old>2750</price_old>
     </offer>
-    <offer id="РА130ТА|0001750.0" available="1">
+    <offer id="РА130ТА|0001750.0" available="true">
       <price>2495</price>
-      <oldprice>3119</oldprice>
+      <price_old>3119</price_old>
     </offer>
-    <offer id="КМІ30-1Е-Л|0001900.0" available="1">
+    <offer id="КМІ30-1Е-Л|0001900.0" available="true">
       <price>3295</price>
-      <oldprice>4119</oldprice>
+      <price_old>4119</price_old>
     </offer>
-    <offer id="КМІ30-1С|0001300.0" available="0">
+    <offer id="КМІ30-1С|0001300.0" available="false">
       <price>1765</price>
-      <oldprice>2207</oldprice>
+      <price_old>2207</price_old>
     </offer>
-    <offer id="КМІ30-1Е-12|0002150.0" available="1">
+    <offer id="КМІ30-1Е-12|0002150.0" available="true">
       <price>3765</price>
-      <oldprice>4707</oldprice>
+      <price_old>4707</price_old>
     </offer>
-    <offer id="КМІ30-1|0001530.0" available="1">
+    <offer id="КМІ30-1|0001530.0" available="true">
       <price>2765</price>
-      <oldprice>3457</oldprice>
+      <price_old>3457</price_old>
     </offer>
-    <offer id="КМІ30-1Е-Т|0001900.0" available="1">
+    <offer id="КМІ30-1Е-Т|0001900.0" available="true">
       <price>3295</price>
-      <oldprice>4119</oldprice>
+      <price_old>4119</price_old>
     </offer>
-    <offer id="Т72ЛАВ|0002350.0" available="0">
+    <offer id="Т72ЛАВ|0002350.0" available="false">
       <price>3530</price>
-      <oldprice>4413</oldprice>
+      <price_old>4413</price_old>
     </offer>
-    <offer id="Т88ТАВ|0002350.0" available="0">
+    <offer id="Т88ТАВ|0002350.0" available="false">
       <price>3412</price>
-      <oldprice>4265</oldprice>
+      <price_old>4265</price_old>
     </offer>
-    <offer id="Т88ТАВ-12|0003400.0" available="0">
+    <offer id="Т88ТАВ-12|0003400.0" available="false">
       <price>4177</price>
-      <oldprice>5222</oldprice>
+      <price_old>5222</price_old>
     </offer>
-    <offer id="Т88ТАВ-Е|0002350.0" available="1">
+    <offer id="Т88ТАВ-Е|0002350.0" available="true">
       <price>3671</price>
-      <oldprice>4589</oldprice>
+      <price_old>4589</price_old>
     </offer>
-    <offer id="Т72ТАВ-12|0003050" available="1">
+    <offer id="Т72ТАВ-12|0003050" available="true">
       <price>4236</price>
-      <oldprice>5295</oldprice>
+      <price_old>5295</price_old>
     </offer>
-    <offer id="Т72ТА|0002300.0" available="0">
+    <offer id="Т72ТА|0002300.0" available="false">
       <price>2942</price>
-      <oldprice>3678</oldprice>
+      <price_old>3678</price_old>
     </offer>
-    <offer id="Т72ТАВ|0002400.0" available="1">
+    <offer id="Т72ТАВ|0002400.0" available="true">
       <price>3471</price>
-      <oldprice>4339</oldprice>
+      <price_old>4339</price_old>
     </offer>
-    <offer id="Т88ТАВ-Е-12|0002350.0" available="1">
+    <offer id="Т88ТАВ-Е-12|0002350.0" available="true">
       <price>4506</price>
-      <oldprice>5633</oldprice>
+      <price_old>5633</price_old>
     </offer>
-    <offer id="GRAPC21||00035.0" available="0">
+    <offer id="GRAPC21||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="GRAPC20/64||00035.0" available="0">
+    <offer id="GRAPC20/64||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="GRAPC20/62||00035.0" available="0">
+    <offer id="GRAPC20/62||00035.0" available="false">
       <price>7777</price>
-      <oldprice>9999</oldprice>
+      <price_old>9999</price_old>
     </offer>
-    <offer id="OR|НВТ|002000" available="1">
+    <offer id="OR|НВТ|002000" available="true">
       <price>3340</price>
-      <oldprice>3954</oldprice>
+      <price_old>3954</price_old>
     </offer>
-    <offer id="НВТ|002000" available="1">
+    <offer id="НВТ|002000" available="true">
       <price>2950</price>
-      <oldprice>3480</oldprice>
+      <price_old>3480</price_old>
     </offer>
-    <offer id="OR|НВ|002250" available="1">
+    <offer id="OR|НВ|002250" available="true">
       <price>3530</price>
-      <oldprice>6000</oldprice>
+      <price_old>6000</price_old>
     </offer>
-    <offer id="НВ|002250" available="1">
+    <offer id="НВ|002250" available="true">
       <price>3250</price>
-      <oldprice>5500</oldprice>
+      <price_old>5500</price_old>
     </offer>
-    <offer id="OR|НСТ|001400" available="1">
+    <offer id="OR|НСТ|001400" available="true">
       <price>2850</price>
-      <oldprice>3236</oldprice>
+      <price_old>3236</price_old>
     </offer>
-    <offer id="OR|НС|001870" available="1">
+    <offer id="OR|НС|001870" available="true">
       <price>3020</price>
-      <oldprice>4900</oldprice>
+      <price_old>4900</price_old>
     </offer>
-    <offer id="НСТ|001400" available="1">
+    <offer id="НСТ|001400" available="true">
       <price>2130</price>
-      <oldprice>2900</oldprice>
+      <price_old>2900</price_old>
     </offer>
-    <offer id="НС|001870" available="1">
+    <offer id="НС|001870" available="true">
       <price>2740</price>
-      <oldprice>5500</oldprice>
+      <price_old>5500</price_old>
     </offer>
-    <offer id="OR|НМТ|001200" available="1">
+    <offer id="OR|НМТ|001200" available="true">
       <price>2470</price>
-      <oldprice>2900</oldprice>
+      <price_old>2900</price_old>
     </offer>
-    <offer id="НМ|001200" available="1">
+    <offer id="НМ|001200" available="true">
       <price>2000</price>
-      <oldprice>2438</oldprice>
+      <price_old>2438</price_old>
     </offer>
-    <offer id="OR|НМ|001200" available="1">
+    <offer id="OR|НМ|001200" available="true">
       <price>2200</price>
-      <oldprice>2775</oldprice>
+      <price_old>2775</price_old>
     </offer>
-    <offer id="НМ|001620" available="1">
+    <offer id="НМ|001620" available="true">
       <price>2300</price>
-      <oldprice>4900</oldprice>
+      <price_old>4900</price_old>
     </offer>
-    <offer id="К2МХ" available="1">
+    <offer id="К2МХ" available="true">
       <price>1545</price>
-      <oldprice>2328</oldprice>
+      <price_old>2328</price_old>
     </offer>
-    <offer id="К2МТХ" available="1">
+    <offer id="К2МТХ" available="true">
       <price>1720</price>
-      <oldprice>2515</oldprice>
+      <price_old>2515</price_old>
     </offer>
-    <offer id="К2БТХ" available="1">
+    <offer id="К2БТХ" available="true">
       <price>1808</price>
-      <oldprice>2704</oldprice>
+      <price_old>2704</price_old>
     </offer>
-    <offer id="К2БХ" available="1">
+    <offer id="К2БХ" available="true">
       <price>1655</price>
-      <oldprice>2516</oldprice>
+      <price_old>2516</price_old>
     </offer>
-    <offer id="К2МТ" available="1">
+    <offer id="К2МТ" available="true">
       <price>1250</price>
-      <oldprice>1349</oldprice>
+      <price_old>1349</price_old>
     </offer>
-    <offer id="К2М" available="1">
+    <offer id="К2М" available="true">
       <price>1250</price>
-      <oldprice>1350</oldprice>
+      <price_old>1350</price_old>
     </offer>
-    <offer id="К2БТ" available="1">
+    <offer id="К2БТ" available="true">
       <price>1335</price>
-      <oldprice>1493</oldprice>
+      <price_old>1493</price_old>
     </offer>
-    <offer id="К2Б" available="1">
+    <offer id="К2Б" available="true">
       <price>1185</price>
-      <oldprice>1386</oldprice>
+      <price_old>1386</price_old>
     </offer>
-    </offers>
-  </shop>
+  </offers>
 </yml_catalog>
