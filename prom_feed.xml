@@ -1,2885 +1,3605 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <shop>
-  <items>
-    <item id="912492085">
-      <available>true</available>
-      <priceuah>1387</priceuah>
-    </item>
-    <item id="955155970">
-      <available>false</available>
-      <priceuah>1387</priceuah>
-    </item>
-    <item id="964559163">
-      <available>false</available>
-      <priceuah>1545</priceuah>
-    </item>
-    <item id="965046742">
-      <available>false</available>
-      <priceuah>1861</priceuah>
-    </item>
-    <item id="966020137">
-      <available>false</available>
-      <priceuah>1397</priceuah>
-    </item>
-    <item id="966022856">
-      <available>true</available>
-      <priceuah>1070</priceuah>
-    </item>
-    <item id="990320205">
-      <available>false</available>
-      <priceuah>1609</priceuah>
-    </item>
-    <item id="990324971">
-      <available>true</available>
-      <priceuah>1492</priceuah>
-    </item>
-    <item id="990326561">
-      <available>true</available>
-      <priceuah>1168</priceuah>
-    </item>
-    <item id="990327979">
-      <available>true</available>
-      <priceuah>1220</priceuah>
-    </item>
-    <item id="990328972">
-      <available>true</available>
-      <priceuah>1808</priceuah>
-    </item>
-    <item id="990332669">
-      <available>false</available>
-      <priceuah>1044</priceuah>
-    </item>
-    <item id="991879282">
-      <available>false</available>
-      <priceuah>2351</priceuah>
-    </item>
-    <item id="991881083">
-      <available>false</available>
-      <priceuah>2616</priceuah>
-    </item>
-    <item id="PROM.UA_INNER_ID_991908485">
-      <available>true</available>
-      <priceuah>1291</priceuah>
-    </item>
-    <item id="PROM.UA_INNER_ID_999796390">
-      <available>false</available>
-      <priceuah>1450</priceuah>
-    </item>
-    <item id="999809336">
-      <available>true</available>
-      <priceuah>2192</priceuah>
-    </item>
-    <item id="PROM.UA_INNER_ID_1006060971">
-      <available>true</available>
-      <priceuah>2300</priceuah>
-    </item>
-    <item id="1006117889">
-      <available>false</available>
-      <priceuah>2358</priceuah>
-    </item>
-    <item id="1009690794">
-      <available>true</available>
-      <priceuah>799</priceuah>
-    </item>
-    <item id="1032927508">
-      <available>true</available>
-      <priceuah>2847</priceuah>
-    </item>
-    <item id="1032928199">
-      <available>true</available>
-      <priceuah>3007</priceuah>
-    </item>
-    <item id="1032957111">
-      <available>true</available>
-      <priceuah>2901</priceuah>
-    </item>
-    <item id="1032964425">
-      <available>true</available>
-      <priceuah>2741</priceuah>
-    </item>
-    <item id="1055442597">
-      <available>true</available>
-      <priceuah>733</priceuah>
-    </item>
-    <item id="1057474042">
-      <available>true</available>
-      <priceuah>2140</priceuah>
-    </item>
-    <item id="PROM.UA_INNER_ID_1066458405">
-      <available>true</available>
-      <priceuah>3220</priceuah>
-    </item>
-    <item id="1066461172">
-      <available>true</available>
-      <priceuah>2128</priceuah>
-    </item>
-    <item id="1066465124">
-      <available>true</available>
-      <priceuah>3105</priceuah>
-    </item>
-    <item id="1066468846">
-      <available>false</available>
-      <priceuah>681</priceuah>
-    </item>
-    <item id="1078372238">
-      <available>true</available>
-      <priceuah>2818</priceuah>
-    </item>
-    <item id="1112109402">
-      <available>false</available>
-      <priceuah>1387</priceuah>
-    </item>
-    <item id="1112111794">
-      <available>false</available>
-      <priceuah>2983</priceuah>
-    </item>
-    <item id="1112114662">
-      <available>true</available>
-      <priceuah>4407</priceuah>
-    </item>
-    <item id="1112117264">
-      <available>true</available>
-      <priceuah>3894</priceuah>
-    </item>
-    <item id="1112118458">
-      <available>false</available>
-      <priceuah>2698</priceuah>
-    </item>
-    <item id="1112119801">
-      <available>false</available>
-      <priceuah>792</priceuah>
-    </item>
-    <item id="1119812762">
-      <available>true</available>
-      <priceuah>1913</priceuah>
-    </item>
-    <item id="1119814958">
-      <available>false</available>
-      <priceuah>1235</priceuah>
-    </item>
-    <item id="1125055252">
-      <available>false</available>
-      <priceuah>2760</priceuah>
-    </item>
-    <item id="1125059022">
-      <available>false</available>
-      <priceuah>2875</priceuah>
-    </item>
-    <item id="1131053622">
-      <available>false</available>
-      <priceuah>7560</priceuah>
-    </item>
-    <item id="1167161404">
-      <available>false</available>
-      <priceuah>1579</priceuah>
-    </item>
-    <item id="1167313740">
-      <available>false</available>
-      <priceuah>2818</priceuah>
-    </item>
-    <item id="1167325280">
-      <available>false</available>
-      <priceuah>3163</priceuah>
-    </item>
-    <item id="1167330684">
-      <available>true</available>
-      <priceuah>2298</priceuah>
-    </item>
-    <item id="1167331484">
-      <available>true</available>
-      <priceuah>2563</priceuah>
-    </item>
-    <item id="1167422289">
-      <available>false</available>
-      <priceuah>3163</priceuah>
-    </item>
-    <item id="1167609445">
-      <available>true</available>
-      <priceuah>1726</priceuah>
-    </item>
-    <item id="1167719129">
-      <available>false</available>
-      <priceuah>668</priceuah>
-    </item>
-    <item id="1167723897">
-      <available>false</available>
-      <priceuah>799</priceuah>
-    </item>
-    <item id="1167733747">
-      <available>true</available>
-      <priceuah>904</priceuah>
-    </item>
-    <item id="1168258749">
-      <available>false</available>
-      <priceuah>3359</priceuah>
-    </item>
-    <item id="1168273619">
-      <available>false</available>
-      <priceuah>3513</priceuah>
-    </item>
-    <item id="1169613210">
-      <available>true</available>
-      <priceuah>1089</priceuah>
-    </item>
-    <item id="1169632831">
-      <available>false</available>
-      <priceuah>3450</priceuah>
-    </item>
-    <item id="1169638988">
-      <available>false</available>
-      <priceuah>4025</priceuah>
-    </item>
-    <item id="1171072370">
-      <available>true</available>
-      <priceuah>1397</priceuah>
-    </item>
-    <item id="1171135240">
-      <available>false</available>
-      <priceuah>1017</priceuah>
-    </item>
-    <item id="1171284503">
-      <available>true</available>
-      <priceuah>5060</priceuah>
-    </item>
-    <item id="1173016954">
-      <available>true</available>
-      <priceuah>983</priceuah>
-    </item>
-    <item id="1173027852">
-      <available>true</available>
-      <priceuah>1089</priceuah>
-    </item>
-    <item id="1173049672">
-      <available>false</available>
-      <priceuah>1387</priceuah>
-    </item>
-    <item id="1173085915">
-      <available>false</available>
-      <priceuah>6521</priceuah>
-    </item>
-    <item id="1196514109">
-      <available>false</available>
-      <priceuah>3153</priceuah>
-    </item>
-    <item id="1242410092">
-      <available>false</available>
-      <priceuah>1503</priceuah>
-    </item>
-    <item id="1242416610">
-      <available>true</available>
-      <priceuah>2687</priceuah>
-    </item>
-    <item id="1242419501">
-      <available>false</available>
-      <priceuah>2847</priceuah>
-    </item>
-    <item id="1242420286">
-      <available>true</available>
-      <priceuah>3450</priceuah>
-    </item>
-    <item id="1242420921">
-      <available>true</available>
-      <priceuah>3738</priceuah>
-    </item>
-    <item id="1242421349">
-      <available>true</available>
-      <priceuah>6325</priceuah>
-    </item>
-    <item id="1242423474">
-      <available>false</available>
-      <priceuah>2071</priceuah>
-    </item>
-    <item id="1242433045">
-      <available>false</available>
-      <priceuah>688</priceuah>
-    </item>
-    <item id="1246278711">
-      <available>false</available>
-      <priceuah>3153</priceuah>
-    </item>
-    <item id="1259482422">
-      <available>false</available>
-      <priceuah>3728</priceuah>
-    </item>
-    <item id="1259482423">
-      <available>false</available>
-      <priceuah>3882</priceuah>
-    </item>
-    <item id="1259482429">
-      <available>false</available>
-      <priceuah>4313</priceuah>
-    </item>
-    <item id="1276644826">
-      <available>false</available>
-      <priceuah>1519</priceuah>
-    </item>
-    <item id="1276685205">
-      <available>false</available>
-      <priceuah>1503</priceuah>
-    </item>
-    <item id="1291300007">
-      <available>true</available>
-      <priceuah>1115</priceuah>
-    </item>
-    <item id="1336567619">
-      <available>false</available>
-      <priceuah>4949</priceuah>
-    </item>
-    <item id="1337024933">
-      <available>false</available>
-      <priceuah>4672</priceuah>
-    </item>
-    <item id="1355537557">
-      <available>true</available>
-      <priceuah>1070</priceuah>
-    </item>
-    <item id="1355542852">
-      <available>false</available>
-      <priceuah>699</priceuah>
-    </item>
-    <item id="1355547127">
-      <available>false</available>
-      <priceuah>2722</priceuah>
-    </item>
-    <item id="1355551305">
-      <available>false</available>
-      <priceuah>752</priceuah>
-    </item>
-    <item id="1355554133">
-      <available>false</available>
-      <priceuah>1662</priceuah>
-    </item>
-    <item id="1355576658">
-      <available>true</available>
-      <priceuah>3450</priceuah>
-    </item>
-    <item id="1357824591">
-      <available>true</available>
-      <priceuah>1220</priceuah>
-    </item>
-    <item id="1358052290">
-      <available>false</available>
-      <priceuah>2990</priceuah>
-    </item>
-    <item id="1358495650">
-      <available>true</available>
-      <priceuah>2412</priceuah>
-    </item>
-    <item id="1367626866">
-      <available>false</available>
-      <priceuah>2934</priceuah>
-    </item>
-    <item id="1367634830">
-      <available>false</available>
-      <priceuah>1123</priceuah>
-    </item>
-    <item id="1367646065">
-      <available>false</available>
-      <priceuah>1450</priceuah>
-    </item>
-    <item id="1367648473">
-      <available>true</available>
-      <priceuah>1556</priceuah>
-    </item>
-    <item id="1367649550">
-      <available>true</available>
-      <priceuah>1397</priceuah>
-    </item>
-    <item id="1436721271">
-      <available>false</available>
-      <priceuah>2606</priceuah>
-    </item>
-    <item id="1478794496">
-      <available>true</available>
-      <priceuah>1933</priceuah>
-    </item>
-    <item id="1493208547">
-      <available>false</available>
-      <priceuah>1467</priceuah>
-    </item>
-    <item id="1493213656">
-      <available>false</available>
-      <priceuah>9090</priceuah>
-    </item>
-    <item id="1493214189">
-      <available>false</available>
-      <priceuah>3227</priceuah>
-    </item>
-    <item id="1493217441">
-      <available>true</available>
-      <priceuah>888</priceuah>
-    </item>
-    <item id="1497929488">
-      <available>false</available>
-      <priceuah>5018</priceuah>
-    </item>
-    <item id="1515878935">
-      <available>true</available>
-      <priceuah>2117</priceuah>
-    </item>
-    <item id="1515894601">
-      <available>true</available>
-      <priceuah>1450</priceuah>
-    </item>
-    <item id="1515899633">
-      <available>true</available>
-      <priceuah>3210</priceuah>
-    </item>
-    <item id="1515909252">
-      <available>false</available>
-      <priceuah>6515</priceuah>
-    </item>
-    <item id="1572415939">
-      <available>false</available>
-      <priceuah>1492</priceuah>
-    </item>
-    <item id="1572430525">
-      <available>false</available>
-      <priceuah>1808</priceuah>
-    </item>
-    <item id="1572494270">
-      <available>false</available>
-      <priceuah>752</priceuah>
-    </item>
-    <item id="1572690189">
-      <available>false</available>
-      <priceuah>12080</priceuah>
-    </item>
-    <item id="1574941527">
-      <available>true</available>
-      <priceuah>1966</priceuah>
-    </item>
-    <item id="1574945608">
-      <available>true</available>
-      <priceuah>2071</priceuah>
-    </item>
-    <item id="1583646010">
-      <available>true</available>
-      <priceuah>1796</priceuah>
-    </item>
-    <item id="1608625699">
-      <available>false</available>
-      <priceuah>2875</priceuah>
-    </item>
-    <item id="1608632949">
-      <available>false</available>
-      <priceuah>3623</priceuah>
-    </item>
-    <item id="1609942276">
-      <available>false</available>
-      <priceuah>1423</priceuah>
-    </item>
-    <item id="1619918960">
-      <available>false</available>
-      <priceuah>1070</priceuah>
-    </item>
-    <item id="1619919157">
-      <available>true</available>
-      <priceuah>2245</priceuah>
-    </item>
-    <item id="1619919325">
-      <available>true</available>
-      <priceuah>2351</priceuah>
-    </item>
-    <item id="1639485719">
-      <available>false</available>
-      <priceuah>2897</priceuah>
-    </item>
-    <item id="1711176585">
-      <available>true</available>
-      <priceuah>4313</priceuah>
-    </item>
-    <item id="1711357965">
-      <available>false</available>
-      <priceuah>3676</priceuah>
-    </item>
-    <item id="1711361005">
-      <available>false</available>
-      <priceuah>3422</priceuah>
-    </item>
-    <item id="1711368027">
-      <available>false</available>
-      <priceuah>2282</priceuah>
-    </item>
-    <item id="1721465199">
-      <available>true</available>
-      <priceuah>2926</priceuah>
-    </item>
-    <item id="1721469491">
-      <available>true</available>
-      <priceuah>3450</priceuah>
-    </item>
-    <item id="1723079445">
-      <available>false</available>
-      <priceuah>488</priceuah>
-    </item>
-    <item id="1723079613">
-      <available>false</available>
-      <priceuah>542</priceuah>
-    </item>
-    <item id="1729426640">
-      <available>false</available>
-      <priceuah>1854</priceuah>
-    </item>
-    <item id="1729426658">
-      <available>false</available>
-      <priceuah>1289</priceuah>
-    </item>
-    <item id="1729426830">
-      <available>false</available>
-      <priceuah>1178</priceuah>
-    </item>
-    <item id="1783600275">
-      <available>false</available>
-      <priceuah>1123</priceuah>
-    </item>
-    <item id="1783603021">
-      <available>true</available>
-      <priceuah>1229</priceuah>
-    </item>
-    <item id="1783612184">
-      <available>false</available>
-      <priceuah>2669</priceuah>
-    </item>
-    <item id="1783619690">
-      <available>false</available>
-      <priceuah>4839</priceuah>
-    </item>
-    <item id="1783641657">
-      <available>false</available>
-      <priceuah>3822</priceuah>
-    </item>
-    <item id="1783643203">
-      <available>false</available>
-      <priceuah>3822</priceuah>
-    </item>
-    <item id="1783643342">
-      <available>false</available>
-      <priceuah>4646</priceuah>
-    </item>
-    <item id="1786268665">
-      <available>false</available>
-      <priceuah>3153</priceuah>
-    </item>
-    <item id="1786333108">
-      <available>false</available>
-      <priceuah>2199</priceuah>
-    </item>
-    <item id="1836678920">
-      <available>false</available>
-      <priceuah>2229</priceuah>
-    </item>
-    <item id="1836697344">
-      <available>true</available>
-      <priceuah>1691</priceuah>
-    </item>
-    <item id="1836871766">
-      <available>false</available>
-      <priceuah>4190</priceuah>
-    </item>
-    <item id="1836871828">
-      <available>false</available>
-      <priceuah>4190</priceuah>
-    </item>
-    <item id="1836872292">
-      <available>false</available>
-      <priceuah>5027</priceuah>
-    </item>
-    <item id="1842654394">
-      <available>false</available>
-      <priceuah>2335</priceuah>
-    </item>
-    <item id="1849672894">
-      <available>false</available>
-      <priceuah>4190</priceuah>
-    </item>
-    <item id="1855213570">
-      <available>true</available>
-      <priceuah>1765</priceuah>
-    </item>
-    <item id="1855213571">
-      <available>false</available>
-      <priceuah>1765</priceuah>
-    </item>
-    <item id="1855213572">
-      <available>false</available>
-      <priceuah>2238</priceuah>
-    </item>
-    <item id="1855213573">
-      <available>false</available>
-      <priceuah>1777</priceuah>
-    </item>
-    <item id="1855213574">
-      <available>true</available>
-      <priceuah>1185</priceuah>
-    </item>
-    <item id="1855213575">
-      <available>false</available>
-      <priceuah>1989</priceuah>
-    </item>
-    <item id="1855213577">
-      <available>true</available>
-      <priceuah>1870</priceuah>
-    </item>
-    <item id="1855213578">
-      <available>true</available>
-      <priceuah>1282</priceuah>
-    </item>
-    <item id="1855213579">
-      <available>true</available>
-      <priceuah>1335</priceuah>
-    </item>
-    <item id="1855213580">
-      <available>true</available>
-      <priceuah>2186</priceuah>
-    </item>
-    <item id="1855213581">
-      <available>false</available>
-      <priceuah>1157</priceuah>
-    </item>
-    <item id="1855213582">
-      <available>false</available>
-      <priceuah>2731</priceuah>
-    </item>
-    <item id="1855213583">
-      <available>false</available>
-      <priceuah>2996</priceuah>
-    </item>
-    <item id="1855213585">
-      <available>false</available>
-      <priceuah>1830</priceuah>
-    </item>
-    <item id="1855213586">
-      <available>true</available>
-      <priceuah>2572</priceuah>
-    </item>
-    <item id="1855213587">
-      <available>true</available>
-      <priceuah>2666</priceuah>
-    </item>
-    <item id="1855213588">
-      <available>false</available>
-      <priceuah>2638</priceuah>
-    </item>
-    <item id="1855213589">
-      <available>true</available>
-      <priceuah>914</priceuah>
-    </item>
-    <item id="1855213590">
-      <available>true</available>
-      <priceuah>3230</priceuah>
-    </item>
-    <item id="1855213591">
-      <available>true</available>
-      <priceuah>3390</priceuah>
-    </item>
-    <item id="1855213592">
-      <available>true</available>
-      <priceuah>3284</priceuah>
-    </item>
-    <item id="1855213593">
-      <available>true</available>
-      <priceuah>3123</priceuah>
-    </item>
-    <item id="1855213594">
-      <available>true</available>
-      <priceuah>845</priceuah>
-    </item>
-    <item id="1855213595">
-      <available>true</available>
-      <priceuah>2511</priceuah>
-    </item>
-    <item id="1855213596">
-      <available>true</available>
-      <priceuah>3494</priceuah>
-    </item>
-    <item id="1855213597">
-      <available>true</available>
-      <priceuah>2437</priceuah>
-    </item>
-    <item id="1855213598">
-      <available>true</available>
-      <priceuah>3291</priceuah>
-    </item>
-    <item id="1855213599">
-      <available>false</available>
-      <priceuah>793</priceuah>
-    </item>
-    <item id="1855213600">
-      <available>true</available>
-      <priceuah>3040</priceuah>
-    </item>
-    <item id="1855213601">
-      <available>false</available>
-      <priceuah>3391</priceuah>
-    </item>
-    <item id="1855213602">
-      <available>true</available>
-      <priceuah>4815</priceuah>
-    </item>
-    <item id="1855213603">
-      <available>true</available>
-      <priceuah>4303</priceuah>
-    </item>
-    <item id="1855213604">
-      <available>false</available>
-      <priceuah>3106</priceuah>
-    </item>
-    <item id="1855213605">
-      <available>false</available>
-      <priceuah>906</priceuah>
-    </item>
-    <item id="1855213606">
-      <available>true</available>
-      <priceuah>2313</priceuah>
-    </item>
-    <item id="1855213607">
-      <available>false</available>
-      <priceuah>1356</priceuah>
-    </item>
-    <item id="1855213608">
-      <available>false</available>
-      <priceuah>3060</priceuah>
-    </item>
-    <item id="1855213609">
-      <available>false</available>
-      <priceuah>3163</priceuah>
-    </item>
-    <item id="1855213610">
-      <available>false</available>
-      <priceuah>7783</priceuah>
-    </item>
-    <item id="1855213611">
-      <available>true</available>
-      <priceuah>1203</priceuah>
-    </item>
-    <item id="1855213612">
-      <available>false</available>
-      <priceuah>3676</priceuah>
-    </item>
-    <item id="1855213613">
-      <available>false</available>
-      <priceuah>4190</priceuah>
-    </item>
-    <item id="1855213614">
-      <available>true</available>
-      <priceuah>1777</priceuah>
-    </item>
-    <item id="1855213615">
-      <available>false</available>
-      <priceuah>1132</priceuah>
-    </item>
-    <item id="1855213616">
-      <available>true</available>
-      <priceuah>5293</priceuah>
-    </item>
-    <item id="1855213617">
-      <available>true</available>
-      <priceuah>1098</priceuah>
-    </item>
-    <item id="1855213618">
-      <available>true</available>
-      <priceuah>1203</priceuah>
-    </item>
-    <item id="1855213619">
-      <available>false</available>
-      <priceuah>1765</priceuah>
-    </item>
-    <item id="1855213621">
-      <available>false</available>
-      <priceuah>6925</priceuah>
-    </item>
-    <item id="1855213622">
-      <available>false</available>
-      <priceuah>1883</priceuah>
-    </item>
-    <item id="1855213623">
-      <available>true</available>
-      <priceuah>3070</priceuah>
-    </item>
-    <item id="1855213624">
-      <available>false</available>
-      <priceuah>3230</priceuah>
-    </item>
-    <item id="1855213625">
-      <available>true</available>
-      <priceuah>3817</priceuah>
-    </item>
-    <item id="1855213626">
-      <available>true</available>
-      <priceuah>4084</priceuah>
-    </item>
-    <item id="1855213627">
-      <available>true</available>
-      <priceuah>6683</priceuah>
-    </item>
-    <item id="1855213628">
-      <available>false</available>
-      <priceuah>2480</priceuah>
-    </item>
-    <item id="1855213629">
-      <available>false</available>
-      <priceuah>801</priceuah>
-    </item>
-    <item id="1855213630">
-      <available>false</available>
-      <priceuah>4615</priceuah>
-    </item>
-    <item id="1855213633">
-      <available>false</available>
-      <priceuah>1890</priceuah>
-    </item>
-    <item id="1855213634">
-      <available>false</available>
-      <priceuah>1883</priceuah>
-    </item>
-    <item id="1855213635">
-      <available>true</available>
-      <priceuah>1229</priceuah>
-    </item>
-    <item id="1855213636">
-      <available>false</available>
-      <priceuah>5347</priceuah>
-    </item>
-    <item id="1855213637">
-      <available>true</available>
-      <priceuah>1185</priceuah>
-    </item>
-    <item id="1855213638">
-      <available>false</available>
-      <priceuah>814</priceuah>
-    </item>
-    <item id="1855213639">
-      <available>false</available>
-      <priceuah>3102</priceuah>
-    </item>
-    <item id="1855213640">
-      <available>false</available>
-      <priceuah>867</priceuah>
-    </item>
-    <item id="1855213641">
-      <available>false</available>
-      <priceuah>2042</priceuah>
-    </item>
-    <item id="1855213642">
-      <available>true</available>
-      <priceuah>3592</priceuah>
-    </item>
-    <item id="1855213643">
-      <available>true</available>
-      <priceuah>1335</priceuah>
-    </item>
-    <item id="1855213644">
-      <available>false</available>
-      <priceuah>3265</priceuah>
-    </item>
-    <item id="1855213648">
-      <available>true</available>
-      <priceuah>2794</priceuah>
-    </item>
-    <item id="1855213649">
-      <available>false</available>
-      <priceuah>3314</priceuah>
-    </item>
-    <item id="1855213650">
-      <available>false</available>
-      <priceuah>1238</priceuah>
-    </item>
-    <item id="1855213651">
-      <available>false</available>
-      <priceuah>1830</priceuah>
-    </item>
-    <item id="1855213652">
-      <available>true</available>
-      <priceuah>1936</priceuah>
-    </item>
-    <item id="1855213653">
-      <available>true</available>
-      <priceuah>1777</priceuah>
-    </item>
-    <item id="1855213654">
-      <available>false</available>
-      <priceuah>3059</priceuah>
-    </item>
-    <item id="1855213655">
-      <available>true</available>
-      <priceuah>2304</priceuah>
-    </item>
-    <item id="1855213656">
-      <available>false</available>
-      <priceuah>1839</priceuah>
-    </item>
-    <item id="1855213658">
-      <available>false</available>
-      <priceuah>9440</priceuah>
-    </item>
-    <item id="1855213659">
-      <available>false</available>
-      <priceuah>3598</priceuah>
-    </item>
-    <item id="1855213660">
-      <available>true</available>
-      <priceuah>1000</priceuah>
-    </item>
-    <item id="1855213661">
-      <available>false</available>
-      <priceuah>5399</priceuah>
-    </item>
-    <item id="1855213662">
-      <available>true</available>
-      <priceuah>2493</priceuah>
-    </item>
-    <item id="1855213663">
-      <available>true</available>
-      <priceuah>1830</priceuah>
-    </item>
-    <item id="1855213664">
-      <available>true</available>
-      <priceuah>3619</priceuah>
-    </item>
-    <item id="1855213665">
-      <available>false</available>
-      <priceuah>6936</priceuah>
-    </item>
-    <item id="1855213667">
-      <available>false</available>
-      <priceuah>1870</priceuah>
-    </item>
-    <item id="1855213668">
-      <available>false</available>
-      <priceuah>2186</priceuah>
-    </item>
-    <item id="1855213669">
-      <available>false</available>
-      <priceuah>867</priceuah>
-    </item>
-    <item id="1855213671">
-      <available>false</available>
-      <priceuah>12430</priceuah>
-    </item>
-    <item id="1855213672">
-      <available>true</available>
-      <priceuah>2344</priceuah>
-    </item>
-    <item id="1855213673">
-      <available>true</available>
-      <priceuah>2449</priceuah>
-    </item>
-    <item id="1855213674">
-      <available>true</available>
-      <priceuah>2171</priceuah>
-    </item>
-    <item id="1855213675">
-      <available>false</available>
-      <priceuah>3163</priceuah>
-    </item>
-    <item id="1855213676">
-      <available>false</available>
-      <priceuah>3831</priceuah>
-    </item>
-    <item id="1855213677">
-      <available>false</available>
-      <priceuah>1185</priceuah>
-    </item>
-    <item id="1855213678">
-      <available>true</available>
-      <priceuah>2625</priceuah>
-    </item>
-    <item id="1855213679">
-      <available>true</available>
-      <priceuah>2731</priceuah>
-    </item>
-    <item id="1855213682">
-      <available>true</available>
-      <priceuah>4602</priceuah>
-    </item>
-    <item id="1855213683">
-      <available>false</available>
-      <priceuah>4056</priceuah>
-    </item>
-    <item id="1855213684">
-      <available>false</available>
-      <priceuah>3804</priceuah>
-    </item>
-    <item id="1855213685">
-      <available>false</available>
-      <priceuah>2660</priceuah>
-    </item>
-    <item id="1855213686">
-      <available>true</available>
-      <priceuah>3334</priceuah>
-    </item>
-    <item id="1855213687">
-      <available>true</available>
-      <priceuah>3804</priceuah>
-    </item>
-    <item id="1855213688">
-      <available>false</available>
-      <priceuah>604</priceuah>
-    </item>
-    <item id="1855213689">
-      <available>false</available>
-      <priceuah>657</priceuah>
-    </item>
-    <item id="1855213691">
-      <available>false</available>
-      <priceuah>2253</priceuah>
-    </item>
-    <item id="1855213692">
-      <available>false</available>
-      <priceuah>1410</priceuah>
-    </item>
-    <item id="1855213693">
-      <available>false</available>
-      <priceuah>1298</priceuah>
-    </item>
-    <item id="1855213695">
-      <available>false</available>
-      <priceuah>2607</priceuah>
-    </item>
-    <item id="1855213696">
-      <available>true</available>
-      <priceuah>2090</priceuah>
-    </item>
-    <item id="1855213697">
-      <available>false</available>
-      <priceuah>2712</priceuah>
-    </item>
-    <item id="1889913282">
-      <available>false</available>
-      <priceuah>11544</priceuah>
-    </item>
-    <item id="1890285569">
-      <available>false</available>
-      <priceuah>11223</priceuah>
-    </item>
-    <item id="1890311188">
-      <available>false</available>
-      <priceuah>11644</priceuah>
-    </item>
-    <item id="1892745550">
-      <available>true</available>
-      <priceuah>2997</priceuah>
-    </item>
-    <item id="1892751463">
-      <available>false</available>
-      <priceuah>3278</priceuah>
-    </item>
-    <item id="1892755970">
-      <available>false</available>
-      <priceuah>3335</priceuah>
-    </item>
-    <item id="1892761513">
-      <available>true</available>
-      <priceuah>3379</priceuah>
-    </item>
-    <item id="1892762639">
-      <available>false</available>
-      <priceuah>3644</priceuah>
-    </item>
-    <item id="1892763076">
-      <available>false</available>
-      <priceuah>3698</priceuah>
-    </item>
-    <item id="1900473926">
-      <available>false</available>
-      <priceuah>2784</priceuah>
-    </item>
-    <item id="1900473927">
-      <available>false</available>
-      <priceuah>3335</priceuah>
-    </item>
-    <item id="1936344884">
-      <available>false</available>
-      <priceuah>7850</priceuah>
-    </item>
-    <item id="1936355555">
-      <available>false</available>
-      <priceuah>7850</priceuah>
-    </item>
-    <item id="1936357774">
-      <available>false</available>
-      <priceuah>845</priceuah>
-    </item>
-    <item id="1936396206">
-      <available>true</available>
-      <priceuah>584</priceuah>
-    </item>
-    <item id="1936401582">
-      <available>false</available>
-      <priceuah>444</priceuah>
-    </item>
-    <item id="1936413138">
-      <available>false</available>
-      <priceuah>958</priceuah>
-    </item>
-    <item id="1936413312">
-      <available>true</available>
-      <priceuah>744</priceuah>
-    </item>
-    <item id="1936414574">
-      <available>false</available>
-      <priceuah>562</priceuah>
-    </item>
-    <item id="1936415100">
-      <available>false</available>
-      <priceuah>3570</priceuah>
-    </item>
-    <item id="1936423062">
-      <available>false</available>
-      <priceuah>3950</priceuah>
-    </item>
-    <item id="1936684218">
-      <available>false</available>
-      <priceuah>515</priceuah>
-    </item>
-    <item id="1936687400">
-      <available>false</available>
-      <priceuah>631</priceuah>
-    </item>
-    <item id="1936690144">
-      <available>false</available>
-      <priceuah>914</priceuah>
-    </item>
-    <item id="1936696802">
-      <available>false</available>
-      <priceuah>1029</priceuah>
-    </item>
-    <item id="1936697133">
-      <available>false</available>
-      <priceuah>914</priceuah>
-    </item>
-    <item id="1936701161">
-      <available>false</available>
-      <priceuah>1029</priceuah>
-    </item>
-    <item id="1936706458">
-      <available>false</available>
-      <priceuah>2997</priceuah>
-    </item>
-    <item id="1936716420">
-      <available>false</available>
-      <priceuah>3379</priceuah>
-    </item>
-    <item id="1936716784">
-      <available>false</available>
-      <priceuah>3450</priceuah>
-    </item>
-    <item id="1936728447">
-      <available>false</available>
-      <priceuah>3804</priceuah>
-    </item>
-    <item id="1978725829">
-      <available>false</available>
-      <priceuah>1430</priceuah>
-    </item>
-    <item id="1978749826">
-      <available>false</available>
-      <priceuah>1805</priceuah>
-    </item>
-    <item id="1978753911">
-      <available>false</available>
-      <priceuah>2760</priceuah>
-    </item>
-    <item id="1978771197">
-      <available>false</available>
-      <priceuah>3080</priceuah>
-    </item>
-    <item id="1978781339">
-      <available>true</available>
-      <priceuah>1010</priceuah>
-    </item>
-    <item id="1978788604">
-      <available>true</available>
-      <priceuah>1124</priceuah>
-    </item>
-    <item id="1978789822">
-      <available>true</available>
-      <priceuah>1168</priceuah>
-    </item>
-    <item id="1978793437">
-      <available>true</available>
-      <priceuah>1282</priceuah>
-    </item>
-    <item id="1978798058">
-      <available>false</available>
-      <priceuah>2359</priceuah>
-    </item>
-    <item id="1978831767">
-      <available>false</available>
-      <priceuah>2740</priceuah>
-    </item>
-    <item id="1978837967">
-      <available>false</available>
-      <priceuah>3316</priceuah>
-    </item>
-    <item id="1978843660">
-      <available>false</available>
-      <priceuah>3698</priceuah>
-    </item>
-    <item id="1978844141">
-      <available>false</available>
-      <priceuah>4592</priceuah>
-    </item>
-    <item id="1978848603">
-      <available>false</available>
-      <priceuah>4974</priceuah>
-    </item>
-    <item id="1978852050">
-      <available>false</available>
-      <priceuah>6521</priceuah>
-    </item>
-    <item id="1978858195">
-      <available>false</available>
-      <priceuah>6925</priceuah>
-    </item>
-    <item id="1978858559">
-      <available>true</available>
-      <priceuah>4025</priceuah>
-    </item>
-    <item id="1978861575">
-      <available>true</available>
-      <priceuah>4321</priceuah>
-    </item>
-    <item id="2012003414">
-      <available>false</available>
-      <priceuah>16616</priceuah>
-    </item>
-    <item id="2012014253">
-      <available>false</available>
-      <priceuah>2678</priceuah>
-    </item>
-    <item id="2012063735">
-      <available>false</available>
-      <priceuah>3059</priceuah>
-    </item>
-    <item id="2012068016">
-      <available>false</available>
-      <priceuah>3220</priceuah>
-    </item>
-    <item id="2012085816">
-      <available>false</available>
-      <priceuah>3494</priceuah>
-    </item>
-    <item id="2012087551">
-      <available>true</available>
-      <priceuah>3278</priceuah>
-    </item>
-    <item id="2012092974">
-      <available>true</available>
-      <priceuah>3546</priceuah>
-    </item>
-    <item id="2012095429">
-      <available>false</available>
-      <priceuah>2356</priceuah>
-    </item>
-    <item id="2012101055">
-      <available>false</available>
-      <priceuah>6480</priceuah>
-    </item>
-    <item id="2013023860">
-      <available>false</available>
-      <priceuah>4167</priceuah>
-    </item>
-    <item id="2013046408">
-      <available>false</available>
-      <priceuah>4548</priceuah>
-    </item>
-    <item id="2014021924">
-      <available>false</available>
-      <priceuah>11930</priceuah>
-    </item>
-    <item id="2014023250">
-      <available>false</available>
-      <priceuah>17002</priceuah>
-    </item>
-    <item id="2014128821">
-      <available>false</available>
-      <priceuah>2199</priceuah>
-    </item>
-    <item id="2014176411">
-      <available>false</available>
-      <priceuah>3263</priceuah>
-    </item>
-    <item id="2021914875">
-      <available>true</available>
-      <priceuah>488</priceuah>
-    </item>
-    <item id="2021948413">
-      <available>true</available>
-      <priceuah>3450</priceuah>
-    </item>
-    <item id="2021977310">
-      <available>true</available>
-      <priceuah>3765</priceuah>
-    </item>
-    <item id="2021997767">
-      <available>false</available>
-      <priceuah>5375</priceuah>
-    </item>
-    <item id="2022009481">
-      <available>false</available>
-      <priceuah>5784</priceuah>
-    </item>
-    <item id="2066403251">
-      <available>false</available>
-      <priceuah>1733</priceuah>
-    </item>
-    <item id="2066403940">
-      <available>false</available>
-      <priceuah>2117</priceuah>
-    </item>
-    <item id="2066405256">
-      <available>false</available>
-      <priceuah>1081</priceuah>
-    </item>
-    <item id="2066411490">
-      <available>false</available>
-      <priceuah>1197</priceuah>
-    </item>
-    <item id="2067377734">
-      <available>false</available>
-      <priceuah>2997</priceuah>
-    </item>
-    <item id="2067493325">
-      <available>false</available>
-      <priceuah>3379</priceuah>
-    </item>
-    <item id="2067512283">
-      <available>false</available>
-      <priceuah>3369</priceuah>
-    </item>
-    <item id="2067521473">
-      <available>false</available>
-      <priceuah>3751</priceuah>
-    </item>
-    <item id="2067521759">
-      <available>false</available>
-      <priceuah>2997</priceuah>
-    </item>
-    <item id="2067529701">
-      <available>false</available>
-      <priceuah>3379</priceuah>
-    </item>
-    <item id="2161455480">
-      <available>false</available>
-      <priceuah>5550</priceuah>
-    </item>
-    <item id="2161462709">
-      <available>false</available>
-      <priceuah>6787</priceuah>
-    </item>
-    <item id="2161484458">
-      <available>false</available>
-      <priceuah>5931</priceuah>
-    </item>
-    <item id="2161485115">
-      <available>false</available>
-      <priceuah>7191</priceuah>
-    </item>
-    <item id="2161736448">
-      <available>false</available>
-      <priceuah>6787</priceuah>
-    </item>
-    <item id="2163937971">
-      <available>false</available>
-      <priceuah>7191</priceuah>
-    </item>
-    <item id="2164273515">
-      <available>true</available>
-      <priceuah>1808</priceuah>
-    </item>
-    <item id="2164311011">
-      <available>true</available>
-      <priceuah>1914</priceuah>
-    </item>
-    <item id="2164361679">
-      <available>true</available>
-      <priceuah>2186</priceuah>
-    </item>
-    <item id="2164373952">
-      <available>true</available>
-      <priceuah>2291</priceuah>
-    </item>
-    <item id="2167117761">
-      <available>false</available>
-      <priceuah>3411</priceuah>
-    </item>
-    <item id="2167118155">
-      <available>false</available>
-      <priceuah>3791</priceuah>
-    </item>
-    <item id="2167148088">
-      <available>false</available>
-      <priceuah>3794</priceuah>
-    </item>
-    <item id="2167152345">
-      <available>false</available>
-      <priceuah>4186</priceuah>
-    </item>
-    <item id="2169511909">
-      <available>true</available>
-      <priceuah>2457</priceuah>
-    </item>
-    <item id="2169523275">
-      <available>true</available>
-      <priceuah>2837</priceuah>
-    </item>
-    <item id="2169536433">
-      <available>false</available>
-      <priceuah>2645</priceuah>
-    </item>
-    <item id="2169553503">
-      <available>false</available>
-      <priceuah>2977</priceuah>
-    </item>
-    <item id="2176115150">
-      <available>false</available>
-      <priceuah>1635</priceuah>
-    </item>
-    <item id="2176276102">
-      <available>false</available>
-      <priceuah>2034</priceuah>
-    </item>
-    <item id="2176292375">
-      <available>false</available>
-      <priceuah>2818</priceuah>
-    </item>
-    <item id="2176333037">
-      <available>false</available>
-      <priceuah>3265</priceuah>
-    </item>
-    <item id="2176334424">
-      <available>false</available>
-      <priceuah>4911</priceuah>
-    </item>
-    <item id="2176339431">
-      <available>false</available>
-      <priceuah>5293</priceuah>
-    </item>
-    <item id="2345519506">
-      <available>false</available>
-      <priceuah>2327</priceuah>
-    </item>
-    <item id="2345541672">
-      <available>false</available>
-      <priceuah>4888</priceuah>
-    </item>
-    <item id="2345744728">
-      <available>false</available>
-      <priceuah>4267</priceuah>
-    </item>
-    <item id="2345749210">
-      <available>true</available>
-      <priceuah>2274</priceuah>
-    </item>
-    <item id="2345758011">
-      <available>false</available>
-      <priceuah>1933</priceuah>
-    </item>
-    <item id="2345795450">
-      <available>false</available>
-      <priceuah>3422</priceuah>
-    </item>
-    <item id="2345804955">
-      <available>false</available>
-      <priceuah>3157</priceuah>
-    </item>
-    <item id="2354716951">
-      <available>false</available>
-      <priceuah>10785</priceuah>
-    </item>
-    <item id="2363109305">
-      <available>false</available>
-      <priceuah>1545</priceuah>
-    </item>
-    <item id="2363177409">
-      <available>false</available>
-      <priceuah>858</priceuah>
-    </item>
-    <item id="2363197947">
-      <available>true</available>
-      <priceuah>1662</priceuah>
-    </item>
-    <item id="2363207864">
-      <available>true</available>
-      <priceuah>1662</priceuah>
-    </item>
-    <item id="2363215639">
-      <available>true</available>
-      <priceuah>2669</priceuah>
-    </item>
-    <item id="2363223275">
-      <available>true</available>
-      <priceuah>2351</priceuah>
-    </item>
-    <item id="2363234941">
-      <available>true</available>
-      <priceuah>1524</priceuah>
-    </item>
-    <item id="2363258805">
-      <available>false</available>
-      <priceuah>2139</priceuah>
-    </item>
-    <item id="2363283893">
-      <available>false</available>
-      <priceuah>3570</priceuah>
-    </item>
-    <item id="2363302022">
-      <available>false</available>
-      <priceuah>2314</priceuah>
-    </item>
-    <item id="2363310709">
-      <available>true</available>
-      <priceuah>5060</priceuah>
-    </item>
-    <item id="2363315185">
-      <available>true</available>
-      <priceuah>1450</priceuah>
-    </item>
-    <item id="2363613108">
-      <available>false</available>
-      <priceuah>2891</priceuah>
-    </item>
-    <item id="2363625238">
-      <available>false</available>
-      <priceuah>2036</priceuah>
-    </item>
-    <item id="2437475116">
-      <available>false</available>
-      <priceuah>243</priceuah>
-    </item>
-    <item id="2437484308">
-      <available>true</available>
-      <priceuah>941</priceuah>
-    </item>
-    <item id="2437494213">
-      <available>true</available>
-      <priceuah>1450</priceuah>
-    </item>
-    <item id="2437502094">
-      <available>false</available>
-      <priceuah>3153</priceuah>
-    </item>
-    <item id="2438661979">
-      <available>true</available>
-      <priceuah>1397</priceuah>
-    </item>
-    <item id="2438671160">
-      <available>false</available>
-      <priceuah>2784</priceuah>
-    </item>
-    <item id="2438697232">
-      <available>false</available>
-      <priceuah>3263</priceuah>
-    </item>
-    <item id="2467537341">
-      <available>false</available>
-      <priceuah>1073</priceuah>
-    </item>
-    <item id="2467566163">
-      <available>false</available>
-      <priceuah>5390</priceuah>
-    </item>
-    <item id="2550998687">
-      <available>false</available>
-      <priceuah>1455</priceuah>
-    </item>
-    <item id="2551008308">
-      <available>false</available>
-      <priceuah>1827</priceuah>
-    </item>
-    <item id="2551014348">
-      <available>false</available>
-      <priceuah>1073</priceuah>
-    </item>
-    <item id="2551018126">
-      <available>false</available>
-      <priceuah>3688</priceuah>
-    </item>
-    <item id="2570350891">
-      <available>false</available>
-      <priceuah>2124</priceuah>
-    </item>
-    <item id="2570376342">
-      <available>false</available>
-      <priceuah>1756</priceuah>
-    </item>
-    <item id="2570397403">
-      <available>true</available>
-      <priceuah>646</priceuah>
-    </item>
-    <item id="2570398793">
-      <available>false</available>
-      <priceuah>1766</priceuah>
-    </item>
-    <item id="2570402053">
-      <available>false</available>
-      <priceuah>4336</priceuah>
-    </item>
-    <item id="2570404463">
-      <available>false</available>
-      <priceuah>2948</priceuah>
-    </item>
-    <item id="2570407361">
-      <available>true</available>
-      <priceuah>6900</priceuah>
-    </item>
-    <item id="2570980188">
-      <available>false</available>
-      <priceuah>1614</priceuah>
-    </item>
-    <item id="2760454954">
-      <available>false</available>
-      <priceuah>5405</priceuah>
-    </item>
-    <item id="2760468903">
-      <available>false</available>
-      <priceuah>5535</priceuah>
-    </item>
-    <item id="2760487741">
-      <available>false</available>
-      <priceuah>4539</priceuah>
-    </item>
-    <item id="2760489858">
-      <available>false</available>
-      <priceuah>4313</priceuah>
-    </item>
-    <item id="2788387997">
-      <available>false</available>
-      <priceuah>3623</priceuah>
-    </item>
-    <item id="2788407118">
-      <available>false</available>
-      <priceuah>3909</priceuah>
-    </item>
-    <item id="2788433286">
-      <available>true</available>
-      <priceuah>10925</priceuah>
-    </item>
-    <item id="2788434734">
-      <available>true</available>
-      <priceuah>10925</priceuah>
-    </item>
-    <item id="2788879901">
-      <available>true</available>
-      <priceuah>5060</priceuah>
-    </item>
-    <item id="2789109957">
-      <available>true</available>
-      <priceuah>5221</priceuah>
-    </item>
-    <item id="2789133306">
-      <available>true</available>
-      <priceuah>3738</priceuah>
-    </item>
-    <item id="2791242877">
-      <available>false</available>
-      <priceuah>1561</priceuah>
-    </item>
-    <item id="2791307558">
-      <available>false</available>
-      <priceuah>1508</priceuah>
-    </item>
-    <item id="2794253320">
-      <available>false</available>
-      <priceuah>2093</priceuah>
-    </item>
-    <item id="2794257134">
-      <available>false</available>
-      <priceuah>2625</priceuah>
-    </item>
-    <item id="2794266619">
-      <available>false</available>
-      <priceuah>2465</priceuah>
-    </item>
-    <item id="2794269636">
-      <available>false</available>
-      <priceuah>3050</priceuah>
-    </item>
-    <item id="2794351061">
-      <available>false</available>
-      <priceuah>1402</priceuah>
-    </item>
-    <item id="2794351859">
-      <available>false</available>
-      <priceuah>1827</priceuah>
-    </item>
-    <item id="2794352809">
-      <available>false</available>
-      <priceuah>1827</priceuah>
-    </item>
-    <item id="2794353764">
-      <available>false</available>
-      <priceuah>2465</priceuah>
-    </item>
-    <item id="2794371963">
-      <available>false</available>
-      <priceuah>1783</priceuah>
-    </item>
-    <item id="2794371964">
-      <available>false</available>
-      <priceuah>2209</priceuah>
-    </item>
-    <item id="2794371965">
-      <available>false</available>
-      <priceuah>2209</priceuah>
-    </item>
-    <item id="2794371966">
-      <available>false</available>
-      <priceuah>2847</priceuah>
-    </item>
-    <item id="2794376492">
-      <available>false</available>
-      <priceuah>1943</priceuah>
-    </item>
-    <item id="2794376493">
-      <available>false</available>
-      <priceuah>1890</priceuah>
-    </item>
-    <item id="2794376494">
-      <available>false</available>
-      <priceuah>2474</priceuah>
-    </item>
-    <item id="2794376495">
-      <available>false</available>
-      <priceuah>3006</priceuah>
-    </item>
-    <item id="2794376496">
-      <available>false</available>
-      <priceuah>2847</priceuah>
-    </item>
-    <item id="2794376497">
-      <available>false</available>
-      <priceuah>3432</priceuah>
-    </item>
-    <item id="2795060741">
-      <available>false</available>
-      <priceuah>1402</priceuah>
-    </item>
-    <item id="2795072161">
-      <available>false</available>
-      <priceuah>1827</priceuah>
-    </item>
-    <item id="2795077999">
-      <available>true</available>
-      <priceuah>2731</priceuah>
-    </item>
-    <item id="2795080700">
-      <available>false</available>
-      <priceuah>3508</priceuah>
-    </item>
-    <item id="2795083519">
-      <available>false</available>
-      <priceuah>1194</priceuah>
-    </item>
-    <item id="2795085081">
-      <available>false</available>
-      <priceuah>1580</priceuah>
-    </item>
-    <item id="2795085348">
-      <available>true</available>
-      <priceuah>1580</priceuah>
-    </item>
-    <item id="2795086154">
-      <available>false</available>
-      <priceuah>3738</priceuah>
-    </item>
-    <item id="2795089647">
-      <available>false</available>
-      <priceuah>4773</priceuah>
-    </item>
-    <item id="2795094072">
-      <available>true</available>
-      <priceuah>6498</priceuah>
-    </item>
-    <item id="2795100263">
-      <available>true</available>
-      <priceuah>8338</priceuah>
-    </item>
-    <item id="2795141652">
-      <available>false</available>
-      <priceuah>1783</priceuah>
-    </item>
-    <item id="2795141653">
-      <available>false</available>
-      <priceuah>2209</priceuah>
-    </item>
-    <item id="2795141654">
-      <available>true</available>
-      <priceuah>3113</priceuah>
-    </item>
-    <item id="2795141655">
-      <available>false</available>
-      <priceuah>3857</priceuah>
-    </item>
-    <item id="2795141656">
-      <available>false</available>
-      <priceuah>1311</priceuah>
-    </item>
-    <item id="2795141657">
-      <available>false</available>
-      <priceuah>1966</priceuah>
-    </item>
-    <item id="2795141658">
-      <available>true</available>
-      <priceuah>1966</priceuah>
-    </item>
-    <item id="2795141659">
-      <available>false</available>
-      <priceuah>4070</priceuah>
-    </item>
-    <item id="2795141660">
-      <available>false</available>
-      <priceuah>5027</priceuah>
-    </item>
-    <item id="2795141661">
-      <available>true</available>
-      <priceuah>6819</priceuah>
-    </item>
-    <item id="2795141662">
-      <available>true</available>
-      <priceuah>8521</priceuah>
-    </item>
-    <item id="2817933520">
-      <available>false</available>
-      <priceuah>1158</priceuah>
-    </item>
-    <item id="2817933572">
-      <available>false</available>
-      <priceuah>2011</priceuah>
-    </item>
-    <item id="2817973259">
-      <available>false</available>
-      <priceuah>1636</priceuah>
-    </item>
-    <item id="2817974913">
-      <available>true</available>
-      <priceuah>2533</priceuah>
-    </item>
-    <item id="2817974918">
-      <available>true</available>
-      <priceuah>2158</priceuah>
-    </item>
-    <item id="2818593039">
-      <available>true</available>
-      <priceuah>593</priceuah>
-    </item>
-    <item id="2825349469">
-      <available>false</available>
-      <priceuah>2245</priceuah>
-    </item>
-    <item id="2825349720">
-      <available>false</available>
-      <priceuah>2625</priceuah>
-    </item>
-    <item id="2825360932">
-      <available>false</available>
-      <priceuah>2616</priceuah>
-    </item>
-    <item id="2825361007">
-      <available>false</available>
-      <priceuah>2996</priceuah>
-    </item>
-    <item id="2825366820">
-      <available>false</available>
-      <priceuah>3570</priceuah>
-    </item>
-    <item id="2825366824">
-      <available>false</available>
-      <priceuah>3950</priceuah>
-    </item>
-    <item id="2825370875">
-      <available>true</available>
-      <priceuah>3623</priceuah>
-    </item>
-    <item id="2825370881">
-      <available>true</available>
-      <priceuah>3950</priceuah>
-    </item>
-    <item id="2825373690">
-      <available>true</available>
-      <priceuah>5116</priceuah>
-    </item>
-    <item id="2825373981">
-      <available>true</available>
-      <priceuah>4888</priceuah>
-    </item>
-    <item id="2825401316">
-      <available>true</available>
-      <priceuah>3623</priceuah>
-    </item>
-    <item id="2825402874">
-      <available>true</available>
-      <priceuah>3950</priceuah>
-    </item>
-    <item id="2825410556">
-      <available>false</available>
-      <priceuah>3780</priceuah>
-    </item>
-    <item id="2825410558">
-      <available>false</available>
-      <priceuah>4088</priceuah>
-    </item>
-    <item id="2825412260">
-      <available>false</available>
-      <priceuah>3565</priceuah>
-    </item>
-    <item id="2825412262">
-      <available>false</available>
-      <priceuah>3687</priceuah>
-    </item>
-    <item id="2825412968">
-      <available>false</available>
-      <priceuah>4313</priceuah>
-    </item>
-    <item id="2825412985">
-      <available>false</available>
-      <priceuah>4338</priceuah>
-    </item>
-    <item id="2825417898">
-      <available>true</available>
-      <priceuah>7763</priceuah>
-    </item>
-    <item id="2825417905">
-      <available>true</available>
-      <priceuah>7763</priceuah>
-    </item>
-    <item id="2830888569">
-      <available>true</available>
-      <priceuah>1715</priceuah>
-    </item>
-    <item id="2830888588">
-      <available>true</available>
-      <priceuah>2095</priceuah>
-    </item>
-    <item id="2830892489">
-      <available>true</available>
-      <priceuah>3261</priceuah>
-    </item>
-    <item id="2830892491">
-      <available>true</available>
-      <priceuah>2881</priceuah>
-    </item>
-    <item id="2830901275">
-      <available>false</available>
-      <priceuah>4342</priceuah>
-    </item>
-    <item id="2830903362">
-      <available>false</available>
-      <priceuah>4724</priceuah>
-    </item>
-    <item id="2830908734">
-      <available>false</available>
-      <priceuah>5792</priceuah>
-    </item>
-    <item id="2830912188">
-      <available>false</available>
-      <priceuah>5409</priceuah>
-    </item>
-    <item id="2830919298">
-      <available>true</available>
-      <priceuah>3278</priceuah>
-    </item>
-    <item id="2830925903">
-      <available>true</available>
-      <priceuah>3657</priceuah>
-    </item>
-    <item id="2931597204">
-      <available>true</available>
-      <priceuah>3565</priceuah>
-    </item>
-    <item id="3268404982">
-      <available>true</available>
-      <priceuah>7188</priceuah>
-    </item>
-    <item id="3284651498">
-      <available>true</available>
-      <priceuah>3857</priceuah>
-    </item>
-    <item id="3284651499">
-      <available>false</available>
-      <priceuah>2502</priceuah>
-    </item>
-    <item id="3284651500">
-      <available>false</available>
-      <priceuah>2133</priceuah>
-    </item>
-    <item id="3284651501">
-      <available>false</available>
-      <priceuah>1836</priceuah>
-    </item>
-    <item id="3284651502">
-      <available>false</available>
-      <priceuah>2209</priceuah>
-    </item>
-    <item id="3284651503">
-      <available>false</available>
-      <priceuah>1189</priceuah>
-    </item>
-    <item id="3284651504">
-      <available>false</available>
-      <priceuah>3538</priceuah>
-    </item>
-    <item id="3284651505">
-      <available>false</available>
-      <priceuah>5772</priceuah>
-    </item>
-    <item id="3284651506">
-      <available>true</available>
-      <priceuah>7457</priceuah>
-    </item>
-    <item id="3284651507">
-      <available>false</available>
-      <priceuah>8255</priceuah>
-    </item>
-    <item id="3284651508">
-      <available>false</available>
-      <priceuah>1271</priceuah>
-    </item>
-    <item id="3284651509">
-      <available>true</available>
-      <priceuah>761</priceuah>
-    </item>
-    <item id="3284651510">
-      <available>false</available>
-      <priceuah>1923</priceuah>
-    </item>
-    <item id="3284651511">
-      <available>false</available>
-      <priceuah>973</priceuah>
-    </item>
-    <item id="3284651512">
-      <available>true</available>
-      <priceuah>2042</priceuah>
-    </item>
-    <item id="3284651513">
-      <available>true</available>
-      <priceuah>2042</priceuah>
-    </item>
-    <item id="3284651514">
-      <available>true</available>
-      <priceuah>3049</priceuah>
-    </item>
-    <item id="3284651515">
-      <available>true</available>
-      <priceuah>2731</priceuah>
-    </item>
-    <item id="3284651516">
-      <available>true</available>
-      <priceuah>1923</priceuah>
-    </item>
-    <item id="3284651517">
-      <available>false</available>
-      <priceuah>2519</priceuah>
-    </item>
-    <item id="3284651518">
-      <available>false</available>
-      <priceuah>3950</priceuah>
-    </item>
-    <item id="3284651519">
-      <available>false</available>
-      <priceuah>2697</priceuah>
-    </item>
-    <item id="3284651520">
-      <available>true</available>
-      <priceuah>5311</priceuah>
-    </item>
-    <item id="3284651521">
-      <available>true</available>
-      <priceuah>1830</priceuah>
-    </item>
-    <item id="3284651522">
-      <available>false</available>
-      <priceuah>2135</priceuah>
-    </item>
-    <item id="3284651523">
-      <available>false</available>
-      <priceuah>3317</priceuah>
-    </item>
-    <item id="3284651524">
-      <available>false</available>
-      <priceuah>4704</priceuah>
-    </item>
-    <item id="3284651525">
-      <available>true</available>
-      <priceuah>6950</priceuah>
-    </item>
-    <item id="3284651526">
-      <available>true</available>
-      <priceuah>604</priceuah>
-    </item>
-    <item id="3284722471">
-      <available>false</available>
-      <priceuah>3272</priceuah>
-    </item>
-    <item id="3284739314">
-      <available>true</available>
-      <priceuah>4830</priceuah>
-    </item>
-    <item id="3284739315">
-      <available>true</available>
-      <priceuah>5011</priceuah>
-    </item>
-    <item id="3284739316">
-      <available>false</available>
-      <priceuah>7188</priceuah>
-    </item>
-    <item id="3284739317">
-      <available>false</available>
-      <priceuah>7355</priceuah>
-    </item>
-    <item id="3284739318">
-      <available>false</available>
-      <priceuah>2019</priceuah>
-    </item>
-    <item id="3284739319">
-      <available>false</available>
-      <priceuah>2396</priceuah>
-    </item>
-    <item id="3284739320">
-      <available>false</available>
-      <priceuah>2124</priceuah>
-    </item>
-    <item id="3284739321">
-      <available>false</available>
-      <priceuah>2502</priceuah>
-    </item>
-    <item id="3284739322">
-      <available>true</available>
-      <priceuah>2387</priceuah>
-    </item>
-    <item id="3284739323">
-      <available>true</available>
-      <priceuah>2765</priceuah>
-    </item>
-    <item id="3284739332">
-      <available>false</available>
-      <priceuah>2518</priceuah>
-    </item>
-    <item id="3284739333">
-      <available>false</available>
-      <priceuah>2900</priceuah>
-    </item>
-    <item id="3284739334">
-      <available>false</available>
-      <priceuah>1827</priceuah>
-    </item>
-    <item id="3284739335">
-      <available>false</available>
-      <priceuah>2209</priceuah>
-    </item>
-    <item id="3284739336">
-      <available>false</available>
-      <priceuah>2253</priceuah>
-    </item>
-    <item id="3284739337">
-      <available>false</available>
-      <priceuah>2634</priceuah>
-    </item>
-    <item id="3284739338">
-      <available>false</available>
-      <priceuah>4220</priceuah>
-    </item>
-    <item id="3284739339">
-      <available>false</available>
-      <priceuah>4602</priceuah>
-    </item>
-    <item id="3284739340">
-      <available>false</available>
-      <priceuah>5018</priceuah>
-    </item>
-    <item id="3284739341">
-      <available>false</available>
-      <priceuah>5399</priceuah>
-    </item>
-    <item id="3284739342">
-      <available>false</available>
-      <priceuah>933</priceuah>
-    </item>
-    <item id="3284739343">
-      <available>false</available>
-      <priceuah>1051</priceuah>
-    </item>
-    <item id="3284739345">
-      <available>true</available>
-      <priceuah>4319</priceuah>
-    </item>
-    <item id="3284739346">
-      <available>false</available>
-      <priceuah>1980</priceuah>
-    </item>
-    <item id="3284739347">
-      <available>false</available>
-      <priceuah>2360</priceuah>
-    </item>
-    <item id="3284739348">
-      <available>true</available>
-      <priceuah>3623</priceuah>
-    </item>
-    <item id="3284739349">
-      <available>true</available>
-      <priceuah>3950</priceuah>
-    </item>
-    <item id="3284739350">
-      <available>true</available>
-      <priceuah>1830</priceuah>
-    </item>
-    <item id="3284739351">
-      <available>true</available>
-      <priceuah>2201</priceuah>
-    </item>
-    <item id="3284739352">
-      <available>false</available>
-      <priceuah>4895</priceuah>
-    </item>
-    <item id="3284739353">
-      <available>false</available>
-      <priceuah>5275</priceuah>
-    </item>
-    <item id="3284739354">
-      <available>false</available>
-      <priceuah>2847</priceuah>
-    </item>
-    <item id="3284739355">
-      <available>false</available>
-      <priceuah>3230</priceuah>
-    </item>
-    <item id="3284739356">
-      <available>false</available>
-      <priceuah>3968</priceuah>
-    </item>
-    <item id="3284739357">
-      <available>false</available>
-      <priceuah>4297</priceuah>
-    </item>
-    <item id="3284739358">
-      <available>false</available>
-      <priceuah>4593</priceuah>
-    </item>
-    <item id="3284739359">
-      <available>false</available>
-      <priceuah>4961</priceuah>
-    </item>
-    <item id="3284739360">
-      <available>false</available>
-      <priceuah>6045</priceuah>
-    </item>
-    <item id="3284739361">
-      <available>false</available>
-      <priceuah>6436</priceuah>
-    </item>
-    <item id="3284739362">
-      <available>false</available>
-      <priceuah>2088</priceuah>
-    </item>
-    <item id="3284739363">
-      <available>false</available>
-      <priceuah>2459</priceuah>
-    </item>
-    <item id="3284739364">
-      <available>false</available>
-      <priceuah>2470</priceuah>
-    </item>
-    <item id="3284739365">
-      <available>false</available>
-      <priceuah>2870</priceuah>
-    </item>
-    <item id="3284739366">
-      <available>false</available>
-      <priceuah>1650</priceuah>
-    </item>
-    <item id="3284739367">
-      <available>false</available>
-      <priceuah>2028</priceuah>
-    </item>
-    <item id="3284739368">
-      <available>true</available>
-      <priceuah>1492</priceuah>
-    </item>
-    <item id="3284739369">
-      <available>true</available>
-      <priceuah>1870</priceuah>
-    </item>
-    <item id="3284739370">
-      <available>true</available>
-      <priceuah>1650</priceuah>
-    </item>
-    <item id="3284739371">
-      <available>true</available>
-      <priceuah>2028</priceuah>
-    </item>
-    <item id="3284739372">
-      <available>true</available>
-      <priceuah>1756</priceuah>
-    </item>
-    <item id="3284739373">
-      <available>true</available>
-      <priceuah>2133</priceuah>
-    </item>
-    <item id="3284739374">
-      <available>true</available>
-      <priceuah>2484</priceuah>
-    </item>
-    <item id="3284739375">
-      <available>true</available>
-      <priceuah>2860</priceuah>
-    </item>
-    <item id="3284739376">
-      <available>true</available>
-      <priceuah>3105</priceuah>
-    </item>
-    <item id="3284739377">
-      <available>true</available>
-      <priceuah>3437</priceuah>
-    </item>
-    <item id="3284739378">
-      <available>true</available>
-      <priceuah>1802</priceuah>
-    </item>
-    <item id="3284739379">
-      <available>true</available>
-      <priceuah>2178</priceuah>
-    </item>
-    <item id="3284739380">
-      <available>true</available>
-      <priceuah>1987</priceuah>
-    </item>
-    <item id="3284739381">
-      <available>true</available>
-      <priceuah>2368</priceuah>
-    </item>
-    <item id="3284739382">
-      <available>false</available>
-      <priceuah>1561</priceuah>
-    </item>
-    <item id="3284739383">
-      <available>false</available>
-      <priceuah>1943</priceuah>
-    </item>
-    <item id="3284739384">
-      <available>true</available>
-      <priceuah>2146</priceuah>
-    </item>
-    <item id="3284739385">
-      <available>true</available>
-      <priceuah>2528</priceuah>
-    </item>
-    <item id="3284739386">
-      <available>true</available>
-      <priceuah>2625</priceuah>
-    </item>
-    <item id="3284739387">
-      <available>true</available>
-      <priceuah>3006</priceuah>
-    </item>
-    <item id="3284739388">
-      <available>true</available>
-      <priceuah>6038</priceuah>
-    </item>
-    <item id="3284739389">
-      <available>true</available>
-      <priceuah>6197</priceuah>
-    </item>
-    <item id="3284739390">
-      <available>false</available>
-      <priceuah>6255</priceuah>
-    </item>
-    <item id="3284739391">
-      <available>false</available>
-      <priceuah>6659</priceuah>
-    </item>
-    <item id="3284739392">
-      <available>true</available>
-      <priceuah>2192</priceuah>
-    </item>
-    <item id="3284739393">
-      <available>true</available>
-      <priceuah>2572</priceuah>
-    </item>
-    <item id="3284739394">
-      <available>false</available>
-      <priceuah>792</priceuah>
-    </item>
-    <item id="3284739395">
-      <available>false</available>
-      <priceuah>906</priceuah>
-    </item>
-    <item id="3284739396">
-      <available>true</available>
-      <priceuah>281</priceuah>
-    </item>
-    <item id="3284739397">
-      <available>true</available>
-      <priceuah>400</priceuah>
-    </item>
-    <item id="3284739398">
-      <available>false</available>
-      <priceuah>3393</priceuah>
-    </item>
-    <item id="3284739399">
-      <available>false</available>
-      <priceuah>3751</priceuah>
-    </item>
-    <item id="3284739400">
-      <available>false</available>
-      <priceuah>2869</priceuah>
-    </item>
-    <item id="3284739401">
-      <available>false</available>
-      <priceuah>3277</priceuah>
-    </item>
-    <item id="3284739402">
-      <available>false</available>
-      <priceuah>3411</priceuah>
-    </item>
-    <item id="3284739403">
-      <available>false</available>
-      <priceuah>3779</priceuah>
-    </item>
-    <item id="3284739404">
-      <available>false</available>
-      <priceuah>3822</priceuah>
-    </item>
-    <item id="3284739405">
-      <available>false</available>
-      <priceuah>4190</priceuah>
-    </item>
-    <item id="3284739406">
-      <available>false</available>
-      <priceuah>2784</priceuah>
-    </item>
-    <item id="3284739407">
-      <available>false</available>
-      <priceuah>3166</priceuah>
-    </item>
-    <item id="3284739408">
-      <available>true</available>
-      <priceuah>2019</priceuah>
-    </item>
-    <item id="3284739409">
-      <available>true</available>
-      <priceuah>2396</priceuah>
-    </item>
-    <item id="3284739410">
-      <available>true</available>
-      <priceuah>2019</priceuah>
-    </item>
-    <item id="3284739411">
-      <available>true</available>
-      <priceuah>2396</priceuah>
-    </item>
-    <item id="3284739412">
-      <available>true</available>
-      <priceuah>3450</priceuah>
-    </item>
-    <item id="3284739413">
-      <available>true</available>
-      <priceuah>3752</priceuah>
-    </item>
-    <item id="3284739414">
-      <available>false</available>
-      <priceuah>3103</priceuah>
-    </item>
-    <item id="3284739415">
-      <available>false</available>
-      <priceuah>3485</priceuah>
-    </item>
-    <item id="3284739416">
-      <available>false</available>
-      <priceuah>3529</priceuah>
-    </item>
-    <item id="3284739417">
-      <available>false</available>
-      <priceuah>3910</priceuah>
-    </item>
-    <item id="3284739418">
-      <available>false</available>
-      <priceuah>7763</priceuah>
-    </item>
-    <item id="3284739419">
-      <available>false</available>
-      <priceuah>7989</priceuah>
-    </item>
-    <item id="3284739420">
-      <available>true</available>
-      <priceuah>9315</priceuah>
-    </item>
-    <item id="3284739421">
-      <available>true</available>
-      <priceuah>9425</priceuah>
-    </item>
-    <item id="3284739422">
-      <available>true</available>
-      <priceuah>2351</priceuah>
-    </item>
-    <item id="3284739423">
-      <available>true</available>
-      <priceuah>2731</priceuah>
-    </item>
-    <item id="3284739424">
-      <available>true</available>
-      <priceuah>1663</priceuah>
-    </item>
-    <item id="3284739425">
-      <available>true</available>
-      <priceuah>2032</priceuah>
-    </item>
-    <item id="3284739426">
-      <available>false</available>
-      <priceuah>2906</priceuah>
-    </item>
-    <item id="3284739427">
-      <available>false</available>
-      <priceuah>3163</priceuah>
-    </item>
-    <item id="3284739428">
-      <available>false</available>
-      <priceuah>4600</priceuah>
-    </item>
-    <item id="3284739429">
-      <available>false</available>
-      <priceuah>4704</priceuah>
-    </item>
-    <item id="3284739430">
-      <available>false</available>
-      <priceuah>5463</priceuah>
-    </item>
-    <item id="3284739431">
-      <available>false</available>
-      <priceuah>5475</priceuah>
-    </item>
-    <item id="3284739433">
-      <available>true</available>
-      <priceuah>10060</priceuah>
-    </item>
-    <item id="3284739434">
-      <available>true</available>
-      <priceuah>2025</priceuah>
-    </item>
-    <item id="3284739435">
-      <available>true</available>
-      <priceuah>2424</priceuah>
-    </item>
-    <item id="3284739436">
-      <available>false</available>
-      <priceuah>636</priceuah>
-    </item>
-    <item id="3284739437">
-      <available>false</available>
-      <priceuah>749</priceuah>
-    </item>
-    <item id="3284739438">
-      <available>true</available>
-      <priceuah>1808</priceuah>
-    </item>
-    <item id="3284739439">
-      <available>true</available>
-      <priceuah>2186</priceuah>
-    </item>
-    <item id="3284739440">
-      <available>true</available>
-      <priceuah>2598</priceuah>
-    </item>
-    <item id="3284739441">
-      <available>true</available>
-      <priceuah>2975</priceuah>
-    </item>
-    <item id="3284739442">
-      <available>true</available>
-      <priceuah>2359</priceuah>
-    </item>
-    <item id="3284739443">
-      <available>true</available>
-      <priceuah>2740</priceuah>
-    </item>
-    <item id="3284739444">
-      <available>true</available>
-      <priceuah>1560</priceuah>
-    </item>
-    <item id="3284739445">
-      <available>true</available>
-      <priceuah>1929</priceuah>
-    </item>
-    <item id="3284739446">
-      <available>true</available>
-      <priceuah>4313</priceuah>
-    </item>
-    <item id="3284739447">
-      <available>true</available>
-      <priceuah>4447</priceuah>
-    </item>
-    <item id="3284739448">
-      <available>true</available>
-      <priceuah>3163</priceuah>
-    </item>
-    <item id="3284739449">
-      <available>true</available>
-      <priceuah>3526</priceuah>
-    </item>
-    <item id="3284739450">
-      <available>true</available>
-      <priceuah>1208</priceuah>
-    </item>
-    <item id="3284739451">
-      <available>true</available>
-      <priceuah>1310</priceuah>
-    </item>
-    <item id="3284739456">
-      <available>false</available>
-      <priceuah>625</priceuah>
-    </item>
-    <item id="3284739457">
-      <available>false</available>
-      <priceuah>747</priceuah>
-    </item>
-    <item id="3284739458">
-      <available>true</available>
-      <priceuah>2479</priceuah>
-    </item>
-    <item id="3284739459">
-      <available>true</available>
-      <priceuah>2880</priceuah>
-    </item>
-    <item id="3284739460">
-      <available>true</available>
-      <priceuah>845</priceuah>
-    </item>
-    <item id="3284739461">
-      <available>true</available>
-      <priceuah>958</priceuah>
-    </item>
-    <item id="3284739462">
-      <available>true</available>
-      <priceuah>1241</priceuah>
-    </item>
-    <item id="3284739463">
-      <available>true</available>
-      <priceuah>1358</priceuah>
-    </item>
-    <item id="3284739464">
-      <available>true</available>
-      <priceuah>2040</priceuah>
-    </item>
-    <item id="3284739465">
-      <available>true</available>
-      <priceuah>2421</priceuah>
-    </item>
-    <item id="3284739466">
-      <available>true</available>
-      <priceuah>2253</priceuah>
-    </item>
-    <item id="3284739467">
-      <available>true</available>
-      <priceuah>2634</priceuah>
-    </item>
-    <item id="3284739468">
-      <available>true</available>
-      <priceuah>1987</priceuah>
-    </item>
-    <item id="3284739469">
-      <available>true</available>
-      <priceuah>2368</priceuah>
-    </item>
-    <item id="3284739470">
-      <available>true</available>
-      <priceuah>1508</priceuah>
-    </item>
-    <item id="3284739471">
-      <available>true</available>
-      <priceuah>1890</priceuah>
-    </item>
-    <item id="3284739472">
-      <available>true</available>
-      <priceuah>2465</priceuah>
-    </item>
-    <item id="3284739473">
-      <available>true</available>
-      <priceuah>2847</priceuah>
-    </item>
-    <item id="3284739474">
-      <available>false</available>
-      <priceuah>3050</priceuah>
-    </item>
-    <item id="3284739475">
-      <available>false</available>
-      <priceuah>3432</priceuah>
-    </item>
-    <item id="3284739476">
-      <available>true</available>
-      <priceuah>3105</priceuah>
-    </item>
-    <item id="3284739477">
-      <available>true</available>
-      <priceuah>3485</priceuah>
-    </item>
-    <item id="3284739478">
-      <available>true</available>
-      <priceuah>1455</priceuah>
-    </item>
-    <item id="3284739479">
-      <available>true</available>
-      <priceuah>1836</priceuah>
-    </item>
-    <item id="3284739480">
-      <available>true</available>
-      <priceuah>5635</priceuah>
-    </item>
-    <item id="3284739481">
-      <available>true</available>
-      <priceuah>5845</priceuah>
-    </item>
-    <item id="3284739482">
-      <available>true</available>
-      <priceuah>2146</priceuah>
-    </item>
-    <item id="3284739483">
-      <available>true</available>
-      <priceuah>2528</priceuah>
-    </item>
-    <item id="3284739485">
-      <available>true</available>
-      <priceuah>5405</priceuah>
-    </item>
-    <item id="3284739487">
-      <available>true</available>
-      <priceuah>6855</priceuah>
-    </item>
-    <item id="3284739490">
-      <available>true</available>
-      <priceuah>1575</priceuah>
-    </item>
-    <item id="3284739491">
-      <available>true</available>
-      <priceuah>1960</priceuah>
-    </item>
-    <item id="3284739492">
-      <available>true</available>
-      <priceuah>1927</priceuah>
-    </item>
-    <item id="3284739493">
-      <available>true</available>
-      <priceuah>2307</priceuah>
-    </item>
-    <item id="3284739494">
-      <available>true</available>
-      <priceuah>1070</priceuah>
-    </item>
-    <item id="3284739495">
-      <available>true</available>
-      <priceuah>1185</priceuah>
-    </item>
-    <item id="3284739496">
-      <available>true</available>
-      <priceuah>1663</priceuah>
-    </item>
-    <item id="3284739497">
-      <available>true</available>
-      <priceuah>2032</priceuah>
-    </item>
-    <item id="3284739498">
-      <available>true</available>
-      <priceuah>930</priceuah>
-    </item>
-    <item id="3284739499">
-      <available>true</available>
-      <priceuah>1048</priceuah>
-    </item>
-    <item id="3284739500">
-      <available>true</available>
-      <priceuah>1827</priceuah>
-    </item>
-    <item id="3284739501">
-      <available>true</available>
-      <priceuah>2209</priceuah>
-    </item>
-    <item id="3284739502">
-      <available>true</available>
-      <priceuah>2465</priceuah>
-    </item>
-    <item id="3284739503">
-      <available>true</available>
-      <priceuah>2847</priceuah>
-    </item>
-    <item id="3284739504">
-      <available>true</available>
-      <priceuah>3278</priceuah>
-    </item>
-    <item id="3284739505">
-      <available>true</available>
-      <priceuah>3644</priceuah>
-    </item>
-    <item id="3284739506">
-      <available>true</available>
-      <priceuah>3968</priceuah>
-    </item>
-    <item id="3284739507">
-      <available>true</available>
-      <priceuah>4283</priceuah>
-    </item>
-    <item id="3284739508">
-      <available>true</available>
-      <priceuah>1556</priceuah>
-    </item>
-    <item id="3284739509">
-      <available>true</available>
-      <priceuah>1936</priceuah>
-    </item>
-    <item id="3284739510">
-      <available>true</available>
-      <priceuah>5175</priceuah>
-    </item>
-    <item id="3284739511">
-      <available>true</available>
-      <priceuah>5325</priceuah>
-    </item>
-    <item id="3284739512">
-      <available>true</available>
-      <priceuah>3450</priceuah>
-    </item>
-    <item id="3284739513">
-      <available>true</available>
-      <priceuah>3676</priceuah>
-    </item>
-    <item id="3294369008">
-      <available>true</available>
-      <priceuah>3853</priceuah>
-    </item>
-    <item id="3294369009">
-      <available>true</available>
-      <priceuah>4176</priceuah>
-    </item>
-    <item id="3294369010">
-      <available>true</available>
-      <priceuah>10925</priceuah>
-    </item>
-    <item id="3294369011">
-      <available>true</available>
-      <priceuah>10925</priceuah>
-    </item>
-    <item id="3294369013">
-      <available>true</available>
-      <priceuah>5243</priceuah>
-    </item>
-    <item id="3294369015">
-      <available>true</available>
-      <priceuah>8810</priceuah>
-    </item>
-    <item id="3294369017">
-      <available>true</available>
-      <priceuah>8973</priceuah>
-    </item>
-    <item id="3294369019">
-      <available>true</available>
-      <priceuah>11689</priceuah>
-    </item>
-    <item id="3294369020">
-      <available>true</available>
-      <priceuah>770</priceuah>
-    </item>
-    <item id="3294369021">
-      <available>true</available>
-      <priceuah>888</priceuah>
-    </item>
-  </items>
+  <offers>
+    <offer id="912492085" available="true">
+      <price>1387</price>
+      <oldprice>2774</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="955155970" available="false">
+      <price>1387</price>
+      <oldprice>2774</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="964559163" available="false">
+      <price>1545</price>
+      <oldprice>3090</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="965046742" available="false">
+      <price>1861</price>
+      <oldprice>3722</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="966020137" available="false">
+      <price>1397</price>
+      <oldprice>2794</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="966022856" available="true">
+      <price>1070</price>
+      <oldprice>2140</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="990320205" available="false">
+      <price>1609</price>
+      <oldprice>3218</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="990324971" available="true">
+      <price>1492</price>
+      <oldprice>2984</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="990326561" available="true">
+      <price>1168</price>
+      <oldprice>2336</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="990327979" available="true">
+      <price>1220</price>
+      <oldprice>2440</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="990328972" available="true">
+      <price>1808</price>
+      <oldprice>3616</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="990332669" available="false">
+      <price>1044</price>
+      <oldprice>2088</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="991879282" available="false">
+      <price>2351</price>
+      <oldprice>4702</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="991881083" available="false">
+      <price>2616</price>
+      <oldprice>5232</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="PROM.UA_INNER_ID_991908485" available="true">
+      <price>1291</price>
+      <oldprice>2582</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="PROM.UA_INNER_ID_999796390" available="false">
+      <price>1450</price>
+      <oldprice>2900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="999809336" available="true">
+      <price>2192</price>
+      <oldprice>4384</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="PROM.UA_INNER_ID_1006060971" available="true">
+      <price>2300</price>
+      <oldprice>4600</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1006117889" available="false">
+      <price>2358</price>
+      <oldprice>4716</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1009690794" available="true">
+      <price>799</price>
+      <oldprice>1598</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1032927508" available="true">
+      <price>2847</price>
+      <oldprice>5694</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1032928199" available="true">
+      <price>3007</price>
+      <oldprice>6014</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1032957111" available="true">
+      <price>2901</price>
+      <oldprice>5802</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1032964425" available="true">
+      <price>2741</price>
+      <oldprice>5482</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1055442597" available="true">
+      <price>733</price>
+      <oldprice>1466</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1057474042" available="true">
+      <price>2140</price>
+      <oldprice>4280</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="PROM.UA_INNER_ID_1066458405" available="true">
+      <price>3220</price>
+      <oldprice>6441</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1066461172" available="true">
+      <price>2128</price>
+      <oldprice>4256</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1066465124" available="true">
+      <price>3105</price>
+      <oldprice>6210</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1066468846" available="false">
+      <price>681</price>
+      <oldprice>1362</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1078372238" available="true">
+      <price>2818</price>
+      <oldprice>5636</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1112109402" available="false">
+      <price>1387</price>
+      <oldprice>2774</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1112111794" available="false">
+      <price>2983</price>
+      <oldprice>5966</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1112114662" available="true">
+      <price>4407</price>
+      <oldprice>8814</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1112117264" available="true">
+      <price>3894</price>
+      <oldprice>7788</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1112118458" available="false">
+      <price>2698</price>
+      <oldprice>5396</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1112119801" available="false">
+      <price>792</price>
+      <oldprice>1584</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1119812762" available="true">
+      <price>1913</price>
+      <oldprice>3826</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1119814958" available="false">
+      <price>1235</price>
+      <oldprice>2470</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1125055252" available="false">
+      <price>2760</price>
+      <oldprice>5520</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1125059022" available="false">
+      <price>2875</price>
+      <oldprice>5750</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1131053622" available="false">
+      <price>7560</price>
+      <oldprice>15120</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167161404" available="false">
+      <price>1579</price>
+      <oldprice>3158</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167313740" available="false">
+      <price>2818</price>
+      <oldprice>5636</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167325280" available="false">
+      <price>3163</price>
+      <oldprice>6326</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167330684" available="true">
+      <price>2298</price>
+      <oldprice>4596</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167331484" available="true">
+      <price>2563</price>
+      <oldprice>5126</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167422289" available="false">
+      <price>3163</price>
+      <oldprice>6326</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167609445" available="true">
+      <price>1726</price>
+      <oldprice>3453</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167719129" available="false">
+      <price>668</price>
+      <oldprice>1336</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167723897" available="false">
+      <price>799</price>
+      <oldprice>1598</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1167733747" available="true">
+      <price>904</price>
+      <oldprice>1808</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1168258749" available="false">
+      <price>3359</price>
+      <oldprice>6719</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1168273619" available="false">
+      <price>3513</price>
+      <oldprice>7027</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1169613210" available="true">
+      <price>1089</price>
+      <oldprice>2178</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1169632831" available="false">
+      <price>3450</price>
+      <oldprice>6900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1169638988" available="false">
+      <price>4025</price>
+      <oldprice>8050</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1171072370" available="true">
+      <price>1397</price>
+      <oldprice>2794</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1171135240" available="false">
+      <price>1017</price>
+      <oldprice>2034</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1171284503" available="true">
+      <price>5060</price>
+      <oldprice>10120</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1173016954" available="true">
+      <price>983</price>
+      <oldprice>1966</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1173027852" available="true">
+      <price>1089</price>
+      <oldprice>2178</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1173049672" available="false">
+      <price>1387</price>
+      <oldprice>2774</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1173085915" available="false">
+      <price>6521</price>
+      <oldprice>13042</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1196514109" available="false">
+      <price>3153</price>
+      <oldprice>6306</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1242410092" available="false">
+      <price>1503</price>
+      <oldprice>3006</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1242416610" available="true">
+      <price>2687</price>
+      <oldprice>5374</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1242419501" available="false">
+      <price>2847</price>
+      <oldprice>5694</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1242420286" available="true">
+      <price>3450</price>
+      <oldprice>6900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1242420921" available="true">
+      <price>3738</price>
+      <oldprice>7477</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1242421349" available="true">
+      <price>6325</price>
+      <oldprice>12650</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1242423474" available="false">
+      <price>2071</price>
+      <oldprice>4142</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1242433045" available="false">
+      <price>688</price>
+      <oldprice>1376</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1246278711" available="false">
+      <price>3153</price>
+      <oldprice>6306</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1259482422" available="false">
+      <price>3728</price>
+      <oldprice>7456</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1259482423" available="false">
+      <price>3882</price>
+      <oldprice>7764</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1259482429" available="false">
+      <price>4313</price>
+      <oldprice>8626</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1276644826" available="false">
+      <price>1519</price>
+      <oldprice>3038</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1276685205" available="false">
+      <price>1503</price>
+      <oldprice>3006</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1291300007" available="true">
+      <price>1115</price>
+      <oldprice>2230</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1336567619" available="false">
+      <price>4949</price>
+      <oldprice>9898</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1337024933" available="false">
+      <price>4672</price>
+      <oldprice>9344</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1355537557" available="true">
+      <price>1070</price>
+      <oldprice>2140</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1355542852" available="false">
+      <price>699</price>
+      <oldprice>1398</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1355547127" available="false">
+      <price>2722</price>
+      <oldprice>5444</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1355551305" available="false">
+      <price>752</price>
+      <oldprice>1504</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1355554133" available="false">
+      <price>1662</price>
+      <oldprice>3324</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1355576658" available="true">
+      <price>3450</price>
+      <oldprice>6900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1357824591" available="true">
+      <price>1220</price>
+      <oldprice>2440</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1358052290" available="false">
+      <price>2990</price>
+      <oldprice>5980</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1358495650" available="true">
+      <price>2412</price>
+      <oldprice>4824</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1367626866" available="false">
+      <price>2934</price>
+      <oldprice>5868</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1367634830" available="false">
+      <price>1123</price>
+      <oldprice>2246</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1367646065" available="false">
+      <price>1450</price>
+      <oldprice>2900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1367648473" available="true">
+      <price>1556</price>
+      <oldprice>3112</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1367649550" available="true">
+      <price>1397</price>
+      <oldprice>2794</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1436721271" available="false">
+      <price>2606</price>
+      <oldprice>5212</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1478794496" available="true">
+      <price>1933</price>
+      <oldprice>3866</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1493208547" available="false">
+      <price>1467</price>
+      <oldprice>2934</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1493213656" available="false">
+      <price>9090</price>
+      <oldprice>18180</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1493214189" available="false">
+      <price>3227</price>
+      <oldprice>6455</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1493217441" available="true">
+      <price>888</price>
+      <oldprice>1777</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1497929488" available="false">
+      <price>5018</price>
+      <oldprice>10036</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1515878935" available="true">
+      <price>2117</price>
+      <oldprice>4234</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1515894601" available="true">
+      <price>1450</price>
+      <oldprice>2900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1515899633" available="true">
+      <price>3210</price>
+      <oldprice>6420</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1515909252" available="false">
+      <price>6515</price>
+      <oldprice>13031</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1572415939" available="false">
+      <price>1492</price>
+      <oldprice>2984</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1572430525" available="false">
+      <price>1808</price>
+      <oldprice>3616</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1572494270" available="false">
+      <price>752</price>
+      <oldprice>1504</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1572690189" available="false">
+      <price>12080</price>
+      <oldprice>24160</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1574941527" available="true">
+      <price>1966</price>
+      <oldprice>3932</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1574945608" available="true">
+      <price>2071</price>
+      <oldprice>4142</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1583646010" available="true">
+      <price>1796</price>
+      <oldprice>3592</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1608625699" available="false">
+      <price>2875</price>
+      <oldprice>5750</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1608632949" available="false">
+      <price>3623</price>
+      <oldprice>7246</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1609942276" available="false">
+      <price>1423</price>
+      <oldprice>2846</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1619918960" available="false">
+      <price>1070</price>
+      <oldprice>2140</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1619919157" available="true">
+      <price>2245</price>
+      <oldprice>4490</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1619919325" available="true">
+      <price>2351</price>
+      <oldprice>4702</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1639485719" available="false">
+      <price>2897</price>
+      <oldprice>5794</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1711176585" available="true">
+      <price>4313</price>
+      <oldprice>8626</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1711357965" available="false">
+      <price>3676</price>
+      <oldprice>7352</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1711361005" available="false">
+      <price>3422</price>
+      <oldprice>6844</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1711368027" available="false">
+      <price>2282</price>
+      <oldprice>4564</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1721465199" available="true">
+      <price>2926</price>
+      <oldprice>5852</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1721469491" available="true">
+      <price>3450</price>
+      <oldprice>6900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1723079445" available="false">
+      <price>488</price>
+      <oldprice>976</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1723079613" available="false">
+      <price>542</price>
+      <oldprice>1084</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1729426640" available="false">
+      <price>1854</price>
+      <oldprice>3708</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1729426658" available="false">
+      <price>1289</price>
+      <oldprice>2578</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1729426830" available="false">
+      <price>1178</price>
+      <oldprice>2356</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1783600275" available="false">
+      <price>1123</price>
+      <oldprice>2246</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1783603021" available="true">
+      <price>1229</price>
+      <oldprice>2458</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1783612184" available="false">
+      <price>2669</price>
+      <oldprice>5338</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1783619690" available="false">
+      <price>4839</price>
+      <oldprice>9678</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1783641657" available="false">
+      <price>3822</price>
+      <oldprice>7644</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1783643203" available="false">
+      <price>3822</price>
+      <oldprice>7644</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1783643342" available="false">
+      <price>4646</price>
+      <oldprice>9292</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1786268665" available="false">
+      <price>3153</price>
+      <oldprice>6306</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1786333108" available="false">
+      <price>2199</price>
+      <oldprice>4398</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1836678920" available="false">
+      <price>2229</price>
+      <oldprice>4458</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1836697344" available="true">
+      <price>1691</price>
+      <oldprice>3382</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1836871766" available="false">
+      <price>4190</price>
+      <oldprice>8380</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1836871828" available="false">
+      <price>4190</price>
+      <oldprice>8380</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1836872292" available="false">
+      <price>5027</price>
+      <oldprice>10054</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1842654394" available="false">
+      <price>2335</price>
+      <oldprice>4670</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1849672894" available="false">
+      <price>4190</price>
+      <oldprice>8380</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213570" available="true">
+      <price>1765</price>
+      <oldprice>3530</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213571" available="false">
+      <price>1765</price>
+      <oldprice>3530</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213572" available="false">
+      <price>2238</price>
+      <oldprice>4476</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213573" available="false">
+      <price>1777</price>
+      <oldprice>3554</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213574" available="true">
+      <price>1185</price>
+      <oldprice>2370</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213575" available="false">
+      <price>1989</price>
+      <oldprice>3978</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213577" available="true">
+      <price>1870</price>
+      <oldprice>3740</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213578" available="true">
+      <price>1282</price>
+      <oldprice>2564</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213579" available="true">
+      <price>1335</price>
+      <oldprice>2670</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213580" available="true">
+      <price>2186</price>
+      <oldprice>4372</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213581" available="false">
+      <price>1157</price>
+      <oldprice>2314</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213582" available="false">
+      <price>2731</price>
+      <oldprice>5462</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213583" available="false">
+      <price>2996</price>
+      <oldprice>5992</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213585" available="false">
+      <price>1830</price>
+      <oldprice>3660</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213586" available="true">
+      <price>2572</price>
+      <oldprice>5144</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213587" available="true">
+      <price>2666</price>
+      <oldprice>5332</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213588" available="false">
+      <price>2638</price>
+      <oldprice>5276</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213589" available="true">
+      <price>914</price>
+      <oldprice>1828</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213590" available="true">
+      <price>3230</price>
+      <oldprice>6460</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213591" available="true">
+      <price>3390</price>
+      <oldprice>6780</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213592" available="true">
+      <price>3284</price>
+      <oldprice>6569</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213593" available="true">
+      <price>3123</price>
+      <oldprice>6246</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213594" available="true">
+      <price>845</price>
+      <oldprice>1690</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213595" available="true">
+      <price>2511</price>
+      <oldprice>5022</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213596" available="true">
+      <price>3494</price>
+      <oldprice>6988</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213597" available="true">
+      <price>2437</price>
+      <oldprice>4874</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213598" available="true">
+      <price>3291</price>
+      <oldprice>6582</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213599" available="false">
+      <price>793</price>
+      <oldprice>1586</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213600" available="true">
+      <price>3040</price>
+      <oldprice>6080</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213601" available="false">
+      <price>3391</price>
+      <oldprice>6782</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213602" available="true">
+      <price>4815</price>
+      <oldprice>9630</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213603" available="true">
+      <price>4303</price>
+      <oldprice>8606</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213604" available="false">
+      <price>3106</price>
+      <oldprice>6212</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213605" available="false">
+      <price>906</price>
+      <oldprice>1812</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213606" available="true">
+      <price>2313</price>
+      <oldprice>4626</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213607" available="false">
+      <price>1356</price>
+      <oldprice>2712</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213608" available="false">
+      <price>3060</price>
+      <oldprice>6120</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213609" available="false">
+      <price>3163</price>
+      <oldprice>6326</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213610" available="false">
+      <price>7783</price>
+      <oldprice>15566</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213611" available="true">
+      <price>1203</price>
+      <oldprice>2406</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213612" available="false">
+      <price>3676</price>
+      <oldprice>7352</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213613" available="false">
+      <price>4190</price>
+      <oldprice>8380</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213614" available="true">
+      <price>1777</price>
+      <oldprice>3554</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213615" available="false">
+      <price>1132</price>
+      <oldprice>2264</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213616" available="true">
+      <price>5293</price>
+      <oldprice>10586</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213617" available="true">
+      <price>1098</price>
+      <oldprice>2196</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213618" available="true">
+      <price>1203</price>
+      <oldprice>2406</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213619" available="false">
+      <price>1765</price>
+      <oldprice>3530</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213621" available="false">
+      <price>6925</price>
+      <oldprice>13850</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213622" available="false">
+      <price>1883</price>
+      <oldprice>3766</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213623" available="true">
+      <price>3070</price>
+      <oldprice>6140</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213624" available="false">
+      <price>3230</price>
+      <oldprice>6460</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213625" available="true">
+      <price>3817</price>
+      <oldprice>7634</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213626" available="true">
+      <price>4084</price>
+      <oldprice>8169</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213627" available="true">
+      <price>6683</price>
+      <oldprice>13366</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213628" available="false">
+      <price>2480</price>
+      <oldprice>4960</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213629" available="false">
+      <price>801</price>
+      <oldprice>1602</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213630" available="false">
+      <price>4615</price>
+      <oldprice>9230</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213633" available="false">
+      <price>1890</price>
+      <oldprice>3780</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213634" available="false">
+      <price>1883</price>
+      <oldprice>3766</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213635" available="true">
+      <price>1229</price>
+      <oldprice>2458</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213636" available="false">
+      <price>5347</price>
+      <oldprice>10694</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213637" available="true">
+      <price>1185</price>
+      <oldprice>2370</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213638" available="false">
+      <price>814</price>
+      <oldprice>1628</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213639" available="false">
+      <price>3102</price>
+      <oldprice>6204</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213640" available="false">
+      <price>867</price>
+      <oldprice>1734</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213641" available="false">
+      <price>2042</price>
+      <oldprice>4085</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213642" available="true">
+      <price>3592</price>
+      <oldprice>7184</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213643" available="true">
+      <price>1335</price>
+      <oldprice>2670</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213644" available="false">
+      <price>3265</price>
+      <oldprice>6530</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213648" available="true">
+      <price>2794</price>
+      <oldprice>5588</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213649" available="false">
+      <price>3314</price>
+      <oldprice>6628</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213650" available="false">
+      <price>1238</price>
+      <oldprice>2476</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213651" available="false">
+      <price>1830</price>
+      <oldprice>3660</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213652" available="true">
+      <price>1936</price>
+      <oldprice>3872</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213653" available="true">
+      <price>1777</price>
+      <oldprice>3554</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213654" available="false">
+      <price>3059</price>
+      <oldprice>6118</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213655" available="true">
+      <price>2304</price>
+      <oldprice>4608</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213656" available="false">
+      <price>1839</price>
+      <oldprice>3678</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213658" available="false">
+      <price>9440</price>
+      <oldprice>18880</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213659" available="false">
+      <price>3598</price>
+      <oldprice>7196</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213660" available="true">
+      <price>1000</price>
+      <oldprice>2000</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213661" available="false">
+      <price>5399</price>
+      <oldprice>10798</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213662" available="true">
+      <price>2493</price>
+      <oldprice>4986</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213663" available="true">
+      <price>1830</price>
+      <oldprice>3660</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213664" available="true">
+      <price>3619</price>
+      <oldprice>7238</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213665" available="false">
+      <price>6936</price>
+      <oldprice>13872</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213667" available="false">
+      <price>1870</price>
+      <oldprice>3740</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213668" available="false">
+      <price>2186</price>
+      <oldprice>4372</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213669" available="false">
+      <price>867</price>
+      <oldprice>1734</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213671" available="false">
+      <price>12430</price>
+      <oldprice>24860</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213672" available="true">
+      <price>2344</price>
+      <oldprice>4688</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213673" available="true">
+      <price>2449</price>
+      <oldprice>4898</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213674" available="true">
+      <price>2171</price>
+      <oldprice>4342</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213675" available="false">
+      <price>3163</price>
+      <oldprice>6326</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213676" available="false">
+      <price>3831</price>
+      <oldprice>7662</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213677" available="false">
+      <price>1185</price>
+      <oldprice>2370</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213678" available="true">
+      <price>2625</price>
+      <oldprice>5250</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213679" available="true">
+      <price>2731</price>
+      <oldprice>5462</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213682" available="true">
+      <price>4602</price>
+      <oldprice>9204</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213683" available="false">
+      <price>4056</price>
+      <oldprice>8112</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213684" available="false">
+      <price>3804</price>
+      <oldprice>7608</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213685" available="false">
+      <price>2660</price>
+      <oldprice>5320</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213686" available="true">
+      <price>3334</price>
+      <oldprice>6669</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213687" available="true">
+      <price>3804</price>
+      <oldprice>7608</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213688" available="false">
+      <price>604</price>
+      <oldprice>1208</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213689" available="false">
+      <price>657</price>
+      <oldprice>1314</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213691" available="false">
+      <price>2253</price>
+      <oldprice>4506</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213692" available="false">
+      <price>1410</price>
+      <oldprice>2820</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213693" available="false">
+      <price>1298</price>
+      <oldprice>2596</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213695" available="false">
+      <price>2607</price>
+      <oldprice>5214</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213696" available="true">
+      <price>2090</price>
+      <oldprice>4180</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1855213697" available="false">
+      <price>2712</price>
+      <oldprice>5424</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1889913282" available="false">
+      <price>11544</price>
+      <oldprice>23088</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1890285569" available="false">
+      <price>11223</price>
+      <oldprice>22446</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1890311188" available="false">
+      <price>11644</price>
+      <oldprice>23288</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1892745550" available="true">
+      <price>2997</price>
+      <oldprice>5994</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1892751463" available="false">
+      <price>3278</price>
+      <oldprice>6556</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1892755970" available="false">
+      <price>3335</price>
+      <oldprice>6670</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1892761513" available="true">
+      <price>3379</price>
+      <oldprice>6758</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1892762639" available="false">
+      <price>3644</price>
+      <oldprice>7288</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1892763076" available="false">
+      <price>3698</price>
+      <oldprice>7396</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1900473926" available="false">
+      <price>2784</price>
+      <oldprice>5568</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1900473927" available="false">
+      <price>3335</price>
+      <oldprice>6670</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936344884" available="false">
+      <price>7850</price>
+      <oldprice>15700</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936355555" available="false">
+      <price>7850</price>
+      <oldprice>15700</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936357774" available="false">
+      <price>845</price>
+      <oldprice>1690</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936396206" available="true">
+      <price>584</price>
+      <oldprice>1168</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936401582" available="false">
+      <price>444</price>
+      <oldprice>889</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936413138" available="false">
+      <price>958</price>
+      <oldprice>1916</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936413312" available="true">
+      <price>744</price>
+      <oldprice>1488</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936414574" available="false">
+      <price>562</price>
+      <oldprice>1124</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936415100" available="false">
+      <price>3570</price>
+      <oldprice>7141</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936423062" available="false">
+      <price>3950</price>
+      <oldprice>7900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936684218" available="false">
+      <price>515</price>
+      <oldprice>1030</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936687400" available="false">
+      <price>631</price>
+      <oldprice>1262</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936690144" available="false">
+      <price>914</price>
+      <oldprice>1828</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936696802" available="false">
+      <price>1029</price>
+      <oldprice>2058</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936697133" available="false">
+      <price>914</price>
+      <oldprice>1828</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936701161" available="false">
+      <price>1029</price>
+      <oldprice>2058</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936706458" available="false">
+      <price>2997</price>
+      <oldprice>5994</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936716420" available="false">
+      <price>3379</price>
+      <oldprice>6758</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936716784" available="false">
+      <price>3450</price>
+      <oldprice>6900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1936728447" available="false">
+      <price>3804</price>
+      <oldprice>7608</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978725829" available="false">
+      <price>1430</price>
+      <oldprice>2860</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978749826" available="false">
+      <price>1805</price>
+      <oldprice>3610</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978753911" available="false">
+      <price>2760</price>
+      <oldprice>5520</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978771197" available="false">
+      <price>3080</price>
+      <oldprice>6160</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978781339" available="true">
+      <price>1010</price>
+      <oldprice>2020</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978788604" available="true">
+      <price>1124</price>
+      <oldprice>2248</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978789822" available="true">
+      <price>1168</price>
+      <oldprice>2336</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978793437" available="true">
+      <price>1282</price>
+      <oldprice>2564</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978798058" available="false">
+      <price>2359</price>
+      <oldprice>4718</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978831767" available="false">
+      <price>2740</price>
+      <oldprice>5480</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978837967" available="false">
+      <price>3316</price>
+      <oldprice>6632</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978843660" available="false">
+      <price>3698</price>
+      <oldprice>7396</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978844141" available="false">
+      <price>4592</price>
+      <oldprice>9184</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978848603" available="false">
+      <price>4974</price>
+      <oldprice>9948</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978852050" available="false">
+      <price>6521</price>
+      <oldprice>13042</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978858195" available="false">
+      <price>6925</price>
+      <oldprice>13850</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978858559" available="true">
+      <price>4025</price>
+      <oldprice>8050</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="1978861575" available="true">
+      <price>4321</price>
+      <oldprice>8642</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2012003414" available="false">
+      <price>16616</price>
+      <oldprice>33232</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2012014253" available="false">
+      <price>2678</price>
+      <oldprice>5356</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2012063735" available="false">
+      <price>3059</price>
+      <oldprice>6118</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2012068016" available="false">
+      <price>3220</price>
+      <oldprice>6441</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2012085816" available="false">
+      <price>3494</price>
+      <oldprice>6988</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2012087551" available="true">
+      <price>3278</price>
+      <oldprice>6556</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2012092974" available="true">
+      <price>3546</price>
+      <oldprice>7092</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2012095429" available="false">
+      <price>2356</price>
+      <oldprice>4712</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2012101055" available="false">
+      <price>6480</price>
+      <oldprice>12960</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2013023860" available="false">
+      <price>4167</price>
+      <oldprice>8334</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2013046408" available="false">
+      <price>4548</price>
+      <oldprice>9096</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2014021924" available="false">
+      <price>11930</price>
+      <oldprice>23860</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2014023250" available="false">
+      <price>17002</price>
+      <oldprice>34004</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2014128821" available="false">
+      <price>2199</price>
+      <oldprice>4398</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2014176411" available="false">
+      <price>3263</price>
+      <oldprice>6527</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2021914875" available="true">
+      <price>488</price>
+      <oldprice>976</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2021948413" available="true">
+      <price>3450</price>
+      <oldprice>6900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2021977310" available="true">
+      <price>3765</price>
+      <oldprice>7530</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2021997767" available="false">
+      <price>5375</price>
+      <oldprice>10750</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2022009481" available="false">
+      <price>5784</price>
+      <oldprice>11568</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2066403251" available="false">
+      <price>1733</price>
+      <oldprice>3466</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2066403940" available="false">
+      <price>2117</price>
+      <oldprice>4234</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2066405256" available="false">
+      <price>1081</price>
+      <oldprice>2162</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2066411490" available="false">
+      <price>1197</price>
+      <oldprice>2394</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2067377734" available="false">
+      <price>2997</price>
+      <oldprice>5994</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2067493325" available="false">
+      <price>3379</price>
+      <oldprice>6758</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2067512283" available="false">
+      <price>3369</price>
+      <oldprice>6738</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2067521473" available="false">
+      <price>3751</price>
+      <oldprice>7502</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2067521759" available="false">
+      <price>2997</price>
+      <oldprice>5994</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2067529701" available="false">
+      <price>3379</price>
+      <oldprice>6758</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2161455480" available="false">
+      <price>5550</price>
+      <oldprice>11100</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2161462709" available="false">
+      <price>6787</price>
+      <oldprice>13574</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2161484458" available="false">
+      <price>5931</price>
+      <oldprice>11862</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2161485115" available="false">
+      <price>7191</price>
+      <oldprice>14382</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2161736448" available="false">
+      <price>6787</price>
+      <oldprice>13574</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2163937971" available="false">
+      <price>7191</price>
+      <oldprice>14382</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2164273515" available="true">
+      <price>1808</price>
+      <oldprice>3616</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2164311011" available="true">
+      <price>1914</price>
+      <oldprice>3828</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2164361679" available="true">
+      <price>2186</price>
+      <oldprice>4372</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2164373952" available="true">
+      <price>2291</price>
+      <oldprice>4582</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2167117761" available="false">
+      <price>3411</price>
+      <oldprice>6822</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2167118155" available="false">
+      <price>3791</price>
+      <oldprice>7582</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2167148088" available="false">
+      <price>3794</price>
+      <oldprice>7588</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2167152345" available="false">
+      <price>4186</price>
+      <oldprice>8372</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2169511909" available="true">
+      <price>2457</price>
+      <oldprice>4914</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2169523275" available="true">
+      <price>2837</price>
+      <oldprice>5674</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2169536433" available="false">
+      <price>2645</price>
+      <oldprice>5290</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2169553503" available="false">
+      <price>2977</price>
+      <oldprice>5954</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2176115150" available="false">
+      <price>1635</price>
+      <oldprice>3271</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2176276102" available="false">
+      <price>2034</price>
+      <oldprice>4068</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2176292375" available="false">
+      <price>2818</price>
+      <oldprice>5636</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2176333037" available="false">
+      <price>3265</price>
+      <oldprice>6530</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2176334424" available="false">
+      <price>4911</price>
+      <oldprice>9822</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2176339431" available="false">
+      <price>5293</price>
+      <oldprice>10586</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2345519506" available="false">
+      <price>2327</price>
+      <oldprice>4654</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2345541672" available="false">
+      <price>4888</price>
+      <oldprice>9776</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2345744728" available="false">
+      <price>4267</price>
+      <oldprice>8534</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2345749210" available="true">
+      <price>2274</price>
+      <oldprice>4548</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2345758011" available="false">
+      <price>1933</price>
+      <oldprice>3866</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2345795450" available="false">
+      <price>3422</price>
+      <oldprice>6844</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2345804955" available="false">
+      <price>3157</price>
+      <oldprice>6314</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2354716951" available="false">
+      <price>10785</price>
+      <oldprice>21570</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363109305" available="false">
+      <price>1545</price>
+      <oldprice>3090</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363177409" available="false">
+      <price>858</price>
+      <oldprice>1716</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363197947" available="true">
+      <price>1662</price>
+      <oldprice>3324</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363207864" available="true">
+      <price>1662</price>
+      <oldprice>3324</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363215639" available="true">
+      <price>2669</price>
+      <oldprice>5338</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363223275" available="true">
+      <price>2351</price>
+      <oldprice>4702</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363234941" available="true">
+      <price>1524</price>
+      <oldprice>3048</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363258805" available="false">
+      <price>2139</price>
+      <oldprice>4278</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363283893" available="false">
+      <price>3570</price>
+      <oldprice>7141</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363302022" available="false">
+      <price>2314</price>
+      <oldprice>4628</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363310709" available="true">
+      <price>5060</price>
+      <oldprice>10120</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363315185" available="true">
+      <price>1450</price>
+      <oldprice>2900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363613108" available="false">
+      <price>2891</price>
+      <oldprice>5782</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2363625238" available="false">
+      <price>2036</price>
+      <oldprice>4072</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2437475116" available="false">
+      <price>243</price>
+      <oldprice>487</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2437484308" available="true">
+      <price>941</price>
+      <oldprice>1882</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2437494213" available="true">
+      <price>1450</price>
+      <oldprice>2900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2437502094" available="false">
+      <price>3153</price>
+      <oldprice>6306</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2438661979" available="true">
+      <price>1397</price>
+      <oldprice>2794</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2438671160" available="false">
+      <price>2784</price>
+      <oldprice>5568</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2438697232" available="false">
+      <price>3263</price>
+      <oldprice>6527</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2467537341" available="false">
+      <price>1073</price>
+      <oldprice>2146</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2467566163" available="false">
+      <price>5390</price>
+      <oldprice>10780</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2550998687" available="false">
+      <price>1455</price>
+      <oldprice>2910</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2551008308" available="false">
+      <price>1827</price>
+      <oldprice>3654</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2551014348" available="false">
+      <price>1073</price>
+      <oldprice>2146</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2551018126" available="false">
+      <price>3688</price>
+      <oldprice>7377</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2570350891" available="false">
+      <price>2124</price>
+      <oldprice>4248</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2570376342" available="false">
+      <price>1756</price>
+      <oldprice>3512</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2570397403" available="true">
+      <price>646</price>
+      <oldprice>1292</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2570398793" available="false">
+      <price>1766</price>
+      <oldprice>3532</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2570402053" available="false">
+      <price>4336</price>
+      <oldprice>8672</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2570404463" available="false">
+      <price>2948</price>
+      <oldprice>5896</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2570407361" available="true">
+      <price>6900</price>
+      <oldprice>13800</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2570980188" available="false">
+      <price>1614</price>
+      <oldprice>3228</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2760454954" available="false">
+      <price>5405</price>
+      <oldprice>10810</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2760468903" available="false">
+      <price>5535</price>
+      <oldprice>11070</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2760487741" available="false">
+      <price>4539</price>
+      <oldprice>9078</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2760489858" available="false">
+      <price>4313</price>
+      <oldprice>8626</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2788387997" available="false">
+      <price>3623</price>
+      <oldprice>7246</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2788407118" available="false">
+      <price>3909</price>
+      <oldprice>7819</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2788433286" available="true">
+      <price>10925</price>
+      <oldprice>21850</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2788434734" available="true">
+      <price>10925</price>
+      <oldprice>21850</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2788879901" available="true">
+      <price>5060</price>
+      <oldprice>10120</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2789109957" available="true">
+      <price>5221</price>
+      <oldprice>10442</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2789133306" available="true">
+      <price>3738</price>
+      <oldprice>7477</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2791242877" available="false">
+      <price>1561</price>
+      <oldprice>3122</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2791307558" available="false">
+      <price>1508</price>
+      <oldprice>3016</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794253320" available="false">
+      <price>2093</price>
+      <oldprice>4186</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794257134" available="false">
+      <price>2625</price>
+      <oldprice>5250</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794266619" available="false">
+      <price>2465</price>
+      <oldprice>4930</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794269636" available="false">
+      <price>3050</price>
+      <oldprice>6100</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794351061" available="false">
+      <price>1402</price>
+      <oldprice>2804</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794351859" available="false">
+      <price>1827</price>
+      <oldprice>3654</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794352809" available="false">
+      <price>1827</price>
+      <oldprice>3654</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794353764" available="false">
+      <price>2465</price>
+      <oldprice>4930</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794371963" available="false">
+      <price>1783</price>
+      <oldprice>3566</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794371964" available="false">
+      <price>2209</price>
+      <oldprice>4418</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794371965" available="false">
+      <price>2209</price>
+      <oldprice>4418</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794371966" available="false">
+      <price>2847</price>
+      <oldprice>5694</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794376492" available="false">
+      <price>1943</price>
+      <oldprice>3886</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794376493" available="false">
+      <price>1890</price>
+      <oldprice>3780</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794376494" available="false">
+      <price>2474</price>
+      <oldprice>4948</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794376495" available="false">
+      <price>3006</price>
+      <oldprice>6012</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794376496" available="false">
+      <price>2847</price>
+      <oldprice>5694</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2794376497" available="false">
+      <price>3432</price>
+      <oldprice>6864</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795060741" available="false">
+      <price>1402</price>
+      <oldprice>2804</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795072161" available="false">
+      <price>1827</price>
+      <oldprice>3654</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795077999" available="true">
+      <price>2731</price>
+      <oldprice>5462</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795080700" available="false">
+      <price>3508</price>
+      <oldprice>7016</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795083519" available="false">
+      <price>1194</price>
+      <oldprice>2388</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795085081" available="false">
+      <price>1580</price>
+      <oldprice>3160</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795085348" available="true">
+      <price>1580</price>
+      <oldprice>3160</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795086154" available="false">
+      <price>3738</price>
+      <oldprice>7477</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795089647" available="false">
+      <price>4773</price>
+      <oldprice>9546</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795094072" available="true">
+      <price>6498</price>
+      <oldprice>12996</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795100263" available="true">
+      <price>8338</price>
+      <oldprice>16676</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141652" available="false">
+      <price>1783</price>
+      <oldprice>3566</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141653" available="false">
+      <price>2209</price>
+      <oldprice>4418</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141654" available="true">
+      <price>3113</price>
+      <oldprice>6226</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141655" available="false">
+      <price>3857</price>
+      <oldprice>7714</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141656" available="false">
+      <price>1311</price>
+      <oldprice>2622</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141657" available="false">
+      <price>1966</price>
+      <oldprice>3932</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141658" available="true">
+      <price>1966</price>
+      <oldprice>3932</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141659" available="false">
+      <price>4070</price>
+      <oldprice>8141</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141660" available="false">
+      <price>5027</price>
+      <oldprice>10054</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141661" available="true">
+      <price>6819</price>
+      <oldprice>13638</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2795141662" available="true">
+      <price>8521</price>
+      <oldprice>17042</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2817933520" available="false">
+      <price>1158</price>
+      <oldprice>2316</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2817933572" available="false">
+      <price>2011</price>
+      <oldprice>4022</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2817973259" available="false">
+      <price>1636</price>
+      <oldprice>3272</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2817974913" available="true">
+      <price>2533</price>
+      <oldprice>5066</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2817974918" available="true">
+      <price>2158</price>
+      <oldprice>4316</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2818593039" available="true">
+      <price>593</price>
+      <oldprice>1186</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825349469" available="false">
+      <price>2245</price>
+      <oldprice>4490</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825349720" available="false">
+      <price>2625</price>
+      <oldprice>5250</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825360932" available="false">
+      <price>2616</price>
+      <oldprice>5232</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825361007" available="false">
+      <price>2996</price>
+      <oldprice>5992</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825366820" available="false">
+      <price>3570</price>
+      <oldprice>7141</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825366824" available="false">
+      <price>3950</price>
+      <oldprice>7900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825370875" available="true">
+      <price>3623</price>
+      <oldprice>7246</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825370881" available="true">
+      <price>3950</price>
+      <oldprice>7900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825373690" available="true">
+      <price>5116</price>
+      <oldprice>10232</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825373981" available="true">
+      <price>4888</price>
+      <oldprice>9776</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825401316" available="true">
+      <price>3623</price>
+      <oldprice>7246</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825402874" available="true">
+      <price>3950</price>
+      <oldprice>7900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825410556" available="false">
+      <price>3780</price>
+      <oldprice>7560</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825410558" available="false">
+      <price>4088</price>
+      <oldprice>8177</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825412260" available="false">
+      <price>3565</price>
+      <oldprice>7130</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825412262" available="false">
+      <price>3687</price>
+      <oldprice>7374</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825412968" available="false">
+      <price>4313</price>
+      <oldprice>8626</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825412985" available="false">
+      <price>4338</price>
+      <oldprice>8676</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825417898" available="true">
+      <price>7763</price>
+      <oldprice>15526</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2825417905" available="true">
+      <price>7763</price>
+      <oldprice>15526</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830888569" available="true">
+      <price>1715</price>
+      <oldprice>3430</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830888588" available="true">
+      <price>2095</price>
+      <oldprice>4190</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830892489" available="true">
+      <price>3261</price>
+      <oldprice>6522</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830892491" available="true">
+      <price>2881</price>
+      <oldprice>5762</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830901275" available="false">
+      <price>4342</price>
+      <oldprice>8684</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830903362" available="false">
+      <price>4724</price>
+      <oldprice>9448</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830908734" available="false">
+      <price>5792</price>
+      <oldprice>11584</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830912188" available="false">
+      <price>5409</price>
+      <oldprice>10818</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830919298" available="true">
+      <price>3278</price>
+      <oldprice>6556</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2830925903" available="true">
+      <price>3657</price>
+      <oldprice>7314</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="2931597204" available="true">
+      <price>3565</price>
+      <oldprice>7130</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3268404982" available="true">
+      <price>7188</price>
+      <oldprice>14376</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651498" available="true">
+      <price>3857</price>
+      <oldprice>7714</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651499" available="false">
+      <price>2502</price>
+      <oldprice>5004</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651500" available="false">
+      <price>2133</price>
+      <oldprice>4266</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651501" available="false">
+      <price>1836</price>
+      <oldprice>3672</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651502" available="false">
+      <price>2209</price>
+      <oldprice>4418</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651503" available="false">
+      <price>1189</price>
+      <oldprice>2378</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651504" available="false">
+      <price>3538</price>
+      <oldprice>7077</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651505" available="false">
+      <price>5772</price>
+      <oldprice>11544</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651506" available="true">
+      <price>7457</price>
+      <oldprice>14914</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651507" available="false">
+      <price>8255</price>
+      <oldprice>16510</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651508" available="false">
+      <price>1271</price>
+      <oldprice>2542</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651509" available="true">
+      <price>761</price>
+      <oldprice>1522</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651510" available="false">
+      <price>1923</price>
+      <oldprice>3846</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651511" available="false">
+      <price>973</price>
+      <oldprice>1946</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651512" available="true">
+      <price>2042</price>
+      <oldprice>4085</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651513" available="true">
+      <price>2042</price>
+      <oldprice>4085</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651514" available="true">
+      <price>3049</price>
+      <oldprice>6098</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651515" available="true">
+      <price>2731</price>
+      <oldprice>5462</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651516" available="true">
+      <price>1923</price>
+      <oldprice>3846</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651517" available="false">
+      <price>2519</price>
+      <oldprice>5038</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651518" available="false">
+      <price>3950</price>
+      <oldprice>7900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651519" available="false">
+      <price>2697</price>
+      <oldprice>5394</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651520" available="true">
+      <price>5311</price>
+      <oldprice>10622</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651521" available="true">
+      <price>1830</price>
+      <oldprice>3660</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651522" available="false">
+      <price>2135</price>
+      <oldprice>4270</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651523" available="false">
+      <price>3317</price>
+      <oldprice>6634</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651524" available="false">
+      <price>4704</price>
+      <oldprice>9408</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651525" available="true">
+      <price>6950</price>
+      <oldprice>13900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284651526" available="true">
+      <price>604</price>
+      <oldprice>1208</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284722471" available="false">
+      <price>3272</price>
+      <oldprice>6544</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739314" available="true">
+      <price>4830</price>
+      <oldprice>9660</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739315" available="true">
+      <price>5011</price>
+      <oldprice>10022</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739316" available="false">
+      <price>7188</price>
+      <oldprice>14376</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739317" available="false">
+      <price>7355</price>
+      <oldprice>14710</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739318" available="false">
+      <price>2019</price>
+      <oldprice>4039</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739319" available="false">
+      <price>2396</price>
+      <oldprice>4792</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739320" available="false">
+      <price>2124</price>
+      <oldprice>4248</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739321" available="false">
+      <price>2502</price>
+      <oldprice>5004</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739322" available="true">
+      <price>2387</price>
+      <oldprice>4774</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739323" available="true">
+      <price>2765</price>
+      <oldprice>5530</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739332" available="false">
+      <price>2518</price>
+      <oldprice>5036</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739333" available="false">
+      <price>2900</price>
+      <oldprice>5800</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739334" available="false">
+      <price>1827</price>
+      <oldprice>3654</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739335" available="false">
+      <price>2209</price>
+      <oldprice>4418</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739336" available="false">
+      <price>2253</price>
+      <oldprice>4506</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739337" available="false">
+      <price>2634</price>
+      <oldprice>5268</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739338" available="false">
+      <price>4220</price>
+      <oldprice>8440</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739339" available="false">
+      <price>4602</price>
+      <oldprice>9204</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739340" available="false">
+      <price>5018</price>
+      <oldprice>10036</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739341" available="false">
+      <price>5399</price>
+      <oldprice>10798</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739342" available="false">
+      <price>933</price>
+      <oldprice>1866</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739343" available="false">
+      <price>1051</price>
+      <oldprice>2102</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739345" available="true">
+      <price>4319</price>
+      <oldprice>8638</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739346" available="false">
+      <price>1980</price>
+      <oldprice>3960</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739347" available="false">
+      <price>2360</price>
+      <oldprice>4720</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739348" available="true">
+      <price>3623</price>
+      <oldprice>7246</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739349" available="true">
+      <price>3950</price>
+      <oldprice>7900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739350" available="true">
+      <price>1830</price>
+      <oldprice>3660</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739351" available="true">
+      <price>2201</price>
+      <oldprice>4402</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739352" available="false">
+      <price>4895</price>
+      <oldprice>9790</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739353" available="false">
+      <price>5275</price>
+      <oldprice>10550</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739354" available="false">
+      <price>2847</price>
+      <oldprice>5694</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739355" available="false">
+      <price>3230</price>
+      <oldprice>6460</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739356" available="false">
+      <price>3968</price>
+      <oldprice>7936</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739357" available="false">
+      <price>4297</price>
+      <oldprice>8594</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739358" available="false">
+      <price>4593</price>
+      <oldprice>9186</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739359" available="false">
+      <price>4961</price>
+      <oldprice>9922</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739360" available="false">
+      <price>6045</price>
+      <oldprice>12090</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739361" available="false">
+      <price>6436</price>
+      <oldprice>12872</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739362" available="false">
+      <price>2088</price>
+      <oldprice>4176</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739363" available="false">
+      <price>2459</price>
+      <oldprice>4918</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739364" available="false">
+      <price>2470</price>
+      <oldprice>4940</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739365" available="false">
+      <price>2870</price>
+      <oldprice>5740</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739366" available="false">
+      <price>1650</price>
+      <oldprice>3300</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739367" available="false">
+      <price>2028</price>
+      <oldprice>4056</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739368" available="true">
+      <price>1492</price>
+      <oldprice>2984</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739369" available="true">
+      <price>1870</price>
+      <oldprice>3740</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739370" available="true">
+      <price>1650</price>
+      <oldprice>3300</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739371" available="true">
+      <price>2028</price>
+      <oldprice>4056</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739372" available="true">
+      <price>1756</price>
+      <oldprice>3512</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739373" available="true">
+      <price>2133</price>
+      <oldprice>4266</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739374" available="true">
+      <price>2484</price>
+      <oldprice>4968</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739375" available="true">
+      <price>2860</price>
+      <oldprice>5720</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739376" available="true">
+      <price>3105</price>
+      <oldprice>6210</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739377" available="true">
+      <price>3437</price>
+      <oldprice>6874</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739378" available="true">
+      <price>1802</price>
+      <oldprice>3604</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739379" available="true">
+      <price>2178</price>
+      <oldprice>4356</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739380" available="true">
+      <price>1987</price>
+      <oldprice>3974</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739381" available="true">
+      <price>2368</price>
+      <oldprice>4736</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739382" available="false">
+      <price>1561</price>
+      <oldprice>3122</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739383" available="false">
+      <price>1943</price>
+      <oldprice>3886</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739384" available="true">
+      <price>2146</price>
+      <oldprice>4292</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739385" available="true">
+      <price>2528</price>
+      <oldprice>5056</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739386" available="true">
+      <price>2625</price>
+      <oldprice>5250</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739387" available="true">
+      <price>3006</price>
+      <oldprice>6012</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739388" available="true">
+      <price>6038</price>
+      <oldprice>12076</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739389" available="true">
+      <price>6197</price>
+      <oldprice>12394</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739390" available="false">
+      <price>6255</price>
+      <oldprice>12510</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739391" available="false">
+      <price>6659</price>
+      <oldprice>13318</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739392" available="true">
+      <price>2192</price>
+      <oldprice>4384</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739393" available="true">
+      <price>2572</price>
+      <oldprice>5144</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739394" available="false">
+      <price>792</price>
+      <oldprice>1584</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739395" available="false">
+      <price>906</price>
+      <oldprice>1812</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739396" available="true">
+      <price>281</price>
+      <oldprice>562</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739397" available="true">
+      <price>400</price>
+      <oldprice>800</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739398" available="false">
+      <price>3393</price>
+      <oldprice>6786</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739399" available="false">
+      <price>3751</price>
+      <oldprice>7502</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739400" available="false">
+      <price>2869</price>
+      <oldprice>5738</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739401" available="false">
+      <price>3277</price>
+      <oldprice>6555</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739402" available="false">
+      <price>3411</price>
+      <oldprice>6822</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739403" available="false">
+      <price>3779</price>
+      <oldprice>7558</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739404" available="false">
+      <price>3822</price>
+      <oldprice>7644</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739405" available="false">
+      <price>4190</price>
+      <oldprice>8380</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739406" available="false">
+      <price>2784</price>
+      <oldprice>5568</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739407" available="false">
+      <price>3166</price>
+      <oldprice>6332</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739408" available="true">
+      <price>2019</price>
+      <oldprice>4039</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739409" available="true">
+      <price>2396</price>
+      <oldprice>4792</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739410" available="true">
+      <price>2019</price>
+      <oldprice>4039</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739411" available="true">
+      <price>2396</price>
+      <oldprice>4792</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739412" available="true">
+      <price>3450</price>
+      <oldprice>6900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739413" available="true">
+      <price>3752</price>
+      <oldprice>7505</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739414" available="false">
+      <price>3103</price>
+      <oldprice>6206</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739415" available="false">
+      <price>3485</price>
+      <oldprice>6970</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739416" available="false">
+      <price>3529</price>
+      <oldprice>7058</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739417" available="false">
+      <price>3910</price>
+      <oldprice>7820</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739418" available="false">
+      <price>7763</price>
+      <oldprice>15526</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739419" available="false">
+      <price>7989</price>
+      <oldprice>15978</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739420" available="true">
+      <price>9315</price>
+      <oldprice>18630</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739421" available="true">
+      <price>9425</price>
+      <oldprice>18850</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739422" available="true">
+      <price>2351</price>
+      <oldprice>4702</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739423" available="true">
+      <price>2731</price>
+      <oldprice>5462</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739424" available="true">
+      <price>1663</price>
+      <oldprice>3326</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739425" available="true">
+      <price>2032</price>
+      <oldprice>4064</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739426" available="false">
+      <price>2906</price>
+      <oldprice>5812</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739427" available="false">
+      <price>3163</price>
+      <oldprice>6326</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739428" available="false">
+      <price>4600</price>
+      <oldprice>9200</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739429" available="false">
+      <price>4704</price>
+      <oldprice>9408</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739430" available="false">
+      <price>5463</price>
+      <oldprice>10926</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739431" available="false">
+      <price>5475</price>
+      <oldprice>10950</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739433" available="true">
+      <price>10060</price>
+      <oldprice>20120</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739434" available="true">
+      <price>2025</price>
+      <oldprice>4050</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739435" available="true">
+      <price>2424</price>
+      <oldprice>4848</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739436" available="false">
+      <price>636</price>
+      <oldprice>1272</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739437" available="false">
+      <price>749</price>
+      <oldprice>1498</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739438" available="true">
+      <price>1808</price>
+      <oldprice>3616</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739439" available="true">
+      <price>2186</price>
+      <oldprice>4372</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739440" available="true">
+      <price>2598</price>
+      <oldprice>5196</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739441" available="true">
+      <price>2975</price>
+      <oldprice>5950</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739442" available="true">
+      <price>2359</price>
+      <oldprice>4718</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739443" available="true">
+      <price>2740</price>
+      <oldprice>5480</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739444" available="true">
+      <price>1560</price>
+      <oldprice>3120</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739445" available="true">
+      <price>1929</price>
+      <oldprice>3858</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739446" available="true">
+      <price>4313</price>
+      <oldprice>8626</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739447" available="true">
+      <price>4447</price>
+      <oldprice>8894</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739448" available="true">
+      <price>3163</price>
+      <oldprice>6326</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739449" available="true">
+      <price>3526</price>
+      <oldprice>7052</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739450" available="true">
+      <price>1208</price>
+      <oldprice>2416</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739451" available="true">
+      <price>1310</price>
+      <oldprice>2620</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739456" available="false">
+      <price>625</price>
+      <oldprice>1250</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739457" available="false">
+      <price>747</price>
+      <oldprice>1494</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739458" available="true">
+      <price>2479</price>
+      <oldprice>4958</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739459" available="true">
+      <price>2880</price>
+      <oldprice>5760</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739460" available="true">
+      <price>845</price>
+      <oldprice>1690</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739461" available="true">
+      <price>958</price>
+      <oldprice>1916</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739462" available="true">
+      <price>1241</price>
+      <oldprice>2482</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739463" available="true">
+      <price>1358</price>
+      <oldprice>2716</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739464" available="true">
+      <price>2040</price>
+      <oldprice>4080</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739465" available="true">
+      <price>2421</price>
+      <oldprice>4842</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739466" available="true">
+      <price>2253</price>
+      <oldprice>4506</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739467" available="true">
+      <price>2634</price>
+      <oldprice>5268</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739468" available="true">
+      <price>1987</price>
+      <oldprice>3974</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739469" available="true">
+      <price>2368</price>
+      <oldprice>4736</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739470" available="true">
+      <price>1508</price>
+      <oldprice>3016</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739471" available="true">
+      <price>1890</price>
+      <oldprice>3780</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739472" available="true">
+      <price>2465</price>
+      <oldprice>4930</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739473" available="true">
+      <price>2847</price>
+      <oldprice>5694</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739474" available="false">
+      <price>3050</price>
+      <oldprice>6100</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739475" available="false">
+      <price>3432</price>
+      <oldprice>6864</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739476" available="true">
+      <price>3105</price>
+      <oldprice>6210</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739477" available="true">
+      <price>3485</price>
+      <oldprice>6970</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739478" available="true">
+      <price>1455</price>
+      <oldprice>2910</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739479" available="true">
+      <price>1836</price>
+      <oldprice>3672</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739480" available="true">
+      <price>5635</price>
+      <oldprice>11270</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739481" available="true">
+      <price>5845</price>
+      <oldprice>11690</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739482" available="true">
+      <price>2146</price>
+      <oldprice>4292</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739483" available="true">
+      <price>2528</price>
+      <oldprice>5056</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739485" available="true">
+      <price>5405</price>
+      <oldprice>10810</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739487" available="true">
+      <price>6855</price>
+      <oldprice>13710</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739490" available="true">
+      <price>1575</price>
+      <oldprice>3150</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739491" available="true">
+      <price>1960</price>
+      <oldprice>3921</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739492" available="true">
+      <price>1927</price>
+      <oldprice>3854</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739493" available="true">
+      <price>2307</price>
+      <oldprice>4614</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739494" available="true">
+      <price>1070</price>
+      <oldprice>2140</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739495" available="true">
+      <price>1185</price>
+      <oldprice>2370</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739496" available="true">
+      <price>1663</price>
+      <oldprice>3326</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739497" available="true">
+      <price>2032</price>
+      <oldprice>4064</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739498" available="true">
+      <price>930</price>
+      <oldprice>1861</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739499" available="true">
+      <price>1048</price>
+      <oldprice>2096</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739500" available="true">
+      <price>1827</price>
+      <oldprice>3654</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739501" available="true">
+      <price>2209</price>
+      <oldprice>4418</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739502" available="true">
+      <price>2465</price>
+      <oldprice>4930</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739503" available="true">
+      <price>2847</price>
+      <oldprice>5694</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739504" available="true">
+      <price>3278</price>
+      <oldprice>6556</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739505" available="true">
+      <price>3644</price>
+      <oldprice>7288</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739506" available="true">
+      <price>3968</price>
+      <oldprice>7936</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739507" available="true">
+      <price>4283</price>
+      <oldprice>8566</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739508" available="true">
+      <price>1556</price>
+      <oldprice>3112</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739509" available="true">
+      <price>1936</price>
+      <oldprice>3872</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739510" available="true">
+      <price>5175</price>
+      <oldprice>10350</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739511" available="true">
+      <price>5325</price>
+      <oldprice>10650</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739512" available="true">
+      <price>3450</price>
+      <oldprice>6900</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3284739513" available="true">
+      <price>3676</price>
+      <oldprice>7352</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369008" available="true">
+      <price>3853</price>
+      <oldprice>7706</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369009" available="true">
+      <price>4176</price>
+      <oldprice>8352</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369010" available="true">
+      <price>10925</price>
+      <oldprice>21850</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369011" available="true">
+      <price>10925</price>
+      <oldprice>21850</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369013" available="true">
+      <price>5243</price>
+      <oldprice>10486</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369015" available="true">
+      <price>8810</price>
+      <oldprice>17620</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369017" available="true">
+      <price>8973</price>
+      <oldprice>17946</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369019" available="true">
+      <price>11689</price>
+      <oldprice>23378</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369020" available="true">
+      <price>770</price>
+      <oldprice>1540</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+    <offer id="3294369021" available="true">
+      <price>888</price>
+      <oldprice>1777</oldprice>
+      <currencyId>UAH</currencyId>
+    </offer>
+  </offers>
 </shop>
