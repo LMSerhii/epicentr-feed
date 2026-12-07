@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 12:27">
+<yml_catalog date="2026-12-07 16:07">
   <offers>
     <offer id="OR|YCS3523||0059" available="false">
       <price>3605</price>
@@ -581,10 +581,6 @@
       <price>35</price>
       <price_old>40</price_old>
     </offer>
-    <offer id="K0012T|000655" available="false">
-      <price>1065</price>
-      <price_old>1303</price_old>
-    </offer>
     <offer id="К0010T000609" available="true">
       <price>923</price>
       <price_old>1231</price_old>
@@ -848,9 +844,9 @@
       <price>1134</price>
       <price_old>2268</price_old>
     </offer>
-    <offer id="GRAPC8HS/4-2||00059" available="false">
-      <price>3340</price>
-      <price_old>6680</price_old>
+    <offer id="GRAPC8HS/4-2||00059" available="true">
+      <price>3494</price>
+      <price_old>6988</price_old>
     </offer>
     <offer id="GRAPC8HS/4-1||00044" available="true">
       <price>2625</price>
@@ -3200,6 +3196,10 @@
     <offer id="К2Б" available="true">
       <price>1185</price>
       <price_old>1386</price_old>
+    </offer>
+    <offer id="К0012Т|000655" available="false">
+      <price>1065</price>
+      <price_old>1303</price_old>
     </offer>
   </offers>
 </yml_catalog>
