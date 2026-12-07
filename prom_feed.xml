@@ -3090,9 +3090,9 @@
     </item>
     <item id="2795080700">
       <name>Аккумуляторная цепная пила GRAND АПЦ‑8HS/4‑2 (HIGH SPEED)</name>
-      <available>false</available>
-      <price>3508</price>
-      <oldprice>7016</oldprice>
+      <available>true</available>
+      <price>3680</price>
+      <oldprice>7360</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2795083519">
@@ -3167,9 +3167,9 @@
     </item>
     <item id="2795141655">
       <name>Аккумуляторная цепная пила GRAND АПЦ‑8HS/4‑2 (HIGH SPEED)</name>
-      <available>false</available>
-      <price>3857</price>
-      <oldprice>7714</oldprice>
+      <available>true</available>
+      <price>4017</price>
+      <oldprice>8034</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2795141656">
