@@ -1,0 +1,726 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<shop>
+  <items>
+    <item id="ЯШК-З-0,55">
+      <name>Искусственная елка Сказка зеленая 0,55 м</name>
+      <available>true</available>
+      <price>328</price>
+      <oldprice>547</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-З-0,75">
+      <name>Искусственная елка Сказка зеленая 0,75 м</name>
+      <available>true</available>
+      <price>384</price>
+      <oldprice>640</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-З-1,00">
+      <name>Искусственная елка Сказка зеленая 1 м</name>
+      <available>true</available>
+      <price>632</price>
+      <oldprice>1053</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-З-1,30">
+      <name>Искусственная елка Сказка зеленая 1,3 м</name>
+      <available>true</available>
+      <price>800</price>
+      <oldprice>1333</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-З-1,50">
+      <name>Искусственная елка Сказка зеленая 1,5 м</name>
+      <available>true</available>
+      <price>1016</price>
+      <oldprice>1693</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-З-1,80">
+      <name>Искусственная елка Сказка зеленая 1,8 м</name>
+      <available>true</available>
+      <price>1456</price>
+      <oldprice>2427</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-З-2,00">
+      <name>Искусственная елка Сказка зеленая 2 м</name>
+      <available>true</available>
+      <price>1704</price>
+      <oldprice>2840</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-З-2,20">
+      <name>Искусственная елка Сказка зеленая 2,2 м</name>
+      <available>true</available>
+      <price>1888</price>
+      <oldprice>3147</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-З-3,00">
+      <name>Искусственная елка Сказка зеленая 3 м</name>
+      <available>true</available>
+      <price>4096</price>
+      <oldprice>6827</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-0,55">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 0,55 м</name>
+      <available>true</available>
+      <price>272</price>
+      <oldprice>453</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-0,75">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 0,75 м</name>
+      <available>true</available>
+      <price>328</price>
+      <oldprice>547</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-1,00">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 1 м</name>
+      <available>true</available>
+      <price>560</price>
+      <oldprice>933</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-1,30">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 1,3 м</name>
+      <available>true</available>
+      <price>752</price>
+      <oldprice>1253</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-1,50">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 1,5 м</name>
+      <available>true</available>
+      <price>904</price>
+      <oldprice>1507</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-1,80">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 1,8 м</name>
+      <available>true</available>
+      <price>1272</price>
+      <oldprice>2120</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-2,00">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 2 м</name>
+      <available>true</available>
+      <price>1456</price>
+      <oldprice>2427</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-2,20">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 2,2 м</name>
+      <available>true</available>
+      <price>1768</price>
+      <oldprice>2947</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-2,50">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 2,5 м</name>
+      <available>true</available>
+      <price>2856</price>
+      <oldprice>4760</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-3,00">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 3 м</name>
+      <available>true</available>
+      <price>4304</price>
+      <oldprice>7173</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-4,00">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 4 м</name>
+      <available>true</available>
+      <price>13528</price>
+      <oldprice>22547</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-БК-5,00">
+      <name>Искусственная елка Сказка зеленая с белыми кончиками 5 м</name>
+      <available>true</available>
+      <price>25048</price>
+      <oldprice>41747</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-Б-1,00">
+      <name>Искусственная елка Сказка белая 1 м</name>
+      <available>true</available>
+      <price>736</price>
+      <oldprice>1227</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-Б-1,30">
+      <name>Искусственная елка Сказка белая 1,3 м</name>
+      <available>true</available>
+      <price>944</price>
+      <oldprice>1573</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-Б-1,50">
+      <name>Искусственная елка Сказка белая 1,5 м</name>
+      <available>true</available>
+      <price>1216</price>
+      <oldprice>2027</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-Б-1,80">
+      <name>Искусственная елка Сказка белая 1,8 м</name>
+      <available>true</available>
+      <price>1824</price>
+      <oldprice>3040</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-Б-2,00">
+      <name>Искусственная елка Сказка белая 2 м</name>
+      <available>true</available>
+      <price>2032</price>
+      <oldprice>3387</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШК-Б-2,20">
+      <name>Искусственная елка Сказка белая 2,2 м</name>
+      <available>true</available>
+      <price>2240</price>
+      <oldprice>3733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШЛ-БК-1,00">
+      <name>Искусственная елка Лидия (Снежная королева) зеленая с белыми кончиками 1 м</name>
+      <available>true</available>
+      <price>704</price>
+      <oldprice>1173</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШЛ-БК-1,30">
+      <name>Искусственная елка Лидия (Снежная королева) зеленая с белыми кончиками 1,3 м</name>
+      <available>true</available>
+      <price>888</price>
+      <oldprice>1480</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШЛ-БК-1,50">
+      <name>Искусственная елка Лидия (Снежная королева) зеленая с белыми кончиками 1,5 м</name>
+      <available>true</available>
+      <price>1136</price>
+      <oldprice>1893</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШЛ-БК-1,80">
+      <name>Искусственная елка Лидия (Снежная королева) зеленая с белыми кончиками 1,8 м</name>
+      <available>true</available>
+      <price>1712</price>
+      <oldprice>2853</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШЛ-БК-2,00">
+      <name>Искусственная елка Лидия (Снежная королева) зеленая с белыми кончиками 2 м</name>
+      <available>true</available>
+      <price>1960</price>
+      <oldprice>3267</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШЛ-БК-2,20">
+      <name>Искусственная елка Лидия (Снежная королева) зеленая с белыми кончиками 2,2 м</name>
+      <available>true</available>
+      <price>2216</price>
+      <oldprice>3693</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЯШЛ-БК-2,50">
+      <name>Искусственная елка Лидия (Снежная королева) зеленая с белыми кончиками 2,5 м</name>
+      <available>true</available>
+      <price>3320</price>
+      <oldprice>5533</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЕШ-Р-1,30">
+      <name>Искусственная елка Европейская с шишками зеленая с белыми кончиками 1,3 м</name>
+      <available>true</available>
+      <price>1096</price>
+      <oldprice>1827</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЕШ-Р-1,50">
+      <name>Искусственная елка Европейская с шишками зеленая с белыми кончиками 1,5 м</name>
+      <available>true</available>
+      <price>1456</price>
+      <oldprice>2427</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЕШ-Р-1,80">
+      <name>Искусственная елка Европейская с шишками зеленая с белыми кончиками 1,8 м</name>
+      <available>true</available>
+      <price>2216</price>
+      <oldprice>3693</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЕШ-Р-2,00">
+      <name>Искусственная елка Европейская с шишками зеленая с белыми кончиками 2 м</name>
+      <available>true</available>
+      <price>2528</price>
+      <oldprice>4213</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЕШ-Р-2,20">
+      <name>Искусственная елка Европейская с шишками зеленая с белыми кончиками 2,2 м</name>
+      <available>true</available>
+      <price>2840</price>
+      <oldprice>4733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЕШ-Р-2,5">
+      <name>Искусственная елка Европейская с шишками зеленая с белыми кончиками 2,5 м</name>
+      <available>true</available>
+      <price>4400</price>
+      <oldprice>7333</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="РШК -1,3">
+      <name>Искусственная елка Рождественская с шишкой и калиной зеленая 1,3 м</name>
+      <available>true</available>
+      <price>1200</price>
+      <oldprice>2000</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="РШК -1,5">
+      <name>Искусственная елка Рождественская с шишкой и калиной зеленая 1,5 м</name>
+      <available>true</available>
+      <price>1712</price>
+      <oldprice>2853</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="РШК -1,8">
+      <name>Искусственная елка Рождественская с шишкой и калиной зеленая 1,8 м</name>
+      <available>true</available>
+      <price>2336</price>
+      <oldprice>3893</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="РШК -2,0">
+      <name>Искусственная елка Рождественская с шишкой и калиной зеленая 2 м</name>
+      <available>true</available>
+      <price>2712</price>
+      <oldprice>4520</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="РШК -2,2">
+      <name>Искусственная елка Рождественская с шишкой и калиной зеленая 2,2 м</name>
+      <available>true</available>
+      <price>2968</price>
+      <oldprice>4947</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЗЛ8-1,5">
+      <name>Искусственная елка Буковельская литая №8 зеленая / голубая 1,5 м</name>
+      <available>true</available>
+      <price>2840</price>
+      <oldprice>4733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЗЛ8-1,8">
+      <name>Искусственная елка Буковельская литая №8 зеленая / голубая 1,8 м</name>
+      <available>true</available>
+      <price>3440</price>
+      <oldprice>5733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЗЛ8-2,1">
+      <name>Искусственная елка Буковельская литая №8 зеленая / голубая 2,1 м</name>
+      <available>true</available>
+      <price>5352</price>
+      <oldprice>8920</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЗЛ8-2,3">
+      <name>Искусственная елка Буковельская литая №8 зеленая / голубая 2,3 м</name>
+      <available>true</available>
+      <price>7400</price>
+      <oldprice>12333</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЗЛ8-2,5">
+      <name>Искусственная елка Буковельская литая №8 зеленая / голубая 2,5 м</name>
+      <available>true</available>
+      <price>10576</price>
+      <oldprice>17627</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КЛЗ(Г)18-1,5">
+      <name>Искусственная елка Ковалевская VIP литая №18 зеленая / голубая 1,5 м</name>
+      <available>true</available>
+      <price>3440</price>
+      <oldprice>5733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КЛЗ(Г)18-1,8">
+      <name>Искусственная елка Ковалевская VIP литая №18 зеленая / голубая 1,8 м</name>
+      <available>true</available>
+      <price>4696</price>
+      <oldprice>7827</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КЛЗ(Г)18-2,1">
+      <name>Искусственная елка Ковалевская VIP литая №18 зеленая / голубая 2,1 м</name>
+      <available>true</available>
+      <price>6608</price>
+      <oldprice>11013</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КЛЗ(Г)18-2,3">
+      <name>Искусственная елка Ковалевская VIP литая №18 зеленая / голубая 2,3 м</name>
+      <available>true</available>
+      <price>8064</price>
+      <oldprice>13440</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КЛЗ(Г)18-2,5">
+      <name>Искусственная елка Ковалевская VIP литая №18 зеленая / голубая 2,5 м</name>
+      <available>true</available>
+      <price>12424</price>
+      <oldprice>20707</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КСЛ18-1,5">
+      <name>Искусственная елка Ковалевская VIP заснеженная литая №18 1,5 м</name>
+      <available>true</available>
+      <price>4696</price>
+      <oldprice>7827</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КСЛ18-1,8">
+      <name>Искусственная елка Ковалевская VIP заснеженная литая №18 1,8 м</name>
+      <available>true</available>
+      <price>5952</price>
+      <oldprice>9920</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КСЛ18-2,1">
+      <name>Искусственная елка Ковалевская VIP заснеженная литая №18 2,1 м</name>
+      <available>true</available>
+      <price>8656</price>
+      <oldprice>14427</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КСЛ18-2,3">
+      <name>Искусственная елка Ковалевская VIP заснеженная литая №18 2,3 м</name>
+      <available>true</available>
+      <price>9912</price>
+      <oldprice>16520</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="КСЛ18-2,5">
+      <name>Искусственная елка Ковалевская VIP заснеженная литая №18 2,5 м</name>
+      <available>true</available>
+      <price>15480</price>
+      <oldprice>25800</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВЗЛ-1,5">
+      <name>Искусственная елка Венская литая зеленая 1,5 м</name>
+      <available>true</available>
+      <price>2840</price>
+      <oldprice>4733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВЗЛ-1,8">
+      <name>Искусственная елка Венская литая зеленая 1,8 м</name>
+      <available>true</available>
+      <price>3440</price>
+      <oldprice>5733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВЗЛ-2,1">
+      <name>Искусственная елка Венская литая зеленая 2,1 м</name>
+      <available>true</available>
+      <price>5352</price>
+      <oldprice>8920</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВЗЛ-2,3">
+      <name>Искусственная елка Венская литая зеленая 2,3 м</name>
+      <available>true</available>
+      <price>7824</price>
+      <oldprice>13040</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВЗЛ-2,5">
+      <name>Искусственная елка Венская литая зеленая 2,5 м</name>
+      <available>true</available>
+      <price>11288</price>
+      <oldprice>18813</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВСЛ-1,5">
+      <name>Искусственная елка Венская заснеженная литая 1,5 м</name>
+      <available>true</available>
+      <price>4400</price>
+      <oldprice>7333</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВСЛ-1,8">
+      <name>Искусственная елка Венская заснеженная литая 1,8 м</name>
+      <available>true</available>
+      <price>5656</price>
+      <oldprice>9427</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВСЛ-2,1">
+      <name>Искусственная елка Венская заснеженная литая 2,1 м</name>
+      <available>true</available>
+      <price>7704</price>
+      <oldprice>12840</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВСЛ-2,3">
+      <name>Искусственная елка Венская заснеженная литая 2,3 м</name>
+      <available>true</available>
+      <price>10392</price>
+      <oldprice>17320</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВСЛ-2,5">
+      <name>Искусственная елка Венская заснеженная литая 2,5 м</name>
+      <available>true</available>
+      <price>14880</price>
+      <oldprice>24800</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛЗ(Г)16-1,5">
+      <name>Искусственная елка Бельгийская литая №16 зеленая / голубая 1,5 м</name>
+      <available>true</available>
+      <price>3440</price>
+      <oldprice>5733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛЗ(Г)16-1,8">
+      <name>Искусственная елка Бельгийская литая №16 зеленая / голубая 1,8 м</name>
+      <available>true</available>
+      <price>4696</price>
+      <oldprice>7827</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛЗ(Г)16-2,1">
+      <name>Искусственная елка Бельгийская литая №16 зеленая / голубая 2,1 м</name>
+      <available>true</available>
+      <price>6608</price>
+      <oldprice>11013</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛЗ(Г)16-2,3">
+      <name>Искусственная елка Бельгийская литая №16 зеленая / голубая 2,3 м</name>
+      <available>true</available>
+      <price>8064</price>
+      <oldprice>13440</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛЗ(Г)16-2,5">
+      <name>Искусственная елка Бельгийская литая №16 зеленая / голубая 2,5 м</name>
+      <available>true</available>
+      <price>12424</price>
+      <oldprice>20707</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛС16-1,5">
+      <name>Искусственная елка Бельгийская заснеженная литая №16 1,5 м</name>
+      <available>true</available>
+      <price>4696</price>
+      <oldprice>7827</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛС16-1,8">
+      <name>Искусственная елка Бельгийская заснеженная литая №16 1,8 м</name>
+      <available>true</available>
+      <price>5952</price>
+      <oldprice>9920</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛС16-2,1">
+      <name>Искусственная елка Бельгийская заснеженная литая №16 2,1 м</name>
+      <available>true</available>
+      <price>8656</price>
+      <oldprice>14427</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛС16-2,3">
+      <name>Искусственная елка Бельгийская заснеженная литая №16 2,3 м</name>
+      <available>true</available>
+      <price>10216</price>
+      <oldprice>17027</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="БЛС16-2,5">
+      <name>Искусственная елка Бельгийская заснеженная литая №16 2,5 м</name>
+      <available>true</available>
+      <price>15480</price>
+      <oldprice>25800</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВС-1,5">
+      <name>Искусственная елка Виктория заснеженная 1,5 м</name>
+      <available>true</available>
+      <price>2208</price>
+      <oldprice>3680</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВС-1,8">
+      <name>Искусственная елка Виктория заснеженная 1,8 м</name>
+      <available>true</available>
+      <price>3112</price>
+      <oldprice>5187</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВС-2,0">
+      <name>Искусственная елка Виктория заснеженная 2 м</name>
+      <available>true</available>
+      <price>3656</price>
+      <oldprice>6093</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВС-2,2">
+      <name>Искусственная елка Виктория заснеженная 2,2 м</name>
+      <available>true</available>
+      <price>4352</price>
+      <oldprice>7253</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ВС-2,5">
+      <name>Искусственная елка Виктория заснеженная 2,5 м</name>
+      <available>true</available>
+      <price>5816</price>
+      <oldprice>9693</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ14-1,5">
+      <name>Искусственная сосна литая №14 зеленая 1,5 м</name>
+      <available>true</available>
+      <price>2840</price>
+      <oldprice>4733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ14-1,8">
+      <name>Искусственная сосна литая №14 зеленая 1,8 м</name>
+      <available>true</available>
+      <price>3472</price>
+      <oldprice>5787</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ14-2,1">
+      <name>Искусственная сосна литая №14 зеленая 2,1 м</name>
+      <available>true</available>
+      <price>5352</price>
+      <oldprice>8920</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ14-2,3">
+      <name>Искусственная сосна литая №14 зеленая 2,3 м</name>
+      <available>true</available>
+      <price>7704</price>
+      <oldprice>12840</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ14-2,5">
+      <name>Искусственная сосна литая №14 зеленая 2,5 м</name>
+      <available>true</available>
+      <price>10992</price>
+      <oldprice>18320</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ5-1,1">
+      <name>Искусственная ель Смерека №5 зеленая 1,1 м</name>
+      <available>true</available>
+      <price>1944</price>
+      <oldprice>3240</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ5-1,3">
+      <name>Искусственная ель Смерека №5 зеленая 1,3 м</name>
+      <available>true</available>
+      <price>2240</price>
+      <oldprice>3733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ5-1,5">
+      <name>Искусственная ель Смерека №5 зеленая 1,5 м</name>
+      <available>true</available>
+      <price>2840</price>
+      <oldprice>4733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ5-1,8">
+      <name>Искусственная ель Смерека №5 зеленая 1,8 м</name>
+      <available>true</available>
+      <price>3496</price>
+      <oldprice>5827</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ5-2,1">
+      <name>Искусственная ель Смерека №5 зеленая 2,1 м</name>
+      <available>true</available>
+      <price>5592</price>
+      <oldprice>9320</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ5-2,3">
+      <name>Искусственная ель Смерека №5 зеленая 2,3 м</name>
+      <available>true</available>
+      <price>8000</price>
+      <oldprice>13333</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="СЛЗ5-2,5">
+      <name>Искусственная ель Смерека №5 зеленая 2,5 м</name>
+      <available>true</available>
+      <price>10992</price>
+      <oldprice>18320</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЛЗГ-0,7">
+      <name>Искусственная елка литая в горшке зеленая 0,7 м</name>
+      <available>true</available>
+      <price>1328</price>
+      <oldprice>2213</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЛЗГ-0,9">
+      <name>Искусственная елка литая в горшке зеленая 0,9 м</name>
+      <available>true</available>
+      <price>1712</price>
+      <oldprice>2853</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЛЗГ-1,1">
+      <name>Искусственная елка литая в горшке зеленая 1,1 м</name>
+      <available>true</available>
+      <price>2216</price>
+      <oldprice>3693</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЛСГ-0,7">
+      <name>Искусственная елка литая в горшке заснеженная 0,7 м</name>
+      <available>true</available>
+      <price>2024</price>
+      <oldprice>3373</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЛСГ-0,9">
+      <name>Искусственная елка литая в горшке заснеженная 0,9 м</name>
+      <available>true</available>
+      <price>2336</price>
+      <oldprice>3893</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="ЛСГ-1,1">
+      <name>Искусственная елка литая в горшке заснеженная 1,1 м</name>
+      <available>true</available>
+      <price>2840</price>
+      <oldprice>4733</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+  </items>
+</shop>
