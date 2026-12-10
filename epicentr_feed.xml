@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 16:09">
+<yml_catalog date="2026-12-10 23:40">
   <offers>
     <offer id="OR|YCS3523||0059" available="false">
       <price>3605</price>
@@ -45,7 +45,7 @@
       <price>3238</price>
       <price_old>6477</price_old>
     </offer>
-    <offer id="OR|ELAKB20/4||0013" available="false">
+    <offer id="OR|ELAKB20/4||0013" available="true">
       <price>887</price>
       <price_old>1774</price_old>
     </offer>
@@ -73,7 +73,7 @@
       <price>376</price>
       <price_old>752</price_old>
     </offer>
-    <offer id="ELAKB20/4||0013" available="false">
+    <offer id="ELAKB20/4||0013" available="true">
       <price>776</price>
       <price_old>1552</price_old>
     </offer>
@@ -852,13 +852,13 @@
       <price>2625</price>
       <price_old>5250</price_old>
     </offer>
-    <offer id="GRAPC6М/2-2||00034" available="false">
-      <price>1756</price>
-      <price_old>3512</price_old>
+    <offer id="GRAPC6М/2-2||00034" available="true">
+      <price>1858</price>
+      <price_old>3716</price_old>
     </offer>
-    <offer id="GRAPC6М/2-1||00025" available="false">
-      <price>1347</price>
-      <price_old>2694</price_old>
+    <offer id="GRAPC6М/2-1||00025" available="true">
+      <price>1449</price>
+      <price_old>2898</price_old>
     </offer>
     <offer id="GRAPC20/8-0|0028.0" available="false">
       <price>132</price>
