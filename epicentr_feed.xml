@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-10 23:40">
+<yml_catalog date="2026-12-11 10:50">
   <offers>
     <offer id="OR|YCS3523||0059" available="false">
       <price>3605</price>
@@ -326,8 +326,8 @@
       <price_old>14354</price_old>
     </offer>
     <offer id="GRAG700BL HSbase||0038" available="true">
-      <price>1104</price>
-      <price_old>1648</price_old>
+      <price>2292</price>
+      <price_old>4584</price_old>
     </offer>
     <offer id="GRAG1100UBL/8||0090" available="true">
       <price>5106</price>
@@ -362,8 +362,8 @@
       <price_old>10990</price_old>
     </offer>
     <offer id="OR|GRAG700BL HSbase||0038" available="true">
-      <price>1104</price>
-      <price_old>1648</price_old>
+      <price>2680</price>
+      <price_old>5360</price_old>
     </offer>
     <offer id="GRAG700BL HS||0084" available="true">
       <price>4782</price>
