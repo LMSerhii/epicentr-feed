@@ -5041,5 +5041,82 @@
       <oldprice>1806</oldprice>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="1269232914">
+      <name>Секатор аккумуляторный СА-21BL PRO (BRUSHLESS) | GRAND</name>
+      <available>false</available>
+      <price>3927</price>
+      <oldprice>7855</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="1855213632">
+      <name>Секатор аккумуляторный СА-21BL PRO (BRUSHLESS) | GRAND | ORIGINAL</name>
+      <available>false</available>
+      <price>4308</price>
+      <oldprice>8616</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="2789155094">
+      <name>Аккумуляторная ударная дрель-шуруповёрт GRAND ДА-20/13 UBL HS-1 (BRUSHLESS) | ORIGINAL</name>
+      <available>true</available>
+      <price>4088</price>
+      <oldprice>8177</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739326">
+      <name>Аккумуляторная дрель-шуруповерт ДА-20/50 BL/DFR | GRAND</name>
+      <available>true</available>
+      <price>2488</price>
+      <oldprice>4976</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739327">
+      <name>Аккумуляторная дрель-шуруповерт ДА-20/50 BL/DFR | GRAND | ORIGINAL</name>
+      <available>true</available>
+      <price>2865</price>
+      <oldprice>5730</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739328">
+      <name>Аккумуляторная дрель-шуруповерт Grand ДА-20/50 UBL-1</name>
+      <available>true</available>
+      <price>2004</price>
+      <oldprice>4008</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739329">
+      <name>Аккумуляторная дрель-шуруповерт Grand ДА-20/50 UBL-1 | ORIGINAL</name>
+      <available>true</available>
+      <price>2382</price>
+      <oldprice>4764</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739330">
+      <name>Аккумуляторная дрель-шуруповерт Grand ДА-20/50 UBL</name>
+      <available>true</available>
+      <price>2542</price>
+      <oldprice>5084</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739331">
+      <name>Аккумуляторная дрель-шуруповерт Grand ДА-20/50 UBL | ORIGINAL</name>
+      <available>true</available>
+      <price>2919</price>
+      <oldprice>5838</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739488">
+      <name>Аккумуляторный гайковерт АГ-700BL HS base (без АКБ и ЗУ) | GRAND</name>
+      <available>true</available>
+      <price>2265</price>
+      <oldprice>4530</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739489">
+      <name>Аккумуляторный гайковерт АГ-700BL HS base (без АКБ и ЗУ) | GRAND | ORIGINAL</name>
+      <available>true</available>
+      <price>2641</price>
+      <oldprice>5282</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
   </items>
 </shop>
