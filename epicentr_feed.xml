@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-07 12:27">
+<yml_catalog date="2026-12-11 11:30">
   <offers>
     <offer id="OR|YCS3523||0059" available="false">
       <price>3605</price>
@@ -45,7 +45,7 @@
       <price>3238</price>
       <price_old>6477</price_old>
     </offer>
-    <offer id="OR|ELAKB20/4||0013" available="false">
+    <offer id="OR|ELAKB20/4||0013" available="true">
       <price>887</price>
       <price_old>1774</price_old>
     </offer>
@@ -73,7 +73,7 @@
       <price>376</price>
       <price_old>752</price_old>
     </offer>
-    <offer id="ELAKB20/4||0013" available="false">
+    <offer id="ELAKB20/4||0013" available="true">
       <price>776</price>
       <price_old>1552</price_old>
     </offer>
@@ -326,8 +326,8 @@
       <price_old>14354</price_old>
     </offer>
     <offer id="GRAG700BL HSbase||0038" available="true">
-      <price>1104</price>
-      <price_old>1648</price_old>
+      <price>2292</price>
+      <price_old>4584</price_old>
     </offer>
     <offer id="GRAG1100UBL/8||0090" available="true">
       <price>5106</price>
@@ -362,8 +362,8 @@
       <price_old>10990</price_old>
     </offer>
     <offer id="OR|GRAG700BL HSbase||0038" available="true">
-      <price>1104</price>
-      <price_old>1648</price_old>
+      <price>2680</price>
+      <price_old>5360</price_old>
     </offer>
     <offer id="GRAG700BL HS||0084" available="true">
       <price>4782</price>
@@ -580,10 +580,6 @@
     <offer id="ДР5901020|001" available="true">
       <price>35</price>
       <price_old>40</price_old>
-    </offer>
-    <offer id="K0012T|000655" available="false">
-      <price>1065</price>
-      <price_old>1303</price_old>
     </offer>
     <offer id="К0010T000609" available="true">
       <price>923</price>
@@ -848,21 +844,21 @@
       <price>1134</price>
       <price_old>2268</price_old>
     </offer>
-    <offer id="GRAPC8HS/4-2||00059" available="false">
-      <price>3340</price>
-      <price_old>6680</price_old>
+    <offer id="GRAPC8HS/4-2||00059" available="true">
+      <price>3494</price>
+      <price_old>6988</price_old>
     </offer>
     <offer id="GRAPC8HS/4-1||00044" available="true">
       <price>2625</price>
       <price_old>5250</price_old>
     </offer>
-    <offer id="GRAPC6М/2-2||00034" available="false">
-      <price>1756</price>
-      <price_old>3512</price_old>
+    <offer id="GRAPC6М/2-2||00034" available="true">
+      <price>1858</price>
+      <price_old>3716</price_old>
     </offer>
-    <offer id="GRAPC6М/2-1||00025" available="false">
-      <price>1347</price>
-      <price_old>2694</price_old>
+    <offer id="GRAPC6М/2-1||00025" available="true">
+      <price>1449</price>
+      <price_old>2898</price_old>
     </offer>
     <offer id="GRAPC20/8-0|0028.0" available="false">
       <price>132</price>
@@ -3200,6 +3196,10 @@
     <offer id="К2Б" available="true">
       <price>1185</price>
       <price_old>1386</price_old>
+    </offer>
+    <offer id="К0012Т|000655" available="false">
+      <price>1065</price>
+      <price_old>1303</price_old>
     </offer>
   </offers>
 </yml_catalog>
