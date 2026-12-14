@@ -413,11 +413,11 @@
       <price>1552</price>
       <price_old>3104</price_old>
     </offer>
-    <offer id="3301259637" available="true">
+    <offer id="3301259637" available="false">
       <price>1850</price>
       <price_old>2038</price_old>
     </offer>
-    <offer id="3301192529" available="true">
+    <offer id="3301192529" available="false">
       <price>2050</price>
       <price_old>2329</price_old>
     </offer>
