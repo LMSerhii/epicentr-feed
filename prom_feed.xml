@@ -393,17 +393,17 @@
       <currencyId>UAH</currencyId>
     </item>
     <item id="1168258749">
-      <name>🌿 Коса бензинова Кедр БГ-4700 | 4.7 кВт | 52 см³ | Трьохлопатевий ніж + Ліска | Легкий старт</name>
+      <name>🌿 Коса бензиновая Кедр БГ-4700 | 4.7 кВт | 52 см3 | Трехлопастной нож + Леска | Легкий старт</name>
       <vendorCode>KBG4700||0061</vendorCode>
       <available>false</available>
-      <price>6855</price>
+      <price>6134</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1168273619">
       <name>🌿 Коса бензиновая Кедр БГ-4900 | 4.9 кВт | 52 см³ | Нож + Леска | Усиленный вал | Расширенная комплектация</name>
       <vendorCode>KBG4900||0064</vendorCode>
       <available>false</available>
-      <price>7170</price>
+      <price>6416</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1169613210">
@@ -559,21 +559,21 @@
       <name>🌿 Коса бензиновая Кедр БГ-4700 | 4.7 кВт | 52 см³ | Трёхлопастной нож + Леска | Лёгкий запуск | ORIGINAL</name>
       <vendorCode>OR|KBG4700||0061</vendorCode>
       <available>false</available>
-      <price>7592</price>
+      <price>6794</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1259482423">
       <name>Коса бензиновая БГ-4900 | Kedr | ORIGINAL</name>
       <vendorCode>OR|KBG4900||0064</vendorCode>
       <available>false</available>
-      <price>7908</price>
+      <price>7078</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1259482429">
       <name>🌿 Бензокоса GRAND БГ-4Т | 4-тактный двигатель | 5.7 кВт | Нож + Леска | Малый расход топлива</name>
       <vendorCode>GRBG4Т||0075</vendorCode>
       <available>false</available>
-      <price>8660</price>
+      <price>8626</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1269232258">
@@ -734,7 +734,7 @@
       <name>Аккумуляторная цепная пила АПЦ-20V/4" |  GRAND__OLD</name>
       <vendorCode>GRAPC20/4_old||0046</vendorCode>
       <available>false</available>
-      <price>5314</price>
+      <price>5462</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1478794496">
@@ -911,7 +911,7 @@
       <name>🌿 Коса электрическая YAMAMOTO EGT-2850 | 4.4 кВт | Японский двигатель | Нож + Леска | Антивибрация</name>
       <vendorCode>YEGT2850||0052</vendorCode>
       <available>false</available>
-      <price>5910</price>
+      <price>5616</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1711176585">
@@ -943,6 +943,321 @@
       <price>4654</price>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="procraft_200181">
+      <name>Шурупокрут акум. STROMO SA-18 LI</name>
+      <vendorCode>200181|| 00045.7</vendorCode>
+      <available>false</available>
+      <price>2260</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_200012">
+      <name>Шурупокрут акум. STROMO SA-12 LI EXTRA</name>
+      <vendorCode>200012||00030</vendorCode>
+      <available>false</available>
+      <price>1580</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_201000">
+      <name>Шліфмашина кутова STROMO SG -1000 125 мм</name>
+      <vendorCode>201000||00024</vendorCode>
+      <available>false</available>
+      <price>1270</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_201100">
+      <name>Шліфмашина кутова STROMO SG -1100 125 мм</name>
+      <vendorCode>201100||00028</vendorCode>
+      <available>false</available>
+      <price>1480</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_212001">
+      <name>Шліфмашина кутова STROMO SG -1200 125 мм</name>
+      <vendorCode>212001||00025.5</vendorCode>
+      <available>false</available>
+      <price>1350</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_212002">
+      <name>Шліфмашина кутова STROMO SG -1200 Е 125 мм</name>
+      <vendorCode>212002||00028</vendorCode>
+      <available>false</available>
+      <price>1480</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_202300">
+      <name>Шліфмашина кутова STROMO SG -2300 180 мм</name>
+      <vendorCode>202300||00049</vendorCode>
+      <available>false</available>
+      <price>2580</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_201600">
+      <name>Паяльник для. пл. труб Stromo SL-1600</name>
+      <vendorCode>201600||00018</vendorCode>
+      <available>false</available>
+      <price>950</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_201800">
+      <name>Паяльник для. пл. труб Stromo SL-1800</name>
+      <vendorCode>201800||00020</vendorCode>
+      <available>false</available>
+      <price>1060</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_212003">
+      <name>Рубанок електричний STROMO SP-1200</name>
+      <vendorCode>212003||00039</vendorCode>
+      <available>false</available>
+      <price>2060</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_202100">
+      <name>Фрезер електричний  STROMO SER-2100</name>
+      <vendorCode>202100||00053</vendorCode>
+      <available>false</available>
+      <price>2790</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_210502">
+      <name>Верстат точильний STROMO SBG-150/1050</name>
+      <vendorCode>210502||00033</vendorCode>
+      <available>false</available>
+      <price>1740</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_201250">
+      <name>Верстат точильний STROMO SBG-200/1250</name>
+      <vendorCode>201250||00048</vendorCode>
+      <available>false</available>
+      <price>2520</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_002602">
+      <name>Інверторний зварювальний апарат  STROMO SW-260</name>
+      <vendorCode>002602||00045</vendorCode>
+      <available>false</available>
+      <price>2370</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_202951">
+      <name>Інверторний зварювальний апарат STROMO SW-295</name>
+      <vendorCode>202951||00049</vendorCode>
+      <available>false</available>
+      <price>2580</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_200300">
+      <name>Інверторний зварювальний апарат STROMO SW-300</name>
+      <vendorCode>200300||00074</vendorCode>
+      <available>false</available>
+      <price>3900</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_901400">
+      <name>Промисловий пилосос Cleaner VC-1400 (об'єм бака 20 л, вологозахищений, корпус з нержавіючої сталі, 5 запасних</name>
+      <vendorCode>901400||00072</vendorCode>
+      <available>false</available>
+      <price>3790</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_901600">
+      <name>Промисловий пилосос Cleaner VC-1600 (2 двигуни, об'єм бака 38 л, вологозахищений, корпус з нержавіючої сталі,</name>
+      <vendorCode>901600||000157.5</vendorCode>
+      <available>false</available>
+      <price>8300</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_900120">
+      <name>Мийка CW4 120 (2 МЕТАЛЕВІ ПОМПИ, ЛАТУННІ СПОЛУКИ, З НАБОРОМ ВОДИ З ЄМНОСТІ)</name>
+      <vendorCode>900120||00095</vendorCode>
+      <available>false</available>
+      <price>5000</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_901401">
+      <name>Мийка CW5 140 (2 МЕТАЛЕВІ ПОМПИ, ЛАТУННІ СПОЛУКИ, З НАБОРОМ ВОДИ З ЄМНОСТІ)</name>
+      <vendorCode>901401||000134</vendorCode>
+      <available>false</available>
+      <price>7060</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_901601">
+      <name>Мийка CW6 160 (2 МЕТАЛЕВІ ПОМПИ, ЛАТУННІ СПОЛУКИ, З НАБОРОМ ВОДИ З ЄМНОСТІ)</name>
+      <vendorCode>901601||000168</vendorCode>
+      <available>false</available>
+      <price>8840</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_901801">
+      <name>Мийка CW7 180 (2 МЕТАЛЕВІ ПОМПИ, ЛАТУННІ СПОЛУКИ, З НАБОРОМ ВОДИ З ЄМНОСТІ)</name>
+      <vendorCode>901801||000297</vendorCode>
+      <available>false</available>
+      <price>15630</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_442357">
+      <name>Бензиновий тример  PRO СRAFT 357 GBC PROFESSIONAL Europe (2 ножа, 3 катушки) ЦЕЛЬНАЯ РУЧКА, МЕЛЛИЧЕСКИЙ</name>
+      <vendorCode>442357||000117</vendorCode>
+      <available>false</available>
+      <price>6160</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_442002">
+      <name>Коса бензиновая  PRO СRAFT T4200EL  ELECTRO STARTER (3 ножа, 1 катушка)  MODERN Усиленный цельнометаллической</name>
+      <vendorCode>442002||00090</vendorCode>
+      <available>false</available>
+      <price>5310</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_456001">
+      <name>Бензиновий тример  PRO KRAFT Т5600 4-х ТАКТНЫЙ (3 ножа (3Т, 40Т победит, 40Т победит с ПОДРЕЗОМ ТРАВЫ), 1</name>
+      <vendorCode>456001||000100</vendorCode>
+      <available>false</available>
+      <price>5400</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="procraft_800051">
+      <name>Набір пневматичного інструменту  Stromo KIT-5C</name>
+      <vendorCode>800051||00020</vendorCode>
+      <available>false</available>
+      <price>1090</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010112">
+      <name>Ланцюгова пила KRAISSMANN 3502 AKS-BL 20UL (безщіточний мотор, подвійний зарядний пристрій, 2 ак. по 4000 мАг)</name>
+      <vendorCode>KR00 | 00206,325</vendorCode>
+      <available>false</available>
+      <price>260</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010113">
+      <name>Газонний трімер KRAISSMANN 301 ART 20UL/1 (зарядний пристрій, 1 ак. 4000 мАг)</name>
+      <vendorCode>KR00 | 0090,825</vendorCode>
+      <available>false</available>
+      <price>120</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010163">
+      <name>Кутова шліфмашина VILMAS 860-AG-125E (пари шестерен та підшипники - рівня Makita)</name>
+      <vendorCode>KR00 | 0024,675</vendorCode>
+      <available>false</available>
+      <price>30</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010195">
+      <name>Гравер KRAISSMANN 175 SGW 180 (кейс-валіза, гнучкий вал, стійка, універсальний швидкозатискний патрон,</name>
+      <vendorCode>KR00 | 0030,45</vendorCode>
+      <available>false</available>
+      <price>40</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010196">
+      <name>Гравер KRAISSMANN 180 SGW 190 (кейс-валіза, гнучкий вал)</name>
+      <vendorCode>KR00 | 0031,5</vendorCode>
+      <available>false</available>
+      <price>40</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010227">
+      <name>Міні-лінійний лазерний рівень (нівелір) KRAISSMANN 2 LLC 15R (червоний промінь, 15 м)</name>
+      <vendorCode>KR00 | 0032,55</vendorCode>
+      <available>false</available>
+      <price>40</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010228">
+      <name>Міні-лінійний лазерний рівень (нівелір) KRAISSMANN 2 LLC 30G (зелений промінь, 30 м)</name>
+      <vendorCode>KR00 | 0037,8</vendorCode>
+      <available>false</available>
+      <price>50</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010229">
+      <name>Лінійний лазерний рівень (нівелір) KRAISSMANN 5 LL 30R (червоний промінь, 30 м, кейс)</name>
+      <vendorCode>KR00 | 0037,8</vendorCode>
+      <available>false</available>
+      <price>50</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010249">
+      <name>Шабельна пила KRAISSMANN 710 US 20</name>
+      <vendorCode>KR00 | 0039,9</vendorCode>
+      <available>false</available>
+      <price>50</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010250">
+      <name>Лезо по пінобетону для шабельної пили 305 мм</name>
+      <vendorCode>KR00 | 0012,6</vendorCode>
+      <available>false</available>
+      <price>20</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010251">
+      <name>Лезо по пінобетону для шабельної пили 455 мм</name>
+      <vendorCode>KR00 | 0017,325</vendorCode>
+      <available>false</available>
+      <price>20</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010289">
+      <name>Редуктор мотобуру EAGB (для двотактного двигуна, без шнеків у комплекті)</name>
+      <vendorCode>KR00 | 0051,45</vendorCode>
+      <available>false</available>
+      <price>70</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010290">
+      <name>Шнек до мотобуру 100х1000мм</name>
+      <vendorCode>KR00 | 0021</vendorCode>
+      <available>false</available>
+      <price>30</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010291">
+      <name>Шнек до мотобуру 150х800мм</name>
+      <vendorCode>KR00 | 0026,25</vendorCode>
+      <available>false</available>
+      <price>40</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010419">
+      <name>Таль ланцюгова KRAISSMANN 2000 KBZ 3.0</name>
+      <vendorCode>KR00 | 0043,05</vendorCode>
+      <available>false</available>
+      <price>40</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010500">
+      <name>Бензотрімер NORDEX ND 4500 (шпуля, ніж 3т)</name>
+      <vendorCode>KR00 | 0058,8</vendorCode>
+      <available>false</available>
+      <price>70</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010501">
+      <name>Бензотрімер VILMAS 5200-GBC-2.4 (шпуля, ніж 3т, штанга 28 мм)</name>
+      <vendorCode>KR00 | 0064,05</vendorCode>
+      <available>false</available>
+      <price>80</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010502">
+      <name>Бензотрімер VORSKLA ПМЗ 5300 (шпуля, ніж 3т, штанга 28 мм)</name>
+      <vendorCode>KR00 | 0064,05</vendorCode>
+      <available>false</available>
+      <price>80</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="KRAISSMANN110010557">
+      <name>Акумуляторний шурупокрут VORSKLA ПМЗ 12/2Li</name>
+      <vendorCode>KR00 | 0023,1</vendorCode>
+      <available>false</available>
+      <price>20</price>
+      <currencyId>UAH</currencyId>
+    </item>
     <item id="1721465199">
       <name>🛠️ Сварочный инвертор GRAND MMA-340K | 340 А | IGBT | В кейсе</name>
       <vendorCode>GRMMA340К||0047</vendorCode>
@@ -963,14 +1278,14 @@
       <name>Насадка пила для МШУ 300M PRO | GRAND</name>
       <vendorCode>GRNP300M||007</vendorCode>
       <available>false</available>
-      <price>992</price>
+      <price>1002</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1723079613">
       <name>Насадка пила для МШУ 300QF PRO | GRAND</name>
       <vendorCode>GRNP300QF||008</vendorCode>
       <available>false</available>
-      <price>1102</price>
+      <price>1112</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1729426640">
@@ -1027,14 +1342,14 @@
       <name>Коса бензиновая Кедр БГ-5500 | 5.5 кВт | 52 см³ | Нож + Леска + Паук | Расширенная комплектация</name>
       <vendorCode>KBG5500||0070</vendorCode>
       <available>false</available>
-      <price>7800</price>
+      <price>6980</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1783643203">
       <name>🌿 Коса бензиновая Кедр БГ-6200 | 6.2 кВт | 52 см³ | Нож + Леска + Паук | Усиленный вал</name>
       <vendorCode>KBG6200||0070</vendorCode>
       <available>false</available>
-      <price>7800</price>
+      <price>6980</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1783643342">
@@ -1077,14 +1392,14 @@
       <name>🌿 Коса бензиновая Кедр БГ-5500 | 5.5 кВт | 52 см³ | Нож + Леска + Паук | Расширенная комплектация</name>
       <vendorCode>OR|KBG5500||0070</vendorCode>
       <available>false</available>
-      <price>8538</price>
+      <price>7642</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1836871828">
       <name>🌿 Коса бензиновая Кедр БГ-6200 | 6.2 кВт | 52 см³ | Нож + Леска + Паук | Усиленный вал</name>
       <vendorCode>OR|KBG6200||0070</vendorCode>
       <available>false</available>
-      <price>8538</price>
+      <price>7642</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1836872292">
@@ -1101,11 +1416,39 @@
       <price>4760</price>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="1849643451">
+      <name>Болгарка Grand МШУ-125-1450SE PRO + Насадка ланцюгова пилка Grand 300М PRO</name>
+      <vendorCode>GRMSU1450SE+GRNP30||00037</vendorCode>
+      <available>false</available>
+      <price>2866</price>
+      <currencyId>UAH</currencyId>
+    </item>
     <item id="1849672894">
       <name>🌿 Коса бензиновая YAMAMOTO SRM-520 | 4.4 кВт | 52 см³ | Нож + Леска | Японский карбюратор | ORIGINAL</name>
       <vendorCode>OR|YSRM520||0070</vendorCode>
       <available>false</available>
-      <price>8538</price>
+      <price>7642</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="1849694247">
+      <name>Болгарка Grand МШУ-125-1450SE PRO + Насадка ланцюгова пилка Grand 300М PRO | ORIGINAL</name>
+      <vendorCode>OR|GRMSU1450+GRNP30||0037</vendorCode>
+      <available>false</available>
+      <price>3372</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="1849704195">
+      <name>Болгарка МШУ-125-1300Е | GRAND + Насадка ланцюгова пилка Grand 300М PRO | ORIGINAL</name>
+      <vendorCode>OR|GRMSU1300EGRNP30||0035</vendorCode>
+      <available>false</available>
+      <price>3235</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="1849721909">
+      <name>Болгарка МШУ-125-1300Е | GRAND + Насадка ланцюгова пилка Grand 300М PRO</name>
+      <vendorCode>GRMSU1300+GRNP30||0035</vendorCode>
+      <available>false</available>
+      <price>2727</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213570">
@@ -1386,14 +1729,14 @@
       <name>🌿 Электрокоса Grand КГ-2500  | ORIGINAL | Чехия | 2500Вт 3.4к.с. | Нож + Леска</name>
       <vendorCode>OR|GREKG2500||0048</vendorCode>
       <available>false</available>
-      <price>6226</price>
+      <price>5572</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213609">
       <name>🌿 Электрокоса GRAND КГ-2700 | ORIGINAL | Чехия | 2700Вт | Велосипедная ручка | Плавный пуск</name>
       <vendorCode>OR|GREKG2700||0050</vendorCode>
       <available>false</available>
-      <price>6436</price>
+      <price>5760</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213610">
@@ -1415,14 +1758,14 @@
       <name>🌿 Бензокоса GRAND БГ-5500 | ORIGINAL | Чехия | 5.5 кВт | Ножи + Леска | Профессиональная комплектация</name>
       <vendorCode>OR|GRBG5500||0060</vendorCode>
       <available>false</available>
-      <price>7488</price>
+      <price>6900</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213613">
       <name>🌿 Бензокоса GRAND БГ-6200 | ORIGINAL | 🇨🇿 Чехия | 6.2 кВт | Нож + Леска | Усиленный вал</name>
       <vendorCode>OR|GRBG6200||0070</vendorCode>
       <available>false</available>
-      <price>8538</price>
+      <price>8050</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213614">
@@ -1542,7 +1885,7 @@
       <name>🌿 Бензокоса GRAND БГ-4Т | ORIGINAL | Чехия | 4-х тактный | Японское зажигание | Проф. комплектация</name>
       <vendorCode>OR|GRBG4Т||0075</vendorCode>
       <available>false</available>
-      <price>9398</price>
+      <price>8626</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213631">
@@ -1644,7 +1987,7 @@
       <name>Электрокоса GRAND КГ-2800 (ЦЕЛЬНАЯ ШТАНГА) | ORIGINAL</name>
       <vendorCode>OR|GREKG2800||0052</vendorCode>
       <available>false</available>
-      <price>6646</price>
+      <price>5980</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213648">
@@ -1829,14 +2172,14 @@
       <name>🌾 Бензокоса GRAND БГ-4900 | 4900Вт | 52 см³ | Антивибрация | Нож + Леска</name>
       <vendorCode>OR|GRBG4900||0050</vendorCode>
       <available>false</available>
-      <price>6436</price>
+      <price>5760</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213676">
       <name>🌿 Бензокоса GRAND БГ-6500 PRO | ORIGINAL | Чехия | 6.5 кВт | Велосипедная ручка</name>
       <vendorCode>OR|GRBG6500||0063</vendorCode>
       <available>false</available>
-      <price>7802</price>
+      <price>7246</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213677">
@@ -1911,14 +2254,14 @@
       <name>Насадка пила для МШУ 300M PRO | GRAND | ORIGINAL</name>
       <vendorCode>OR|GRNP300M||007</vendorCode>
       <available>false</available>
-      <price>1224</price>
+      <price>1234</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213689">
       <name>Насадка пила для МШУ 300QF PRO | GRAND | ORIGINAL</name>
       <vendorCode>OR|GRNP300QF||008</vendorCode>
       <available>false</available>
-      <price>1332</price>
+      <price>1344</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213691">
@@ -2090,8 +2433,8 @@
       <name>Аккумуляторная батарея Grand Battery20/2 (2000 мА/ч) | ORIGINAL</name>
       <vendorCode>OR|GRAKB20/2||009</vendorCode>
       <available>true</available>
-      <price>755</price>
-      <oldprice>1510</oldprice>
+      <price>707</price>
+      <oldprice>1414</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1936414574">
@@ -2126,7 +2469,7 @@
       <name>Насадка пила для МШУ 300UNI PRO | GRAND | ORIGINAL</name>
       <vendorCode>OR|GRNP300U||007.5</vendorCode>
       <available>false</available>
-      <price>1278</price>
+      <price>1290</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1936690144">
@@ -2323,7 +2666,7 @@
       <name>Генератор бензиновый инверторный Firman SPS 2000i</name>
       <vendorCode>FSPS2000I||00320</vendorCode>
       <available>false</available>
-      <price>33232</price>
+      <price>33938</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2012014253">
@@ -2407,7 +2750,7 @@
       <name>Генератор бензиновый инверторный Firman SPS 2000i | ORIGINAL</name>
       <vendorCode>OR|FSPS2000I||00320</vendorCode>
       <available>false</available>
-      <price>34004</price>
+      <price>34708</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2014128821">
@@ -2689,7 +3032,7 @@
       <name>🌿 Коса электрическая YAMAMOTO EGT-2850 | 4.4 кВт | Японский двигатель | Нож + Леска | Антивибрация | ORIGINAL</name>
       <vendorCode>OR|YEGT2850||0052</vendorCode>
       <available>false</available>
-      <price>6646</price>
+      <price>5948</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2176334424">
@@ -2761,6 +3104,20 @@
       <vendorCode>GRAG2000UBL||00198</vendorCode>
       <available>false</available>
       <price>22022</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="2363057311">
+      <name>Набір акумуляторних інструментів Grand № 2 (МШУ-20BL/PRO+ДА-20/13UBL)</name>
+      <vendorCode>GRNAI2||0085</vendorCode>
+      <available>false</available>
+      <price>9906</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="2363076059">
+      <name>Набір акумуляторних інструментів Grand № 4</name>
+      <vendorCode>GRNAI4||00173</vendorCode>
+      <available>false</available>
+      <price>20026</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2363109305">
@@ -2934,6 +3291,20 @@
       <price>11004</price>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="2547863664">
+      <name>Набор аккумуляторных инструментов Grand № 3G (МШУ-20BL/PRO+ДА-20/13UBL+АПЦ-20V/8")</name>
+      <vendorCode>GRNAI3G||00113</vendorCode>
+      <available>false</available>
+      <price>13368</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="2547953036">
+      <name>Набор аккумуляторных инструментов Grand № 3 Prof (МШУ-20BL/PRO+ДА-20/13UBL+АГ-800UBL)</name>
+      <vendorCode>GRNAI3P||00118</vendorCode>
+      <available>false</available>
+      <price>13924</price>
+      <currencyId>UAH</currencyId>
+    </item>
     <item id="2550998687">
       <name>Аккумуляторная пила цепная GRAND АПЦ-20/6"-1 BL</name>
       <vendorCode>GRAPC20/6-1BL||0023</vendorCode>
@@ -2988,25 +3359,25 @@
       <name>🌿 Аккумуляторный триммер Grand АТГ-20 | Лёгкий | 2x 20В | Пластиковые и металлические ножи | Телескопическая</name>
       <vendorCode>GRATG20||0030</vendorCode>
       <available>false</available>
-      <price>3598</price>
+      <price>3222</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2570402053">
       <name>🌿 Аккумуляторный триммер Grand АТГ-20 2в1 | 20В | Бесщёточный мотор | Нож + Леска | Складная штанга</name>
       <vendorCode>GRATG2021||0080</vendorCode>
       <available>false</available>
-      <price>8850</price>
+      <price>8256</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2570404463">
       <name>Аккумуляторный триммер газонный Grand АТГ-20 2в1 base (без АКБ и ЗУ)</name>
       <vendorCode>GRATG2021B||0053</vendorCode>
       <available>false</available>
-      <price>6014</price>
+      <price>5470</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2570407361">
-      <name>🌿 Акумуляторний триммер Grand АТГ-20 4в1 | Безщітковий двигун | Ніж + Ліска + Кущоріз + Висоторіз | 20В | Li-</name>
+      <name>🌿 Аккумуляторный триммер Grand АТГ-20 4в1 | Бесщеточный двигатель | Нож + Леска + Кусторез + Высоторез | 20В | Li-</name>
       <vendorCode>GRATG2041||00120</vendorCode>
       <available>true</available>
       <price>6900</price>
@@ -3463,6 +3834,27 @@
       <oldprice>1206</oldprice>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="2818604561">
+      <name>Набор аккумуляторных инструментов Grand № 2G (СА-20BL + АПЦ-20/6 BL)</name>
+      <vendorCode>GRNAI2G||0065</vendorCode>
+      <available>false</available>
+      <price>7686</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="2824894770">
+      <name>Набор аккумуляторных инструментов Grand № 3 (МШУ-20BL/PRO + ДА-20/13 UBL + ПА-20/26 BL)</name>
+      <vendorCode>GRNAI3||00120</vendorCode>
+      <available>false</available>
+      <price>14146</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="2825343755">
+      <name>Набор аккумуляторных инструментов Grand № 3 (МШУ-20BL/PRO + ДА-20/13 UBL + ПА-20/26 BL) | ORIGINAL</name>
+      <vendorCode>OR|GRNAI3||00120</vendorCode>
+      <available>false</available>
+      <price>14972</price>
+      <currencyId>UAH</currencyId>
+    </item>
     <item id="2825349469">
       <name>Аккумуляторная угловая шлифмашина Grand МШУ‑125/20 BL‑1 (BRUSHLESS)</name>
       <vendorCode>GRMSU125/20-1||0038</vendorCode>
@@ -3687,6 +4079,20 @@
       <oldprice>7446</oldprice>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="2831506791">
+      <name>Автомобильный набор Grand АН-3в1</name>
+      <vendorCode>GRAN3v1||0097</vendorCode>
+      <available>false</available>
+      <price>11156</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="2831516296">
+      <name>Автомобильный набор Grand АН-3в1 | ORIGINAL</name>
+      <vendorCode>OR|GRAN3v1||0097</vendorCode>
+      <available>false</available>
+      <price>11726</price>
+      <currencyId>UAH</currencyId>
+    </item>
     <item id="2931597204">
       <name>Аккумуляторный бесщеточный гайковерт АГ-1500UBL: Экстремальная мощность 1500 Нм</name>
       <vendorCode>GRAG1500UBL-0||0062</vendorCode>
@@ -3885,29 +4291,29 @@
       <name>🌿 Аккумуляторный триммер Grand АТГ-20 | Лёгкий | 2x 20В | Пластиковые и металлические ножи | Телескопическая | ORIGINAL</name>
       <vendorCode>OR|GRATG20||0030</vendorCode>
       <available>false</available>
-      <price>4336</price>
+      <price>3880</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284651523">
       <name>Аккумуляторный триммер газонный Grand АТГ-20 2в1 base (без АКБ и ЗУ) | ORIGINAL</name>
       <vendorCode>OR|GRATG2021B||0053</vendorCode>
       <available>false</available>
-      <price>6752</price>
+      <price>6042</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284651524">
       <name>🌿 Аккумуляторный триммер Grand АТГ-20 2в1 | 20В | Бесщёточный мотор | Нож + Леска | Складная штанга | ORIGINAL</name>
       <vendorCode>OR|GRATG2021||0080</vendorCode>
       <available>false</available>
-      <price>9588</price>
+      <price>8580</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284651525">
-      <name>🌿 Акумуляторний триммер Grand АТГ-20 4в1 | Безщітковий двигун | Ніж + Ліска + Кущоріз + Висоторіз | 20В | Li- | ORIGINAL</name>
+      <name>🌿 Аккумуляторный триммер Grand АТГ-20 4в1 | Бесщеточный двигатель | Нож + Леска + Кусторез + Высоторез | 20В | Li- | ORIGINAL</name>
       <vendorCode>OR|GRATG2041||00120</vendorCode>
       <available>true</available>
-      <price>7084</price>
-      <oldprice>14168</oldprice>
+      <price>6900</price>
+      <oldprice>13800</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284651526">
@@ -4147,6 +4553,14 @@
       <price>2138</price>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="3284739344">
+      <name>Набор аккумуляторных инструментов Grand № 2G Prof (СА-20BL+АПЦ-6/2)</name>
+      <vendorCode>GRNAI2G Prof||0068</vendorCode>
+      <available>true</available>
+      <price>4010</price>
+      <oldprice>8020</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
     <item id="3284739345">
       <name>Набор аккумуляторных инструментов Grand № 2G Prof (СА-20BL+АПЦ-6/2) | ORIGINAL</name>
       <vendorCode>OR|GRNAI2G Prof||0068</vendorCode>
@@ -4247,28 +4661,28 @@
       <name>Аккумуляторный триммер газонный АТГ-21 PRO GRAND</name>
       <vendorCode>GRATG21||0085</vendorCode>
       <available>false</available>
-      <price>9376</price>
+      <price>8772</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739359">
       <name>Аккумуляторный триммер газонный АТГ-21 PRO GRAND | ORIGINAL</name>
       <vendorCode>OR|GRATG21||0085</vendorCode>
       <available>false</available>
-      <price>10112</price>
+      <price>9050</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739360">
       <name>Аккумуляторный триммер газонный АТГ-21 2в1 PRO(BRUSHLESS) GRAND</name>
       <vendorCode>GRATG21BL||00110</vendorCode>
       <available>false</available>
-      <price>12336</price>
+      <price>11352</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739361">
       <name>Аккумуляторный триммер газонный АТГ-21 2в1 PRO(BRUSHLESS) GRAND | ORIGINAL</name>
       <vendorCode>OR|GRATG21BL||00110</vendorCode>
       <available>false</available>
-      <price>13118</price>
+      <price>11740</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739362">
@@ -4581,28 +4995,28 @@
       <name>Коса электрическая КГ-2700 | Кедр</name>
       <vendorCode>KEKG2700||0062</vendorCode>
       <available>false</available>
-      <price>6960</price>
+      <price>6228</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739403">
       <name>Коса электрическая КГ-2700 | Кедр | ORIGINAL</name>
       <vendorCode>OR|KEKG2700||0062</vendorCode>
       <available>false</available>
-      <price>7698</price>
+      <price>6888</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739404">
       <name>Коса бензиновая SRM- 520 Pro YAMAMOTO</name>
       <vendorCode>SRM-520 Pro||0070</vendorCode>
       <available>false</available>
-      <price>7800</price>
+      <price>6980</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739405">
       <name>Коса бензиновая SRM- 520 Pro YAMAMOTO | ORIGINAL</name>
       <vendorCode>OR|SRM-520 Pro||0070</vendorCode>
       <available>false</available>
-      <price>8538</price>
+      <price>7642</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739406">
@@ -4745,16 +5159,16 @@
       <name>Аккумуляторный триммер АТГ-20М | GRAND</name>
       <vendorCode>GRATG20М||0028</vendorCode>
       <available>true</available>
-      <price>1694</price>
-      <oldprice>3389</oldprice>
+      <price>1610</price>
+      <oldprice>3221</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739425">
       <name>Аккумуляторный триммер АТГ-20М | GRAND | ORIGINAL</name>
       <vendorCode>OR|GRATG20М||0028</vendorCode>
       <available>true</available>
-      <price>2063</price>
-      <oldprice>4126</oldprice>
+      <price>1846</price>
+      <oldprice>3692</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739426">
@@ -4768,7 +5182,7 @@
       <name>Аккумуляторный триммер АТГ-20BL | GRAND | ORIGINAL</name>
       <vendorCode>OR|GRATG20BL||0050</vendorCode>
       <available>false</available>
-      <price>6436</price>
+      <price>5812</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739428">
@@ -4782,7 +5196,7 @@
       <name>Аккумуляторный триммер АТГ-20 2 в 1/4 BL | GRAND | ORIGINAL</name>
       <vendorCode>OR|GRATG2021/4||0080</vendorCode>
       <available>false</available>
-      <price>9588</price>
+      <price>9200</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739430">
@@ -4796,7 +5210,15 @@
       <name>Аккумуляторный триммер АТГ-20 2 в 1/6 BL | GRAND | ORIGINAL</name>
       <vendorCode>OR|GRATG2021/6||0095</vendorCode>
       <available>false</available>
-      <price>11164</price>
+      <price>10926</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739432">
+      <name>Набор аккумуляторных инструментов Grand № 4 NEW (МШУ-125/20BL QF+ДА-20/50UBL+АГ-700UBL HS+ПА-20/26BL)</name>
+      <vendorCode>GRNAI4 NEW||00170</vendorCode>
+      <available>true</available>
+      <price>9847</price>
+      <oldprice>19694</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739433">
@@ -4889,16 +5311,16 @@
       <name>Аккумуляторный триммер АТГ-20 | ELTOS</name>
       <vendorCode>ELATG20||0026</vendorCode>
       <available>true</available>
-      <price>1589</price>
-      <oldprice>3178</oldprice>
+      <price>1495</price>
+      <oldprice>2990</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739445">
       <name>Аккумуляторный триммер АТГ-20 | ELTOS | ORIGINAL</name>
       <vendorCode>OR|ELATG20||0026</vendorCode>
       <available>true</available>
-      <price>1958</price>
-      <oldprice>3916</oldprice>
+      <price>1752</price>
+      <oldprice>3504</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739446">
@@ -4913,8 +5335,8 @@
       <name>Аккумуляторный триммер АТГ-20 2в1 | ELTOS | ORIGINAL</name>
       <vendorCode>OR|ELATG2021||0075</vendorCode>
       <available>true</available>
-      <price>4531</price>
-      <oldprice>9062</oldprice>
+      <price>4313</price>
+      <oldprice>8626</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739448">
@@ -5169,12 +5591,28 @@
       <oldprice>5138</oldprice>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="3284739484">
+      <name>Набор аккумуляторных инструментов Grand № 3G PROF (СА-30/3+АПЦ-6/3+ТШП-2М)</name>
+      <vendorCode>GRNAI3G Prof||0088</vendorCode>
+      <available>true</available>
+      <price>5120</price>
+      <oldprice>10240</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
     <item id="3284739485">
       <name>Набор аккумуляторных инструментов Grand № 3G PROF (СА-30/3+АПЦ-6/3+ТШП-2М) | ORIGINAL</name>
       <vendorCode>OR|GRNAI3G Prof||0088</vendorCode>
       <available>true</available>
       <price>5509</price>
       <oldprice>11018</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3284739486">
+      <name>Набор аккумуляторных инструментов Grand № 4G PROF (СА-30/3+АПЦ-6/3+ТШП-2М+АНК-2/3)</name>
+      <vendorCode>GRNAI4G Prof||00111</vendorCode>
+      <available>true</available>
+      <price>6573</price>
+      <oldprice>13146</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3284739487">
@@ -5389,8 +5827,8 @@
       <name>Аккумуляторный триммер АТГ-20M BL | GRAND | ORIGINAL</name>
       <vendorCode>OR|GRATG20MBL||0060</vendorCode>
       <available>true</available>
-      <price>3744</price>
-      <oldprice>7488</oldprice>
+      <price>3450</price>
+      <oldprice>6900</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3294369008">
@@ -5425,12 +5863,28 @@
       <oldprice>22266</oldprice>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="3294369012">
+      <name>Набор аккумуляторных инструментов Grand № 2/HS (МШУ-20BL/SE+ДА-20/50UBL)</name>
+      <vendorCode>GRNAI2HS||0085</vendorCode>
+      <available>true</available>
+      <price>4953</price>
+      <oldprice>9906</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
     <item id="3294369013">
       <name>Набор аккумуляторных инструментов Grand № 2/HS (МШУ-20BL/SE+ДА-20/50UBL) | ORIGINAL</name>
       <vendorCode>OR|GRNAI2HS||0085</vendorCode>
       <available>true</available>
       <price>5343</price>
       <oldprice>10686</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3294369014">
+      <name>Набор аккумуляторных инструментов Grand № 3H/HS (МШУ-20BL/SE+ДА-20/50UBL+ПА-20Y/26BL)</name>
+      <vendorCode>GRNAI3H||00147</vendorCode>
+      <available>true</available>
+      <price>8571</price>
+      <oldprice>17142</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3294369015">
@@ -5441,12 +5895,28 @@
       <oldprice>17968</oldprice>
       <currencyId>UAH</currencyId>
     </item>
+    <item id="3294369016">
+      <name>Набор аккумуляторных инструментов Grand № 3W/HS (МШУ-20BL/SE+ДА-20/50UBL+АГ-700UBL)</name>
+      <vendorCode>GRNAI3W||00150</vendorCode>
+      <available>true</available>
+      <price>8737</price>
+      <oldprice>17474</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
     <item id="3294369017">
       <name>Набор аккумуляторных инструментов Grand № 3W/HS (МШУ-20BL/SE+ДА-20/50UBL+АГ-700UBL) | ORIGINAL</name>
       <vendorCode>OR|GRNAI3W||00150</vendorCode>
       <available>true</available>
       <price>9150</price>
       <oldprice>18300</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3294369018">
+      <name>Набор аккумуляторных инструментов Grand № 4/HS (МШУ-20BL/SE+ДА-20/50UBL+АГ-700UBL HS+ПА-20Y/26BL)</name>
+      <vendorCode>GRNAI4HS||00200</vendorCode>
+      <available>true</available>
+      <price>11512</price>
+      <oldprice>23024</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="3294369019">
@@ -5458,7 +5928,7 @@
       <currencyId>UAH</currencyId>
     </item>
     <item id="3294369020">
-      <name>Зарядное устройство ЗУ-4N (швидкісна зарядка) | GRAND</name>
+      <name>Зарядное устройство ЗУ-4N (скоростная зарядка) | GRAND</name>
       <vendorCode>GRZU4N||0012</vendorCode>
       <available>true</available>
       <price>784</price>
@@ -5471,6 +5941,84 @@
       <available>true</available>
       <price>903</price>
       <oldprice>1806</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434516">
+      <name>Аккумуляторная цепная пила АПЦ-263 20V 3Ач, 2 шины 6" и 8" | GRAND</name>
+      <vendorCode>GRAPC263||0047</vendorCode>
+      <available>true</available>
+      <price>2785</price>
+      <oldprice>5570</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434517">
+      <name>Аккумуляторная цепная пила АПЦ-263 20V 3Ач, 2 шины 6" и 8" | GRAND | ORIGINAL</name>
+      <vendorCode>OR|GRAPC263||0047</vendorCode>
+      <available>true</available>
+      <price>3167</price>
+      <oldprice>6334</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434518">
+      <name>Аккумуляторный земляной бур CEA-40/4 40V 4Ач, шнек 200х800 мм | GRAND</name>
+      <vendorCode>GRCEA-40/4||00120</vendorCode>
+      <available>true</available>
+      <price>6900</price>
+      <oldprice>13800</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434519">
+      <name>Аккумуляторный земляной бур CEA-40/4 40V 4Ач, шнек 200х800 мм | GRAND | ORIGINAL</name>
+      <vendorCode>OR|GRCEA-40/4||00120</vendorCode>
+      <available>true</available>
+      <price>7108</price>
+      <oldprice>14216</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434520">
+      <name>Аккумуляторный культиватор CET-20 BL 20V 8Ач, ширина обработки 220 мм | GRAND</name>
+      <vendorCode>GRCET-20 BL||00113</vendorCode>
+      <available>true</available>
+      <price>6498</price>
+      <oldprice>12996</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434521">
+      <name>Аккумуляторный культиватор CET-20 BL 20V 8Ач, ширина обработки 220 мм | GRAND | ORIGINAL</name>
+      <vendorCode>OR|GRCET-20 BL||00113</vendorCode>
+      <available>true</available>
+      <price>6498</price>
+      <oldprice>12996</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434522">
+      <name>Аккумуляторный гайковерт АГ-800BL/8 (BRUSHLESS) 20V 8Ач 800Нм | ELTOS</name>
+      <vendorCode>ELAG800BL/8||0058</vendorCode>
+      <available>false</available>
+      <price>6674</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434523">
+      <name>Аккумуляторный гайковерт АГ-800BL/8 (BRUSHLESS) 20V 8Ач 800Нм | ELTOS | ORIGINAL</name>
+      <vendorCode>OR|ELAG800BL/8||0058</vendorCode>
+      <available>false</available>
+      <price>7427</price>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434524">
+      <name>Аккумуляторный гайковерт АГ-800BL/6 (BRUSHLESS) 20V 6Ач 800Нм | ELTOS</name>
+      <vendorCode>ELAG800BL/6||0058</vendorCode>
+      <available>true</available>
+      <price>3337</price>
+      <oldprice>6674</oldprice>
+      <currencyId>UAH</currencyId>
+    </item>
+    <item id="3314434525">
+      <name>Аккумуляторный гайковерт АГ-800BL/6 (BRUSHLESS) 20V 6Ач 800Нм | ELTOS | ORIGINAL</name>
+      <vendorCode>OR|ELAG800BL/6||0058</vendorCode>
+      <available>true</available>
+      <price>3714</price>
+      <oldprice>7427</oldprice>
       <currencyId>UAH</currencyId>
     </item>
   </items>
