@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<yml_catalog date="2026-12-15 12:44">
+<yml_catalog date="2026-12-25 11:38">
   <offers>
     <offer id="OR|YCS3523||0059" available="false">
       <price>3605</price>
@@ -9,9 +9,9 @@
       <price>3145</price>
       <price_old>6290</price_old>
     </offer>
-    <offer id="GRBP52||0052" available="false">
-      <price>2880</price>
-      <price_old>5760</price_old>
+    <offer id="GRBP52||0052" available="true">
+      <price>3085</price>
+      <price_old>6170</price_old>
     </offer>
     <offer id="YCS4052||0057" available="false">
       <price>3136</price>
@@ -33,9 +33,9 @@
       <price>2778</price>
       <price_old>5556</price_old>
     </offer>
-    <offer id="OR|GRBP52||0052" available="false">
-      <price>3247</price>
-      <price_old>6494</price_old>
+    <offer id="OR|GRBP52||0052" available="true">
+      <price>3452</price>
+      <price_old>6905</price_old>
     </offer>
     <offer id="OR|ELBP6300||0059" available="false">
       <price>3605</price>
@@ -852,11 +852,11 @@
       <price>2625</price>
       <price_old>5250</price_old>
     </offer>
-    <offer id="GRAPC6М/2-2||00034" available="true">
+    <offer id="GRAPC6М/2-2||00034" available="false">
       <price>1858</price>
       <price_old>3716</price_old>
     </offer>
-    <offer id="GRAPC6М/2-1||00025" available="true">
+    <offer id="GRAPC6М/2-1||00025" available="false">
       <price>1449</price>
       <price_old>2898</price_old>
     </offer>
@@ -1205,13 +1205,13 @@
       <price>684</price>
       <price_old>764</price_old>
     </offer>
-    <offer id="OR|GRBP6300||00063.0" available="false">
-      <price>3656</price>
-      <price_old>7312</price_old>
+    <offer id="OR|GRBP6300||00063.0" available="true">
+      <price>3860</price>
+      <price_old>7720</price_old>
     </offer>
-    <offer id="GRBP6300||00063.0" available="false">
-      <price>3289</price>
-      <price_old>6578</price_old>
+    <offer id="GRBP6300||00063.0" available="true">
+      <price>3494</price>
+      <price_old>6988</price_old>
     </offer>
     <offer id="OR|GRBP4500||00055.0" available="false">
       <price>3247</price>
