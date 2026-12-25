@@ -799,9 +799,8 @@
     <item id="1515899633">
       <name>Инверторный сварочный аппарат ММА-360 кейс | GRAND</name>
       <vendorCode>GRMMA360К||0052</vendorCode>
-      <available>true</available>
-      <price>3275</price>
-      <oldprice>6550</oldprice>
+      <available>false</available>
+      <price>6550</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1515909252">
@@ -1789,9 +1788,8 @@
     <item id="1855213664">
       <name>Инверторный сварочный аппарат ММА-360 кейс | GRAND | ORIGINAL</name>
       <vendorCode>OR|GRMMA360К||0052</vendorCode>
-      <available>true</available>
-      <price>3683</price>
-      <oldprice>7366</oldprice>
+      <available>false</available>
+      <price>7366</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1855213665">
@@ -2201,16 +2199,18 @@
     </item>
     <item id="1936716784">
       <name>Пила бензиновая ручная БП-6300 | GRAND</name>
-      <vendorCode>GRBP6300||0060</vendorCode>
-      <available>false</available>
-      <price>6984</price>
+      <vendorCode>GRBP6300||0064</vendorCode>
+      <available>true</available>
+      <price>3680</price>
+      <oldprice>7360</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1936728447">
       <name>Пила бензиновая ручная БП-6300 | GRAND | ORIGINAL</name>
-      <vendorCode>OR|GRBP6300||0060</vendorCode>
-      <available>false</available>
-      <price>7746</price>
+      <vendorCode>OR|GRBP6300||0064</vendorCode>
+      <available>true</available>
+      <price>3873</price>
+      <oldprice>7746</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="1978725829">
@@ -2520,16 +2520,18 @@
     </item>
     <item id="2067377734">
       <name>Пила бензиновая ручная GRAND БП-52</name>
-      <vendorCode>GRBP52||0052</vendorCode>
-      <available>false</available>
-      <price>6114</price>
+      <vendorCode>GRBP52||0056</vendorCode>
+      <available>true</available>
+      <price>3220</price>
+      <oldprice>6441</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2067493325">
       <name>Пила бензиновая ручная GRAND БП-52 | ORIGINAL</name>
-      <vendorCode>OR|GRBP52||0052</vendorCode>
-      <available>false</available>
-      <price>6878</price>
+      <vendorCode>OR|GRBP52||0056</vendorCode>
+      <available>true</available>
+      <price>3439</price>
+      <oldprice>6878</oldprice>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2067512283">
@@ -3309,17 +3311,15 @@
     <item id="2795060741">
       <name>Аккумуляторная цепная пила GRAND АПЦ‑6М/2‑1 (BRUSHLESS)</name>
       <vendorCode>GRAPC6М/2-1||0024</vendorCode>
-      <available>true</available>
-      <price>1536</price>
-      <oldprice>3072</oldprice>
+      <available>false</available>
+      <price>3072</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2795072161">
       <name>Аккумуляторная цепная пила GRAND АПЦ‑6М/2‑2 (BRUSHLESS)</name>
       <vendorCode>GRAPC6М/2-2||0032</vendorCode>
-      <available>true</available>
-      <price>1970</price>
-      <oldprice>3940</oldprice>
+      <available>false</available>
+      <price>3940</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2795077999">
@@ -3393,17 +3393,15 @@
     <item id="2795141652">
       <name>Аккумуляторная цепная пила GRAND АПЦ‑6М/2‑1 (BRUSHLESS)</name>
       <vendorCode>OR|GRAPC6М/2-1||0024</vendorCode>
-      <available>true</available>
-      <price>1918</price>
-      <oldprice>3835</oldprice>
+      <available>false</available>
+      <price>3835</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2795141653">
       <name>Аккумуляторная цепная пила GRAND АПЦ‑6М/2‑2 (BRUSHLESS)</name>
       <vendorCode>OR|GRAPC6М/2-2||0032</vendorCode>
-      <available>true</available>
-      <price>2352</price>
-      <oldprice>4704</oldprice>
+      <available>false</available>
+      <price>4704</price>
       <currencyId>UAH</currencyId>
     </item>
     <item id="2795141654">
